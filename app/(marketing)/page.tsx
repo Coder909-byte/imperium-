@@ -16,6 +16,7 @@ const paintedStories = [
   { id: "dacia", title: "Dacia · Trajan and the last king of Dacia, AD 101–106" },
   { id: "graecia", title: "Achaea · The fall of Corinth, 146 BC" },
   { id: "hispania", title: "Hispania · The siege of Numantia, 134–133 BC" },
+  { id: "judaea", title: "Judaea · Masada, AD 73 or 74" },
 ];
 
 export default function Home() {
