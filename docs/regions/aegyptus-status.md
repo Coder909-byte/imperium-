@@ -11,7 +11,7 @@
 | Figures | The unnamed civic pair made for Italia and the Gallia infantry, unchanged, in beat five only. |
 | Sound | Italia's wind and the existing cloth cue, unchanged. |
 | Narration | **Not made.** The scene says "Narration pending" and autoplay uses reading time. |
-| Quiz | Five questions, 90 XP. All four campaigns now total 350 XP. |
+| Quiz | Five questions, 90 XP. |
 | Size | 0.60 MB of the 2.5 MiB limit. |
 
 ## Sources
