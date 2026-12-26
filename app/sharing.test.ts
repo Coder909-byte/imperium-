@@ -15,6 +15,7 @@ describe("sharing and indexing", () => {
     expect(urls).toContain(`${siteOrigin()}/scene/italia`);
     expect(urls).toContain(`${siteOrigin()}/scene/britannia`);
     expect(urls).toContain(`${siteOrigin()}/scene/aegyptus`);
+    expect(urls).toContain(`${siteOrigin()}/scene/dacia`);
     expect(urls).toContain(`${siteOrigin()}/scene/gallia/text`);
     expect(urls.join()).not.toMatch(/placeholder|actor-stress|profile|login|dev/);
   });
@@ -30,7 +31,7 @@ describe("sharing and indexing", () => {
     expect(metadata.robots).toBeUndefined();
   });
 
-  it.each(["dacia", "placeholder", "actor-stress"])("does not offer %s for indexing", async id => {
+  it.each(["latium", "placeholder", "actor-stress"])("does not offer %s for indexing", async id => {
     expect(await sceneMetadata(id)).toMatchObject({ robots: { index: false } });
   });
 
