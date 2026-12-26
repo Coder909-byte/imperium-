@@ -19,6 +19,7 @@ const paintedStories = [
   { id: "judaea", title: "Judaea · Masada, AD 73 or 74" },
   { id: "syria", title: "Syria · Zenobia of Palmyra, AD 272" },
   { id: "africa_prov", title: "Africa · The trial of Apuleius, c. AD 158" },
+  { id: "asia", title: "Asia · The riot of the silversmiths, mid-50s AD" },
 ];
 
 export default function Home() {
