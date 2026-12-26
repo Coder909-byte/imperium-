@@ -24,7 +24,7 @@ export async function generateMetadata(props: PageProps<"/scene/[regionId]">): P
   const campaign = readCampaignCatalog().find(entry => entry.id === regionId);
   if (campaign) return publicMetadata({
     title: `${campaign.episode}, ${campaign.year} — Imperium`,
-    description: `${campaign.episode}, told in ${campaign.beatCount} narrated scenes set in ${campaign.name}, ${campaign.year}. Every scene lists its sources.`,
+    description: `${campaign.episode}, told in ${campaign.beatCount} painted scenes set in ${campaign.name}, ${campaign.year}. Every scene lists its sources.`,
     path: `/scene/${campaign.id}`, type: "article", image: `/scene/${campaign.id}/opengraph-image`,
   });
   // Coming-soon provinces and engine fixtures have nothing worth finding yet.

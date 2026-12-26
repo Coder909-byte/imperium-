@@ -9,5 +9,5 @@ export default async function Image({ params }: { params: Promise<{ regionId: st
   const { regionId } = await params;
   const campaign = readCampaignCatalog().find(entry => entry.id === regionId);
   if (!campaign) return shareCard({ eyebrow: "The atlas", title: "Coming soon", detail: "This province does not have a story yet" });
-  return shareCard({ eyebrow: campaign.year, title: campaign.episode, detail: `${campaign.name} · ${campaign.beatCount} narrated scenes${campaign.quizAvailable ? " and a quiz" : ""}` });
+  return shareCard({ eyebrow: campaign.year, title: campaign.episode, detail: `${campaign.name} · ${campaign.beatCount} painted scenes${campaign.quizAvailable ? " and a quiz" : ""}` });
 }
