@@ -29,6 +29,7 @@ describe("multiple campaign integration", () => {
       { id: "hispania", name: "Hispaniae", episode: "The siege of Numantia", beatCount: 6, year: "136 BC", quizAvailable: true },
       { id: "italia", name: "Italia", episode: "The Rubicon crisis", beatCount: 6, year: "January 49 BC", quizAvailable: true },
       { id: "judaea", name: "Iudaea", episode: "Masada", beatCount: 6, year: "AD 73 or 74", quizAvailable: true },
+      { id: "syria", name: "Syria", episode: "Zenobia of Palmyra", beatCount: 6, year: "AD 272", quizAvailable: true },
     ]);
     expect(JSON.stringify(catalog)).not.toMatch(/correctOptionId|feedbackByOptionId|explanation/);
   });
@@ -99,6 +100,17 @@ describe("multiple campaign integration", () => {
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
     expect(region.beats[4].actors).toEqual([]);
     expect(region.beats[5].actors).toEqual([]);
+  });
+
+  it("gives every Syria beat its own approved backdrop and says that ancient writers disagree about Zenobia's end", () => {
+    const region = loadRegionContent("syria");
+    if (!region) throw new Error("Syria missing");
+    const scene = buildSceneProps(region, loadRigs(), loadManifest());
+    expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
+    expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/syria/"))).toBe(true);
+    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
+    expect(region.beats[4].actors).toEqual([]);
   });
 
   it("adapts complete Italia art/audio while preserving the approved prose and linked citations", () => {
