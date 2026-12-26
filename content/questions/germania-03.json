@@ -1,0 +1,42 @@
+{
+  "id": "germania-03",
+  "regionId": "germania",
+  "beatIds": [
+    "rain"
+  ],
+  "era": "AD 9",
+  "difficulty": 1,
+  "prompt": "What happened just before the Germans attacked in the forest?",
+  "options": [
+    {
+      "id": "germania-03-a",
+      "text": "A violent storm broke up the column"
+    },
+    {
+      "id": "germania-03-b",
+      "text": "The Romans held a festival"
+    },
+    {
+      "id": "germania-03-c",
+      "text": "Varus made a speech"
+    },
+    {
+      "id": "germania-03-d",
+      "text": "The river flooded the camp"
+    }
+  ],
+  "correctOptionId": "germania-03-a",
+  "explanation": "Dio says violent rain and wind separated the column further, and the attack came while it was struggling.",
+  "feedbackByOptionId": {
+    "germania-03-a": "The trees were falling on them before anyone threw a spear.",
+    "germania-03-b": "There was no festival. There was rain, mud and falling timber.",
+    "germania-03-c": "If he did, nobody could have heard it over the wind.",
+    "germania-03-d": "The camp came later. The storm caught them on the march."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 56.20 — the forest, the wagons and families, the storm and the first attack.",
+      "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.3"
+    }
+  ]
+}

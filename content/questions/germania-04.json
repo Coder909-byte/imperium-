@@ -1,0 +1,42 @@
+{
+  "id": "germania-04",
+  "regionId": "germania",
+  "beatIds": [
+    "the-trumpet-trick"
+  ],
+  "era": "AD 9",
+  "difficulty": 2,
+  "prompt": "How did the people from the last fort get away?",
+  "options": [
+    {
+      "id": "germania-04-a",
+      "text": "They paid a ransom"
+    },
+    {
+      "id": "germania-04-b",
+      "text": "They dug a tunnel"
+    },
+    {
+      "id": "germania-04-c",
+      "text": "Trumpeters made the enemy think help had come"
+    },
+    {
+      "id": "germania-04-d",
+      "text": "They surrendered"
+    }
+  ],
+  "correctOptionId": "germania-04-c",
+  "explanation": "Dio says trumpeters sounded a fast march, and the Germans believed that reinforcements had arrived.",
+  "feedbackByOptionId": {
+    "germania-04-a": "Some prisoners were ransomed later. These people had a trumpeter.",
+    "germania-04-b": "They walked out on a stormy night and got as far as the third set of guards.",
+    "germania-04-c": "There was no relief army. There was a tune.",
+    "germania-04-d": "They held on until the food ran out and then slipped away."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 56.22 — the fort that held out and the trumpeters.",
+      "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.5"
+    }
+  ]
+}

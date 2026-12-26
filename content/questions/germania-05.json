@@ -1,0 +1,42 @@
+{
+  "id": "germania-05",
+  "regionId": "germania",
+  "beatIds": [
+    "what-stayed-in-the-ground"
+  ],
+  "era": "AD 9",
+  "difficulty": 3,
+  "prompt": "What do most scholars think the letters VAR on coins from Kalkriese mean?",
+  "options": [
+    {
+      "id": "germania-05-a",
+      "text": "The value of the coin"
+    },
+    {
+      "id": "germania-05-b",
+      "text": "The town where they were made"
+    },
+    {
+      "id": "germania-05-c",
+      "text": "The Latin word for war"
+    },
+    {
+      "id": "germania-05-d",
+      "text": "Varus"
+    }
+  ],
+  "correctOptionId": "germania-05-d",
+  "explanation": "Several coins carry the added mark VAR, which most scholars read as Varus. It helps to date the site.",
+  "feedbackByOptionId": {
+    "germania-05-a": "It is a mark added later and not a value. Most read it as a man's name.",
+    "germania-05-b": "No such mint is meant. The mark points to the governor.",
+    "germania-05-c": "Latin for war is bellum. VAR is read as Varus.",
+    "germania-05-d": "He lost three legions and left his name on the small change."
+  },
+  "sources": [
+    {
+      "label": "Livius.org, Teutoburg Forest — the turf wall, coins, face mask and bones found at Kalkriese in northern Germany.",
+      "url": "https://livius.org/articles/battle/teutoburg-forest-9-ce/teutoburg-forest-4"
+    }
+  ]
+}
