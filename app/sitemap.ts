@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: origin, priority: 1 },
     { url: `${origin}/atlas`, priority: 0.9 },
+    { url: `${origin}/privacy`, priority: 0.1 },
     ...readCampaignCatalog().flatMap(({ id }) => [
       { url: `${origin}/scene/${id}`, priority: 0.8 },
       { url: `${origin}/scene/${id}/text`, priority: 0.7 },

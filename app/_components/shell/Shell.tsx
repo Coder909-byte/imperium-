@@ -41,6 +41,7 @@ export function Shell({ children, account = false, authArt = false, backdrop }: 
             <p>Thomas Cole, <cite>The Consummation of Empire</cite>, 1836 · New-York Historical Society.</p>
             <p>An imagined classical city. <a href="https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg">Public-domain reproduction</a>.</p>
           </> : <p>The atlas and scenes remain open without an account.</p>}
+          <p className="mt-1"><Link href="/privacy" prefetch={false}>Privacy</Link></p>
           <p className="mt-1">Cinzel by Natanael Gama · <a href="https://github.com/google/fonts/blob/main/ofl/cinzel/OFL.txt">SIL Open Font License</a></p>
         </div>
       </footer>
