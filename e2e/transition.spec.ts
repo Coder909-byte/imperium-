@@ -53,7 +53,7 @@ test.describe("cloud transition", () => {
 
   test("rapid double-navigation — browser back mid-sweep — doesn't strand the overlay half-open", async ({ page }) => {
     await page.goto("/");
-    await expect(page.locator("h1")).toHaveText("Imperium");
+    await expect(page.locator("h1")).toHaveText("IMPERIUM");
     await page.goto("/atlas");
 
     const overlay = page.getByTestId("cloud-sweep");
@@ -68,7 +68,7 @@ test.describe("cloud transition", () => {
     await expect(page).not.toHaveURL(/\/scene\/latium/);
     // ...back-navigation wins instead...
     await page.waitForURL("/", { timeout: 3000 });
-    await expect(page.locator("h1")).toHaveText("Imperium");
+    await expect(page.locator("h1")).toHaveText("IMPERIUM");
     // ...and the overlay resolves itself rather than sitting stuck at
     // full occlusion or mid-transition forever.
     await expect(overlay).toHaveAttribute("data-active", "false", { timeout: 3000 });
