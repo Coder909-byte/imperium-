@@ -1,6 +1,6 @@
 "use client";
 
-// TEMPORARY — remove at M8. Only 2 of 24 provinces have authored
+// TEMPORARY — remove at M8. Only 2 of 25 provinces have authored
 // content/regions/ (gallia, and this one doesn't even correspond to a
 // province — placeholder.json is the M4 engine-test region), so it has
 // no polygon on the map and no other way to reach it by clicking. This
