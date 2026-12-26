@@ -1,0 +1,42 @@
+{
+  "id": "judaea-03",
+  "regionId": "judaea",
+  "beatIds": [
+    "building-a-road-uphill"
+  ],
+  "era": "AD 73 or 74",
+  "difficulty": 1,
+  "prompt": "How did the Romans get their ram up to the wall?",
+  "options": [
+    {
+      "id": "judaea-03-a",
+      "text": "They built a ramp of earth and stone"
+    },
+    {
+      "id": "judaea-03-b",
+      "text": "They hauled it up the winding eastern path"
+    },
+    {
+      "id": "judaea-03-c",
+      "text": "They took it apart and used ropes"
+    },
+    {
+      "id": "judaea-03-d",
+      "text": "They dug a tunnel through the rock"
+    }
+  ],
+  "correctOptionId": "judaea-03-a",
+  "explanation": "Silva raised a ramp on the pale spur on the west side and set his engines on it.",
+  "feedbackByOptionId": {
+    "judaea-03-a": "The rock had no road wide enough, so the army made one. Patience was their best weapon.",
+    "judaea-03-b": "That path was too narrow for a careful man, let alone a ram. They built a ramp.",
+    "judaea-03-c": "Josephus describes a ramp and platform, not ropes.",
+    "judaea-03-d": "They went over the slope and not through it, on a ramp."
+  },
+  "sources": [
+    {
+      "label": "Josephus, Jewish War 7.275–319 — Silva's wall and camps, the ramp, the tower and ram, the second wall and the change of wind.",
+      "url": "https://lexundria.com/j_bj/7.275-7.319/wst"
+    }
+  ]
+}

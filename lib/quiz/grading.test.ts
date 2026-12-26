@@ -11,8 +11,8 @@ const bank = readdirSync("content/questions").filter(file => file.endsWith(".jso
 
 describe("campaign quiz content and grading boundary", () => {
   it("has five questions per campaign grounded in the final scenes and citations", () => {
-    expect(bank).toHaveLength(35);
-    const regions = ["aegyptus", "britannia", "dacia", "gallia", "graecia", "hispania", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
+    expect(bank).toHaveLength(40);
+    const regions = ["aegyptus", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
     expect(validateQuizReferences(bank, regions)).toEqual([]);
     expect(validateQuizReferences(bank.slice(1), regions)).toContain("aegyptus: a quiz requires exactly five questions");
   });
@@ -72,6 +72,11 @@ describe("campaign quiz content and grading boundary", () => {
     const hispania = bank.filter(question => question.regionId === "hispania");
     expect(hispania.map(question => question.beatIds[0])).not.toContain("fifty-for-the-parade");
     expect(eligibleCredits(hispania.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
+  });
+  it("asks nothing about the deaths at Masada", () => {
+    const judaea = bank.filter(question => question.regionId === "judaea");
+    expect(judaea.map(question => question.beatIds[0])).not.toContain("ten-lots");
+    expect(eligibleCredits(judaea.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
   });
   it("lets the Aegyptus quiz reward doubt about Cleopatra's death instead of naming a cause", () => {
     const aegyptus = bank.filter(question => question.regionId === "aegyptus");

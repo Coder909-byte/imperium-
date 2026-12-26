@@ -1,0 +1,42 @@
+{
+  "id": "judaea-05",
+  "regionId": "judaea",
+  "beatIds": [
+    "two-women-and-five-children"
+  ],
+  "era": "AD 73 or 74",
+  "difficulty": 2,
+  "prompt": "From whom did the Romans learn what had happened in the night?",
+  "options": [
+    {
+      "id": "judaea-05-a",
+      "text": "Eleazar's written speech"
+    },
+    {
+      "id": "judaea-05-b",
+      "text": "A woman who had hidden with the children"
+    },
+    {
+      "id": "judaea-05-c",
+      "text": "The last of the ten men"
+    },
+    {
+      "id": "judaea-05-d",
+      "text": "A Roman spy inside"
+    }
+  ],
+  "correctOptionId": "judaea-05-b",
+  "explanation": "Josephus says two women and five children had hidden underground, and one of the women described the night.",
+  "feedbackByOptionId": {
+    "judaea-05-a": "The speeches are Josephus's work. The report came from the survivors.",
+    "judaea-05-b": "The army brought a ram, a tower and a ramp. The story came out of a water channel.",
+    "judaea-05-c": "In Josephus's account he died by his own hand. Two women and five children lived.",
+    "judaea-05-d": "No spy is mentioned. The Romans expected a fight that morning."
+  },
+  "sources": [
+    {
+      "label": "Josephus, Jewish War 7, chapter 9 — the ten men chosen by lot, the number of the dead, the survivors and the Romans' entry.",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/maps/primary/josephusmasada.html"
+    }
+  ]
+}

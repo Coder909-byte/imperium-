@@ -1,0 +1,42 @@
+{
+  "id": "judaea-01",
+  "regionId": "judaea",
+  "beatIds": [
+    "a-palace-for-a-frightened-king"
+  ],
+  "era": "AD 73 or 74",
+  "difficulty": 2,
+  "prompt": "According to Josephus, whom did Herod fear when he fortified Masada?",
+  "options": [
+    {
+      "id": "judaea-01-a",
+      "text": "The Dead Sea pirates and the Greeks"
+    },
+    {
+      "id": "judaea-01-b",
+      "text": "His own people and Cleopatra"
+    },
+    {
+      "id": "judaea-01-c",
+      "text": "Silva and the Roman army"
+    },
+    {
+      "id": "judaea-01-d",
+      "text": "Eleazar and the Sicarii"
+    }
+  ],
+  "correctOptionId": "judaea-01-b",
+  "explanation": "Josephus says Herod feared being deposed by the Jewish people, and feared Cleopatra, who wanted Judaea.",
+  "feedbackByOptionId": {
+    "judaea-01-a": "Josephus names no pirates. Herod feared his own subjects and Cleopatra.",
+    "judaea-01-b": "A palace with baths and enough grain for a siege says a good deal about how well he slept.",
+    "judaea-01-c": "Silva came about a century later. Herod was Rome's friend.",
+    "judaea-01-d": "They moved in long after he died, and ate his dates."
+  },
+  "sources": [
+    {
+      "label": "Josephus, Jewish War 7.280–303 — the rock, Herod's walls and palace, the cisterns, the stores and his two fears. Josephus had fought Rome, surrendered, and wrote under the protection of the Roman emperors.",
+      "url": "https://lexundria.com/j_bj/7.280-7.303/wst"
+    }
+  ]
+}
