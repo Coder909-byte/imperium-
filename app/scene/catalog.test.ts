@@ -21,8 +21,8 @@ describe("multiple campaign integration", () => {
   it("supplies safe campaign names, episode dates and quiz availability", () => {
     const catalog = readCampaignCatalog();
     expect(catalog).toEqual([
-      { id: "gallia", name: "Gallia", year: "52 BC", quizAvailable: true },
-      { id: "italia", name: "Italia", year: "January 49 BC", quizAvailable: true },
+      { id: "gallia", name: "Gallia", episode: "The siege of Alesia", beatCount: 6, year: "52 BC", quizAvailable: true },
+      { id: "italia", name: "Italia", episode: "The Rubicon crisis", beatCount: 6, year: "January 49 BC", quizAvailable: true },
     ]);
     expect(JSON.stringify(catalog)).not.toMatch(/correctOptionId|feedbackByOptionId|explanation/);
   });

@@ -89,6 +89,9 @@ export const Region = z.object({
   id: z.string(),
   name: z.string(),
   latinName: z.string(),
+  // The story's own title, as distinct from the province it happens in.
+  // Used by share cards, the text edition and page metadata.
+  episode: z.string().min(1).max(60).optional(),
   civilisation: z.string(),
   mapCentroid: z.tuple([z.number(), z.number()]),
   heldFrom: z.number(),

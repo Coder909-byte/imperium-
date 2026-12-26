@@ -2,6 +2,7 @@
   "id": "gallia",
   "name": "Gaul",
   "latinName": "Gallia",
+  "episode": "The siege of Alesia",
   "civilisation": "Rome",
   "mapCentroid": [
     2.5,
