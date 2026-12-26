@@ -33,6 +33,8 @@ export interface ScenePlayerProps {
   onExit: () => void;
   onQuiz?: () => void;
   onBeatChange?: (beatId: string) => void;
+  /** Address of the same story as a plain article, when one exists. */
+  textHref?: string;
   /** Beat to open on. An unknown ID opens at the beginning. */
   initialBeatId?: string;
   /** Dev-only overrides (scene-lab) — the real /scene/[regionId] route never sets these. */
@@ -42,7 +44,7 @@ export interface ScenePlayerProps {
   debugArt?: boolean;
 }
 
-export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, initialBeatId, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
+export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, textHref, initialBeatId, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const rendererRef = useRef<SceneRenderer | null>(null);
   const cameraRef = useRef<Camera | null>(null);
@@ -303,7 +305,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, initialBeatI
       </button>
 
       <SceneResume beatDirector={beatDirector} total={region.beats.length} />
-      <SceneCaptions region={region} beat={beat} index={beatState.index} autoplay={beatState.autoplay} audio={audio}
+      <SceneCaptions region={region} beat={beat} index={beatState.index} autoplay={beatState.autoplay} audio={audio} textHref={textHref}
         onQuiz={onQuiz ? () => { stopAudio(); onQuiz(); } : undefined}
         previous={() => beatDirector.previous()} next={() => beatDirector.next()} jumpTo={(index) => beatDirector.jumpTo(index)}
         toggleAutoplay={() => beatDirector.setAutoplay(!beatState.autoplay)} />

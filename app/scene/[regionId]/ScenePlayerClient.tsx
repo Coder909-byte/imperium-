@@ -30,8 +30,8 @@ const ScenePlayer = dynamic(() => import("@/engine/scene/ScenePlayer").then((mod
   loading: () => <div className={styles.player} />,
 });
 
-export function ScenePlayerClient({ region, quizAvailable = false, progressAvailable = quizAvailable, previewNotice }: {
-  region: SceneRegion; quizAvailable?: boolean; progressAvailable?: boolean; previewNotice?: string;
+export function ScenePlayerClient({ region, quizAvailable = false, progressAvailable = quizAvailable, previewNotice, textHref }: {
+  region: SceneRegion; quizAvailable?: boolean; progressAvailable?: boolean; previewNotice?: string; textHref?: string;
 }) {
   const router = useRouter();
   const requestSweep = useTransitionStore((s) => s.requestSweep);
@@ -42,7 +42,7 @@ export function ScenePlayerClient({ region, quizAvailable = false, progressAvail
 
   return <>
     {previewNotice && <aside role="note" className="border-b border-[#6e5c3b] bg-[#19150f] px-5 py-3 font-serif text-sm leading-relaxed text-[#f4ede0]">{previewNotice}</aside>}
-    <ScenePlayer region={region} initialBeatId={initialBeatId} onBeatChange={progressAvailable ? recordBeat : undefined}
+    <ScenePlayer region={region} initialBeatId={initialBeatId} textHref={textHref} onBeatChange={progressAvailable ? recordBeat : undefined}
     onQuiz={quizAvailable ? () => router.push(`/quiz/${region.id}`) : undefined}
     onExit={() => requestSweep(() => router.push("/atlas"))} />
   </>;

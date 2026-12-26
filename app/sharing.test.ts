@@ -13,6 +13,7 @@ describe("sharing and indexing", () => {
     const urls = sitemap().map(entry => entry.url);
     expect(urls).toContain(`${siteOrigin()}/scene/gallia`);
     expect(urls).toContain(`${siteOrigin()}/scene/italia`);
+    expect(urls).toContain(`${siteOrigin()}/scene/gallia/text`);
     expect(urls.join()).not.toMatch(/placeholder|actor-stress|britannia|profile|login|dev/);
   });
 

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BeatSources } from "./BeatSources";
 import type { SceneBeat, SceneRegion } from "./types";
 import styles from "./ScenePlayer.module.css";
@@ -14,9 +15,10 @@ interface SceneCaptionsProps {
   jumpTo: (index: number) => void;
   toggleAutoplay: () => void;
   onQuiz?: () => void;
+  textHref?: string;
 }
 
-export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audio, previous, next, jumpTo, toggleAutoplay, onQuiz }: SceneCaptionsProps) {
+export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audio, previous, next, jumpTo, toggleAutoplay, onQuiz, textHref }: SceneCaptionsProps) {
   return (
       <div className={styles.bottomBar}>
         <div className={styles.captionBlock} aria-live="polite">
@@ -81,6 +83,7 @@ export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audi
           <button type="button" className={styles.autoplayButton} aria-pressed={audio.ambienceEnabled} onClick={audio.toggleAmbience}>
             Ambience {audio.ambienceEnabled ? "on" : "off"}
           </button>
+          {textHref && <Link href={textHref} prefetch={false} className={styles.textLink}>Read as text</Link>}
           {audio.narrationPending && !audio.narrationAvailable && <span className={styles.sources}>Narration pending</span>}
           {audio.narrationStatus === "failed" && <span role="status" className={styles.sources}>Narration unavailable. Reading time is active; switch narration off and on to retry.</span>}
           {!audio.available && <span className={styles.sources}>Audio pending</span>}
