@@ -1,0 +1,7 @@
+# 022. Count usage and faults in our own database
+
+PRD §5 planned PostHog for analytics and Sentry for errors. Both need an account to ship, and CLAUDE.md forbids adding a dependency that does. PRD §14 also needs very little: story completion, drop-off per beat, quiz attach and second-story visits. M11-L2 and L3 are therefore met with one table, `usage_event`, and one endpoint, `/api/usage`. The PRD's hosted choices are superseded; adopting either later needs only a change inside `lib/usage/track.ts` and an owner decision about the account.
+
+Four events exist: a beat viewed, a quiz started, a quiz finished, and a problem (artwork, narration, ambience or a page error). A visit is a random ID in `sessionStorage` that ends with the tab. There is no user column, the schema rejects unknown fields, and nothing is sent when the browser asks not to be tracked. `/privacy` says this in plain words and must change if the events do. `npm run usage` prints the report. Seven-day return is not measured, because an ID that ends with the tab cannot see it.
+
+Consequences: recording needs migration `0003_usage_event.sql`. Until it is applied the endpoint answers 503, which the client ignores, so nothing visible breaks and nothing is counted. The endpoint is public, checks origin, size and known story IDs, but has no rate limit; a determined script could write junk rows. There are no alerts and no stack-trace grouping. Those limits are acceptable for a first release and are the reasons to revisit this if traffic grows.

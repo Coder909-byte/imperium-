@@ -25,3 +25,4 @@ ADRs record decisions and their context at the time. Preserve their original con
 | [019](019-milestone-acceptance-and-region-workstreams.md) | Stable milestone history, explicit acceptance/evidence status and region-two priority before M11. |
 | [020](020-distinct-beat-settings-on-low-tier.md) | Preserve distinct beat settings on low tier while retaining Gallia’s existing selection and a four-rendered-plane limit. |
 | [021](021-story-completion-and-resume.md) | A wreath means every beat was viewed; part-read scenes reopen from a browser-only bookmark. |
+| [022](022-first-party-usage-and-faults.md) | Anonymous first-party usage and fault counts instead of PostHog and Sentry accounts. |
