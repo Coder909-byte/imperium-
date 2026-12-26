@@ -15,6 +15,7 @@ const paintedStories = [
   { id: "aegyptus", title: "Aegyptus · The last queen of Egypt, 30 BC" },
   { id: "dacia", title: "Dacia · Trajan and the last king of Dacia, AD 101–106" },
   { id: "graecia", title: "Achaea · The fall of Corinth, 146 BC" },
+  { id: "hispania", title: "Hispania · The siege of Numantia, 134–133 BC" },
 ];
 
 export default function Home() {
