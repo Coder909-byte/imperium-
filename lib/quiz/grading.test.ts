@@ -11,10 +11,10 @@ const bank = readdirSync("content/questions").filter(file => file.endsWith(".jso
 
 describe("campaign quiz content and grading boundary", () => {
   it("has five questions per campaign grounded in the final scenes and citations", () => {
-    expect(bank).toHaveLength(15);
-    const regions = ["britannia", "gallia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
+    expect(bank).toHaveLength(20);
+    const regions = ["aegyptus", "britannia", "gallia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
     expect(validateQuizReferences(bank, regions)).toEqual([]);
-    expect(validateQuizReferences(bank.slice(1), regions)).toContain("britannia: a quiz requires exactly five questions");
+    expect(validateQuizReferences(bank.slice(1), regions)).toContain("aegyptus: a quiz requires exactly five questions");
   });
   it("allowlists public fields instead of subtracting a single key", () => {
     for (const question of bank) {
@@ -57,5 +57,11 @@ describe("campaign quiz content and grading boundary", () => {
       const correct = question.options.find(option => option.id === question.correctOptionId)!;
       expect(`${question.prompt} ${correct.text}`).not.toMatch(/\d|poison|sickness|thousand/i);
     }
+  });
+  it("lets the Aegyptus quiz reward doubt about Cleopatra's death instead of naming a cause", () => {
+    const aegyptus = bank.filter(question => question.regionId === "aegyptus");
+    expect(eligibleCredits(aegyptus.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
+    const death = aegyptus.find(question => question.beatIds.includes("the-truth-no-one-knows"))!;
+    expect(death.options.find(option => option.id === death.correctOptionId)!.text).toBe("That no one knows the truth of it");
   });
 });

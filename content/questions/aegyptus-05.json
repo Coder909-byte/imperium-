@@ -1,0 +1,42 @@
+{
+  "id": "aegyptus-05",
+  "regionId": "aegyptus",
+  "beatIds": [
+    "the-truth-no-one-knows"
+  ],
+  "era": "30 BC",
+  "difficulty": 2,
+  "prompt": "What does Plutarch say about how Cleopatra died?",
+  "options": [
+    {
+      "id": "aegyptus-05-a",
+      "text": "That a snake certainly killed her"
+    },
+    {
+      "id": "aegyptus-05-b",
+      "text": "That Octavian's guards killed her"
+    },
+    {
+      "id": "aegyptus-05-c",
+      "text": "That she died of a long illness"
+    },
+    {
+      "id": "aegyptus-05-d",
+      "text": "That no one knows the truth of it"
+    }
+  ],
+  "correctOptionId": "aegyptus-05-d",
+  "explanation": "Plutarch records the asp, a snake kept in a jar and poison in a hollow comb, and says that no one knows the truth.",
+  "feedbackByOptionId": {
+    "aegyptus-05-a": "He tells the snake story, then says no one knows the truth. Painters kept the first half.",
+    "aegyptus-05-b": "The guards arrived too late to do anything. Plutarch leaves the cause open.",
+    "aegyptus-05-c": "There is no illness in his account. He gives several stories and settles on none.",
+    "aegyptus-05-d": "He gives the snake, the jar and the hollow comb, then admits ignorance. It is the most reliable line in the story."
+  },
+  "sources": [
+    {
+      "label": "Plutarch, Life of Antony 86 — the asp, the other explanations, and the plain statement that no one knows the truth.",
+      "url": "https://lexundria.com/plut_ant/86/prr"
+    }
+  ]
+}
