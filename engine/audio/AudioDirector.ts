@@ -20,6 +20,7 @@ export const NARRATION_DUCK_GAIN = 0.18;
 export class AudioDirector {
   private readonly sounds = new Map<string, Howl>();
   private readonly stopTimers = new Map<string, ReturnType<typeof setTimeout>>();
+  private readonly startedBeds = new Set<string>();
   private readonly failedSounds = new Set<string>();
   private activated = false;
   private destroyed = false;
@@ -133,6 +134,7 @@ export class AudioDirector {
     const timer = this.stopTimers.get(id);
     if (timer) clearTimeout(timer);
     this.stopTimers.delete(id);
+    this.startedBeds.delete(id);
     // Howler can remain in "loading" after HTTP/decoding errors. Reusing
     // it queues play forever, so a later explicit unmute needs a new Howl.
     sound.stop();
@@ -149,6 +151,7 @@ export class AudioDirector {
       previous?.fade(previous.volume(), 0, AUDIO_FADE_MS);
       this.stopTimers.set(previousId, setTimeout(() => {
         previous?.stop();
+        this.startedBeds.delete(previousId);
         this.stopTimers.delete(previousId);
       }, AUDIO_FADE_MS));
     }
@@ -159,7 +162,13 @@ export class AudioDirector {
     const bed = this.getSound(bedId, true);
     if (bed) {
       bed.mute(this.muted);
-      if (!bed.playing()) bed.play();
+      // playing() is false while a file downloads, and Howler queues every
+      // play() made meanwhile. Extra queued plays left the wind looping on
+      // the atlas after the scene was gone, so each bed is asked once.
+      if (!this.startedBeds.has(bedId)) {
+        this.startedBeds.add(bedId);
+        bed.play();
+      }
       bed.fade(bed.volume(), this.audio.bedIntensity * (this.narrating ? NARRATION_DUCK_GAIN : 1), AUDIO_FADE_MS);
     }
     if (playCue && this.audio.cue) {
@@ -181,5 +190,6 @@ export class AudioDirector {
     this.stopTimers.clear();
     for (const sound of this.sounds.values()) { sound.stop(); sound.unload(); }
     this.sounds.clear();
+    this.startedBeds.clear();
   }
 }
