@@ -10,16 +10,19 @@ import { AtlasViewport } from "./AtlasViewport";
 import { AtlasInsets } from "./AtlasInsets";
 import { AtlasSceneCatalog } from "./AtlasSceneCatalog";
 import { isHeld } from "./heldRegions";
+import { LaurelWreath } from "./LaurelWreath";
 import type { AtlasMapProps } from "./types";
 import type { BorderMorph, ProvinceMorphElement } from "./MorphBorders";
 import { useTransitionStore } from "@/engine/transition/transitionStore";
 import styles from "./AtlasWorkspace.module.css";
 
+const NONE_COMPLETED: ReadonlySet<string> = new Set();
+
 function formatYear(year: number): string {
   return year < 0 ? `${-year} BC` : `${year} AD`;
 }
 
-export function AtlasMap({ width, height, physical, provinces, cities, seas, eras }: AtlasMapProps) {
+export function AtlasMap({ width, height, physical, provinces, cities, seas, eras, completedStories = NONE_COMPLETED }: AtlasMapProps) {
   const router = useRouter();
   const requestSweep = useTransitionStore((s) => s.requestSweep);
   const [eraOrder, setEraOrder] = useState<number[]>(() => eras.map((_, i) => i));
@@ -149,7 +152,7 @@ export function AtlasMap({ width, height, physical, provinces, cities, seas, era
 
   const hovered = hoveredId ? (provinces.find((p) => p.id === hoveredId) ?? null) : null;
   const teaser = hovered
-    ? `${hovered.latinName} — ${hovered.scene ? `Scene preview: ${hovered.scene.year}` : "Coming soon"} · held ${formatYear(hovered.heldFrom)} to ${
+    ? `${hovered.latinName} — ${hovered.scene ? `Scene preview: ${hovered.scene.year}${completedStories.has(hovered.id) ? " · Story completed" : ""}` : "Coming soon"} · held ${formatYear(hovered.heldFrom)} to ${
         hovered.heldTo === null ? "at least 486 AD" : formatYear(hovered.heldTo)
       }`
     : "Choose a province to see its scene status.";
@@ -161,7 +164,7 @@ export function AtlasMap({ width, height, physical, provinces, cities, seas, era
           <AtlasViewport>
             <AtlasCanvas
               width={width} height={height} physical={physical}
-              provinces={provinces} cities={cities} seas={seas}
+              provinces={provinces} cities={cities} seas={seas} completedStories={completedStories}
               eraLabel={mainEra.label} heldIds={heldIds} hoveredId={hoveredId}
               pathRefs={pathRefs} heldOverlayRefs={heldOverlayRefs}
               labelRefs={labelRefs} eraLabelRef={eraLabelRef}
@@ -172,6 +175,7 @@ export function AtlasMap({ width, height, physical, provinces, cities, seas, era
           <div className={styles.legend} role="group" aria-label="Scene status legend">
             <span><i className={styles.previewKey} aria-hidden="true" />Scene preview</span>
             <span><i className={styles.comingSoonKey} aria-hidden="true" />Coming soon</span>
+            {completedStories.size > 0 && <span><svg className={styles.wreathKey} viewBox="-12 -12 24 24" aria-hidden="true"><LaurelWreath /></svg>Story completed</span>}
           </div>
           <div className={styles.teaser} role="status" aria-label="Province details" aria-live="polite">{teaser}</div>
         </div>
@@ -184,7 +188,7 @@ export function AtlasMap({ width, height, physical, provinces, cities, seas, era
             width={width} height={height} physical={physical}
             provinces={provinces} eras={eras} eraOrder={eraOrder} onSelect={swapToMain}
           />
-          <AtlasSceneCatalog provinces={provinces} onSelect={goToScene} />
+          <AtlasSceneCatalog provinces={provinces} completedStories={completedStories} onSelect={goToScene} />
         </aside>
       </div>
     </div>

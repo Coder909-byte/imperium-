@@ -19,3 +19,8 @@ export function readCampaignCatalog() {
         quizAvailable: questions.filter(question => question.regionId === id).length === 5 }];
     });
 }
+
+/** Beat IDs per campaign, so the atlas can tell a finished story from a started one. */
+export function readCampaignBeats(): Record<string, string[]> {
+  return Object.fromEntries(readCampaignCatalog().map(({ id }) => [id, loadRegionContent(id)?.beats.map(beat => beat.id) ?? []]));
+}

@@ -1,11 +1,13 @@
-import type { ProjectedProvince } from "./types";
+import type { CompletedStories, ProjectedProvince } from "./types";
 import styles from "./AtlasWorkspace.module.css";
 
 export function AtlasSceneCatalog({
   provinces,
+  completedStories,
   onSelect,
 }: {
   provinces: readonly ProjectedProvince[];
+  completedStories: CompletedStories;
   onSelect: (regionId: string) => void;
 }) {
   const previews = provinces.filter((province) => province.scene !== null);
@@ -26,11 +28,11 @@ export function AtlasSceneCatalog({
             key={province.id}
             className={styles.previewButton}
             onClick={() => onSelect(province.id)}
-            aria-label={`Open ${province.name} scene preview — ${province.scene?.year}`}
+            aria-label={`Open ${province.name} scene preview — ${province.scene?.year}${completedStories.has(province.id) ? ", story completed" : ""}`}
           >
             <span>{province.name}<span aria-hidden="true"> →</span></span>
             <span className={styles.previewDetail}>
-              {province.scene?.year} · {province.scene?.beatCount} beats · Preview artwork
+              {province.scene?.year} · {province.scene?.beatCount} beats · {completedStories.has(province.id) ? "Story completed" : "Preview artwork"}
             </span>
           </button>
         ))}

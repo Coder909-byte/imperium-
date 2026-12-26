@@ -5,6 +5,7 @@ import { RankSchema } from "@/lib/ranks";
 export const StartRequest = z.object({ regionId: QuizId }).strict();
 export const AnswerRequest = z.object({ sessionId: z.uuid(), questionId: QuizId, optionId: QuizId }).strict();
 export const ProgressInput = z.object({ regionId: QuizId, beatIds: z.array(QuizId).max(10) }).strict();
+export const CompletedRegions = z.object({ completed: z.array(QuizId) }).strict();
 export const MigrationRequest = z.object({ sessionIds: z.array(z.uuid()).max(50), regions: z.array(ProgressInput).max(24) }).strict();
 export const ProgressSummary = z.object({ xp: z.number().int().nonnegative(), rank: RankSchema, streakDays: z.number().int().nonnegative() });
 export const Verdict = z.object({

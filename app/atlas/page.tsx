@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
-import { AtlasMap } from "@/engine/atlas/AtlasMap";
+import { AtlasWithProgress } from "./AtlasWithProgress";
+import { readCampaignBeats } from "@/app/scene/catalog";
 import { loadAtlasContent } from "./loadContent";
 import { buildAtlasProps } from "./buildAtlasProps";
 import { DevPlaceholderLink } from "./DevPlaceholderLink";
@@ -38,7 +39,7 @@ export default function AtlasPage() {
           </div>
           <p className="max-w-md font-serif text-base leading-relaxed text-[#63533e]">Follow Rome across four eras. Choose a period, then a province to see its story status.</p>
         </div>
-        <AtlasMap {...props} />
+        <AtlasWithProgress {...props} campaignBeats={readCampaignBeats()} />
       {/* Suspense keeps useSearchParams from opting the whole page into
           dynamic rendering — see DevPlaceholderLink for why this exists. */}
       <Suspense fallback={null}>
