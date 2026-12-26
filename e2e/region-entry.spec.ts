@@ -28,7 +28,7 @@ test("initial atlas exposes Gallia's dated preview without mislabelling unauthor
 test("117 AD map distinguishes the previews from 12 Coming soon provinces", async ({ page }, testInfo) => {
   await page.goto("/atlas");
   await page.getByRole("button", { name: "Switch main map to 117 AD" }).click();
-  await expect(page.locator('path[role="button"][data-scene-status="preview"]')).toHaveCount(11);
+  await expect(page.locator('path[role="button"][data-scene-status="preview"]')).toHaveCount(12);
   await expect(page.locator('path[role="button"][data-scene-status="coming-soon"]')).toHaveCount(12);
   const gallia = page.locator('path[aria-label="Gallia — open scene preview"]');
   const creta = page.locator('path[aria-label="Creta — coming soon"]');

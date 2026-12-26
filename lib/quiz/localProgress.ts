@@ -30,7 +30,7 @@ export function rememberBeat(regionId: string, beatId: string): ProgressInput | 
     const progress = readLocalProgress();
     const existing = progress.regions.find(region => region.regionId === regionId);
     const region = { regionId, beatIds: [...new Set([...(existing?.beatIds ?? []), beatId])] };
-    progress.regions = [...progress.regions.filter(region => region.regionId !== regionId), region].slice(-24);
+    progress.regions = [...progress.regions.filter(region => region.regionId !== regionId), region].slice(-40);
     writeLocalProgress(progress);
     return region;
   } catch { return null; }

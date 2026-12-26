@@ -1,0 +1,42 @@
+{
+  "id": "germania-02",
+  "regionId": "germania",
+  "beatIds": [
+    "bring-the-family"
+  ],
+  "era": "AD 9",
+  "difficulty": 2,
+  "prompt": "Why was the Roman column so hard to defend?",
+  "options": [
+    {
+      "id": "germania-02-a",
+      "text": "It was marching at night"
+    },
+    {
+      "id": "germania-02-b",
+      "text": "The soldiers had no weapons"
+    },
+    {
+      "id": "germania-02-c",
+      "text": "Varus had sent the wagons ahead"
+    },
+    {
+      "id": "germania-02-d",
+      "text": "Wagons and families were mixed in with it"
+    }
+  ],
+  "correctOptionId": "germania-02-d",
+  "explanation": "Dio describes many wagons, pack animals, women, children and servants, so the army marched in scattered groups.",
+  "feedbackByOptionId": {
+    "germania-02-a": "Dio does not say so. The trouble was who and what was in it.",
+    "germania-02-b": "They had weapons. They also had wagons, servants and children in between them.",
+    "germania-02-c": "The wagons were in the middle of everything.",
+    "germania-02-d": "It was packed for peacetime. The people who had promised peace knew that."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 56.20 — the forest, the wagons and families, the storm and the first attack.",
+      "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.3"
+    }
+  ]
+}

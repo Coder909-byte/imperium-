@@ -27,6 +27,7 @@ describe("multiple campaign integration", () => {
       { id: "britannia", name: "Britannia", episode: "The revolt of Boudica", beatCount: 6, year: "AD 60–61", quizAvailable: true },
       { id: "dacia", name: "Dacia Traiana", episode: "Trajan and the last king of Dacia", beatCount: 6, year: "AD 101", quizAvailable: true },
       { id: "gallia", name: "Gallia", episode: "The siege of Alesia", beatCount: 6, year: "52 BC", quizAvailable: true },
+      { id: "germania", name: "Germania", episode: "Varus and the three legions", beatCount: 6, year: "AD 9", quizAvailable: true },
       { id: "graecia", name: "Achaea et Macedonia", episode: "The fall of Corinth", beatCount: 6, year: "147 BC", quizAvailable: true },
       { id: "hispania", name: "Hispaniae", episode: "The siege of Numantia", beatCount: 6, year: "136 BC", quizAvailable: true },
       { id: "italia", name: "Italia", episode: "The Rubicon crisis", beatCount: 6, year: "January 49 BC", quizAvailable: true },
@@ -135,6 +136,18 @@ describe("multiple campaign integration", () => {
     expect(scene.rigs.map(rig => rig.id)).toEqual([]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
     expect(region.beats.every(beat => beat.actors.length === 0)).toBe(true);
+  });
+
+  it("gives every Germania beat its own approved backdrop and draws no one being killed", () => {
+    const region = loadRegionContent("germania");
+    if (!region) throw new Error("Germania missing");
+    const scene = buildSceneProps(region, loadRigs(), loadManifest());
+    expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
+    expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/germania/"))).toBe(true);
+    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
+    expect(region.beats[2].actors).toEqual([]);
+    expect(region.beats[3].actors).toEqual([]);
   });
 
   it("adapts complete Italia art/audio while preserving the approved prose and linked citations", () => {

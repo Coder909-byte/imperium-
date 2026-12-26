@@ -45,13 +45,13 @@ describe("filterHeld against the real province dataset", () => {
     expect(held).toHaveLength(5);
   });
 
-  it("117 AD: the empire at its territorial height — 23 of 24 provinces", () => {
+  it("117 AD: the empire at its territorial height — 24 of 25 provinces", () => {
     const held = filterHeld(provinces, 117);
-    expect(held).toHaveLength(23);
+    expect(held).toHaveLength(24);
     expect(held.map((p) => p.id)).not.toContain("latium"); // absorbed into italia by -272
   });
 
-  it("486 AD: nine eastern provinces survive, fifteen western ones have lapsed", () => {
+  it("486 AD: nine eastern provinces survive, sixteen western ones have lapsed", () => {
     const held = filterHeld(provinces, 486);
     expect(held).toHaveLength(9);
     expect(held.map((p) => p.id).sort()).toEqual(

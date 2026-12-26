@@ -28,7 +28,7 @@ for (const width of [320, 390, 768, 1440]) {
       expect(bounds?.height).toBeGreaterThanOrEqual(44);
     }
     await page.getByRole("button", { name: "Switch main map to 117 AD", exact: true }).click();
-    await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(23);
+    await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(24);
     await expect(page.getByRole("button", { name: /^Gallia 52 BC/ })).toBeVisible();
   });
 }

@@ -1,0 +1,42 @@
+{
+  "id": "germania-01",
+  "regionId": "germania",
+  "beatIds": [
+    "friends-at-dinner"
+  ],
+  "era": "AD 9",
+  "difficulty": 1,
+  "prompt": "What did Varus do when he was warned about Arminius?",
+  "options": [
+    {
+      "id": "germania-01-a",
+      "text": "He arrested him"
+    },
+    {
+      "id": "germania-01-b",
+      "text": "He told off the people who warned him"
+    },
+    {
+      "id": "germania-01-c",
+      "text": "He wrote to Augustus for help"
+    },
+    {
+      "id": "germania-01-d",
+      "text": "He doubled the guard"
+    }
+  ],
+  "correctOptionId": "germania-01-b",
+  "explanation": "Dio says Varus rebuked them for being excited over nothing and for slandering his friends.",
+  "feedbackByOptionId": {
+    "germania-01-a": "That would have been a different story. He told off the people who warned him.",
+    "germania-01-b": "He would not hear a word against his dinner guests. They had excellent reasons to keep coming.",
+    "germania-01-c": "Augustus found out afterwards. Varus thought there was nothing to report.",
+    "germania-01-d": "He had already sent his soldiers off to guard other people."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 56.19 — the scattered garrisons, the dinner guests and the ignored warning. Dio wrote about two hundred years later.",
+      "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.2"
+    }
+  ]
+}

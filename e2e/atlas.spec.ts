@@ -20,9 +20,9 @@ test.describe("atlas", () => {
     await expect(inset117).toBeVisible();
     await inset117.click();
 
-    // Main map is now 117 AD — held-region count jumps to 23 (all but
+    // Main map is now 117 AD — held-region count jumps to 24 (all but
     // Latium, absorbed into Italia by 272 BC).
-    await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(23);
+    await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(24);
     await expect(page.getByText("117 AD", { exact: true }).first()).toBeVisible();
 
     // 350 BC now lives in the inset that 117 AD vacated.
@@ -107,7 +107,7 @@ test.describe("atlas — border morphing", () => {
     const inset117 = page.getByRole("button", { name: "Switch main map to 117 AD", exact: true });
     await inset117.click();
 
-    await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(23);
+    await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(24);
     await expect(page.getByText("117 AD", { exact: true }).first()).toBeVisible();
 
     // Interactivity (aria-label, click affordance) updates instantly —
@@ -258,7 +258,7 @@ test.describe("atlas — hover and morph performance", () => {
   test("the era-switch morph is compositor-only across gained, lost, and retained provinces", async ({ page, browserName }) => {
     test.skip(browserName !== "chromium", "CDP tracing is Chromium-only");
     await page.goto("/atlas");
-    // 350 BC -> 117 AD exercises gained (23) and lost (Latium) with zero
+    // 350 BC -> 117 AD exercises gained (24) and lost (Latium) with zero
     // retained provinces; switch once more, 117 AD -> 486 AD, to also
     // exercise retained (9) + lost (14) — MorphSVGPlugin's `d` tween was
     // its own, separate source of document-scoped paint (todays's

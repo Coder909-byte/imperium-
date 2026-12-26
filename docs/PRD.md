@@ -388,7 +388,7 @@ Twelve regions for a credible launch ≈ **190 hours**. That is the real schedul
 4. Every asset's source URL and licence recorded in `content/assets/manifest.json`.
 5. Read the copy aloud. If it sounds like an encyclopaedia, rewrite it.
 
-**Original launch set (12), not mandatory production order:** Gallia, Britannia, Italia, Aegyptus, Judaea, Dacia, Hispania, Africa, Asia, Syria, Graecia, Germania. Actual atlas IDs differ in places (Africa is `africa_prov`; Germania is not yet an authored province). Gallia and Italia are currently authored/playable; only Gallia’s resulting experience is owner-accepted. Fixtures are not campaigns. The owner prioritizes a second region before M11. Release catalog size remains a later decision; see [inventory](region-inventory.md).
+**Original launch set (12), not mandatory production order:** Gallia, Britannia, Italia, Aegyptus, Judaea, Dacia, Hispania, Africa, Asia, Syria, Graecia, Germania. Actual atlas IDs differ in places (Africa is `africa_prov`; Germania was added to the map on 2026-12-27). Gallia and Italia are currently authored/playable; only Gallia’s resulting experience is owner-accepted. Fixtures are not campaigns. The owner prioritizes a second region before M11. Release catalog size remains a later decision; see [inventory](region-inventory.md).
 
 Gallia/Alesia is the flagship. Build it to the ceiling and make it the bar everything else must clear.
 

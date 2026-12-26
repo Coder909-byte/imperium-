@@ -11,8 +11,8 @@ const bank = readdirSync("content/questions").filter(file => file.endsWith(".jso
 
 describe("campaign quiz content and grading boundary", () => {
   it("has five questions per campaign grounded in the final scenes and citations", () => {
-    expect(bank).toHaveLength(55);
-    const regions = ["aegyptus", "africa_prov", "asia", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
+    expect(bank).toHaveLength(60);
+    const regions = ["aegyptus", "africa_prov", "asia", "britannia", "dacia", "gallia", "germania", "graecia", "hispania", "italia", "judaea", "syria"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
     expect(validateQuizReferences(bank, regions)).toEqual([]);
     expect(validateQuizReferences(bank.slice(1), regions)).toContain("aegyptus: a quiz requires exactly five questions");
   });
@@ -93,6 +93,11 @@ describe("campaign quiz content and grading boundary", () => {
     const asia = bank.filter(question => question.regionId === "asia");
     expect(asia.find(question => question.beatIds[0] === "everybody-goes-home")?.explanation).toContain("Only Acts describes the riot");
     expect(eligibleCredits(asia.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
+  });
+  it("asks nothing about how Varus died", () => {
+    const germania = bank.filter(question => question.regionId === "germania");
+    expect(germania.map(question => question.beatIds[0])).not.toContain("the-fourth-day");
+    expect(eligibleCredits(germania.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
   });
   it("lets the Aegyptus quiz reward doubt about Cleopatra's death instead of naming a cause", () => {
     const aegyptus = bank.filter(question => question.regionId === "aegyptus");

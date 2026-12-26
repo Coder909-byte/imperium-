@@ -19,6 +19,7 @@ Rome comes first. The rendering engine takes content as arguments, so another ci
 | Syria | Zenobia of Palmyra, AD 272 | Six scenes and a quiz; narration not yet recorded |
 | Africa | The trial of Apuleius for magic, c. AD 158 | Six scenes and a quiz; narration not yet recorded |
 | Asia | The riot of the silversmiths at Ephesus, mid-50s AD | Six scenes and a quiz; narration not yet recorded |
+| Germania | Varus and the three legions, AD 9 | Six scenes and a quiz; narration not yet recorded |
 
 The other 13 provinces are on the map and marked as coming soon. No account is needed for the atlas, the scenes or the quizzes. Signing in saves XP, rank, streak and history.
 

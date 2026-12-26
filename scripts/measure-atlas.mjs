@@ -23,10 +23,12 @@ if (!sources.length) throw new Error('Atlas HTML contains no scripts');
 const scripts = [];
 for (const src of sources) {
   const response = await request(src);
-  if (response.status !== 200 || response.headers['content-encoding'] !== 'gzip') throw new Error(`Expected a gzipped production script: ${src}`);
+  // The server leaves files under 1KB uncompressed; those bytes still count.
+  const encoding = response.headers['content-encoding'] ?? 'identity';
+  if (response.status !== 200 || (encoding !== 'gzip' && response.bytes.length >= 1024)) throw new Error(`Expected a gzipped production script: ${src}`);
   const contentLength = response.headers['content-length'] === undefined ? null : Number(response.headers['content-length']);
   if (contentLength !== null && contentLength !== response.bytes.length) throw new Error(`Transferred body differs from Content-Length: ${src}`);
-  scripts.push({ src, encoding: 'gzip', contentLength, transferredBytes: response.bytes.length });
+  scripts.push({ src, encoding, contentLength, transferredBytes: response.bytes.length });
 }
 const relief = await request('/assets/atlas/natural-earth-relief.webp');
 const initialScriptBytes = scripts.reduce((sum, file) => sum + file.transferredBytes, 0);
