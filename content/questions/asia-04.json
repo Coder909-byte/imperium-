@@ -1,0 +1,42 @@
+{
+  "id": "asia-04",
+  "regionId": "asia",
+  "beatIds": [
+    "the-man-who-knew-the-rules"
+  ],
+  "era": "Mid-50s AD",
+  "difficulty": 2,
+  "prompt": "What did the town clerk tell Demetrius to do with his complaint?",
+  "options": [
+    {
+      "id": "asia-04-a",
+      "text": "Forget about it"
+    },
+    {
+      "id": "asia-04-b",
+      "text": "Take it to the emperor"
+    },
+    {
+      "id": "asia-04-c",
+      "text": "Use the courts"
+    },
+    {
+      "id": "asia-04-d",
+      "text": "Put it to a vote at once"
+    }
+  ],
+  "correctOptionId": "asia-04-c",
+  "explanation": "He said that the courts were open and there were proconsuls, so the craftsmen could bring charges there.",
+  "feedbackByOptionId": {
+    "asia-04-a": "He was more careful than that. He told him where complaints belonged.",
+    "asia-04-b": "He pointed to something nearer. The province had courts and governors.",
+    "asia-04-c": "Dull, correct and a great deal quieter. It emptied a theatre.",
+    "asia-04-d": "He wanted that crowd to go home before it decided anything."
+  },
+  "sources": [
+    {
+      "label": "Acts of the Apostles 19:35–41 — the town clerk's speech and the end of the meeting.",
+      "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+    }
+  ]
+}
