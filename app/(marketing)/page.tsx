@@ -10,6 +10,13 @@ export const metadata = publicMetadata({
   path: "/",
 });
 
+const paintedStories = [
+  { id: "britannia", title: "Britannia · The revolt of Boudica, AD 60–61" },
+  { id: "aegyptus", title: "Aegyptus · The last queen of Egypt, 30 BC" },
+  { id: "dacia", title: "Dacia · Trajan and the last king of Dacia, AD 101–106" },
+  { id: "graecia", title: "Achaea · The fall of Corinth, 146 BC" },
+];
+
 export default function Home() {
   return (
     <Shell backdrop={<Artwork fullBleed />}>
@@ -40,9 +47,9 @@ export default function Home() {
             <p className="text-sm">52 BC <span aria-hidden="true" className="mx-3">/</span> Six narrated scenes <span aria-hidden="true" className="mx-3">/</span> <Link href="/scene/gallia" prefetch={false} className="shell-text-link">Enter the story →</Link></p>
           </div>
           <p className="shell-width pb-5 text-sm leading-relaxed">Italia · The Rubicon crisis, January 49 BC. <Link href="/scene/italia" prefetch={false} className="shell-text-link">Enter the story →</Link> Six narrated beats and a five-question quiz.</p>
-          <p className="shell-width pb-5 text-sm leading-relaxed">Britannia · The revolt of Boudica, AD 60–61. <Link href="/scene/britannia" prefetch={false} className="shell-text-link">Enter the story →</Link> Six painted scenes and a five-question quiz. Narration is still to come.</p>
-          <p className="shell-width pb-5 text-sm leading-relaxed">Aegyptus · The last queen of Egypt, 30 BC. <Link href="/scene/aegyptus" prefetch={false} className="shell-text-link">Enter the story →</Link> Six painted scenes and a five-question quiz. Narration is still to come.</p>
-          <p className="shell-width pb-5 text-sm leading-relaxed">Dacia · Trajan and the last king of Dacia, AD 101–106. <Link href="/scene/dacia" prefetch={false} className="shell-text-link">Enter the story →</Link> Six painted scenes and a five-question quiz. Narration is still to come.</p>
+          {paintedStories.map(story => (
+            <p key={story.id} className="shell-width pb-5 text-sm leading-relaxed">{story.title}. <Link href={`/scene/${story.id}`} prefetch={false} className="shell-text-link">Enter the story →</Link> Six painted scenes and a five-question quiz. Narration is still to come.</p>
+          ))}
         </section>
         <section className="shell-width journey-section" aria-labelledby="journey-title">
           <div className="journey-heading flex items-start justify-between gap-8">
