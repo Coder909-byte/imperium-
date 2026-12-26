@@ -33,5 +33,5 @@ test("the player links to the text edition, which can mark the story finished", 
 });
 
 test("unwritten provinces and fixtures have no text edition", async ({ request }) => {
-  for (const id of ["aegyptus", "placeholder", "nowhere"]) expect((await request.get(`/scene/${id}/text`)).status()).toBe(404);
+  for (const id of ["dacia", "placeholder", "nowhere"]) expect((await request.get(`/scene/${id}/text`)).status()).toBe(404);
 });

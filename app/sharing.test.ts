@@ -29,7 +29,7 @@ describe("sharing and indexing", () => {
     expect(metadata.robots).toBeUndefined();
   });
 
-  it.each(["aegyptus", "placeholder", "actor-stress"])("does not offer %s for indexing", async id => {
+  it.each(["dacia", "placeholder", "actor-stress"])("does not offer %s for indexing", async id => {
     expect(await sceneMetadata(id)).toMatchObject({ robots: { index: false } });
   });
 
