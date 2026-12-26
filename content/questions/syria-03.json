@@ -1,0 +1,42 @@
+{
+  "id": "syria-03",
+  "regionId": "syria",
+  "beatIds": [
+    "an-insult-from-the-wall"
+  ],
+  "era": "AD 272",
+  "difficulty": 1,
+  "prompt": "Who shot the man who insulted Aurelian?",
+  "options": [
+    {
+      "id": "syria-03-a",
+      "text": "Aurelian himself"
+    },
+    {
+      "id": "syria-03-b",
+      "text": "A Palmyrene deserter"
+    },
+    {
+      "id": "syria-03-c",
+      "text": "Zabdas"
+    },
+    {
+      "id": "syria-03-d",
+      "text": "A Persian archer"
+    }
+  ],
+  "correctOptionId": "syria-03-d",
+  "explanation": "A Persian in the Roman army offered to do it, took cover behind others and shot the man off the wall.",
+  "feedbackByOptionId": {
+    "syria-03-a": "The emperor only agreed to the offer. A Persian archer took the shot.",
+    "syria-03-b": "The archer was a Persian serving in the Roman army.",
+    "syria-03-c": "Zabdas was Zenobia's general, and on the other side of the wall.",
+    "syria-03-d": "He asked permission first, which is more manners than the man on the wall had shown."
+  },
+  "sources": [
+    {
+      "label": "Zosimus, New History 1.54 — the siege of Palmyra and the man on the wall.",
+      "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.54"
+    }
+  ]
+}

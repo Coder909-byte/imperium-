@@ -1,0 +1,42 @@
+{
+  "id": "syria-02",
+  "regionId": "syria",
+  "beatIds": [
+    "clubs-against-iron"
+  ],
+  "era": "AD 272",
+  "difficulty": 2,
+  "prompt": "What weapon surprised the armoured cavalry at Emesa?",
+  "options": [
+    {
+      "id": "syria-02-a",
+      "text": "Wooden clubs"
+    },
+    {
+      "id": "syria-02-b",
+      "text": "Fire arrows"
+    },
+    {
+      "id": "syria-02-c",
+      "text": "War elephants"
+    },
+    {
+      "id": "syria-02-d",
+      "text": "Scythed chariots"
+    }
+  ],
+  "correctOptionId": "syria-02-a",
+  "explanation": "Zosimus says troops from Palestine struck the mailed riders with clubs and staves.",
+  "feedbackByOptionId": {
+    "syria-02-a": "Iron scales were made to stop edges and points. Nobody had planned for a stick.",
+    "syria-02-b": "Arrows come later, at the wall of Palmyra. Here it was clubs.",
+    "syria-02-c": "No elephants came to Emesa. Men from Palestine came, with clubs.",
+    "syria-02-d": "A chariot would have been grander. It was a heavy piece of wood."
+  },
+  "sources": [
+    {
+      "label": "Zosimus, New History 1.53 — the battle at Emesa and the clubs of the Palestinians.",
+      "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.53"
+    }
+  ]
+}
