@@ -1,6 +1,6 @@
 # Atlas region inventory — updated 2026-10-25
 
-The repository contains **24 map provinces, eight authored playable campaigns, forty question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 16 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
+The repository contains **24 map provinces, nine authored playable campaigns, forty-five question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 15 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
 
 Era columns describe whether the province can be selected on that historical map, using the province's inclusive `heldFrom`/`heldTo`. They do not claim a scene is available. Totals are 1 / 5 / 23 / 9 for 350 BC / 200 BC / 117 AD / 486 AD. Direct named Coming soon routes remain accessible outside those historical ranges.
 
@@ -29,7 +29,7 @@ Era columns describe whether the province can be selected on that historical map
 | raetia | Raetia & Pannonia / Prov. Danuvianae | — | — | yes | — | `/scene/raetia` | Unauthored; Coming soon |
 | sardinia | Sardinia / Sardinia et Corsica | — | yes | yes | — | `/scene/sardinia` | Unauthored; Coming soon |
 | sicilia | Sicilia / Provincia Siciliae | — | yes | yes | — | `/scene/sicilia` | Unauthored; Coming soon |
-| syria | Syria / Provincia Syriae | — | — | yes | yes | `/scene/syria` | Unauthored; Coming soon |
+| syria | Syria / Provincia Syriae | — | — | yes | yes | `/scene/syria` | Six-beat AD 272 episode with a quiz; draft art, narration not yet recorded, owner review pending |
 
 `content/regions/placeholder.json` has five engine-test beats at `/scene/placeholder`; `actor-stress.json` has one performance-test beat at `/scene/actor-stress`. Both have civilisation `Test`, procedural art and no province polygon, so neither appears in the campaign catalog. The existing `?dev=1` placeholder link is still explicitly marked as development access. Germania is named in the PRD's proposed launch list but has neither a province file nor a scene file; it is not a hidden clickable region.
 
@@ -82,3 +82,7 @@ The atlas now offers seven stories. The 117 AD map shows 7 scene previews and 16
 ## Judaea — 2026-12-27
 
 The atlas now offers eight stories. The 117 AD map shows 8 scene previews and 15 provinces marked Coming soon. [Judaea status](regions/judaea-status.md) has the details and limits.
+
+## Syria — 2026-12-27
+
+The atlas now offers nine stories. The 117 AD map shows 9 scene previews and 14 provinces marked Coming soon. [Syria status](regions/syria-status.md) has the details and limits.
