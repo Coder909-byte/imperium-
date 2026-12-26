@@ -1,0 +1,42 @@
+{
+  "id": "britannia-01",
+  "regionId": "britannia",
+  "beatIds": [
+    "the-kings-will"
+  ],
+  "era": "AD 60–61",
+  "difficulty": 1,
+  "prompt": "Whom did Prasutagus name as heirs in his will?",
+  "options": [
+    {
+      "id": "britannia-01-a",
+      "text": "Boudica alone"
+    },
+    {
+      "id": "britannia-01-b",
+      "text": "The emperor Nero and the king's two daughters"
+    },
+    {
+      "id": "britannia-01-c",
+      "text": "The procurator Catus Decianus"
+    },
+    {
+      "id": "britannia-01-d",
+      "text": "The chief men of the Iceni"
+    }
+  ],
+  "correctOptionId": "britannia-01-b",
+  "explanation": "Tacitus says Prasutagus named Nero as heir along with his two daughters, hoping to protect his kingdom and household.",
+  "feedbackByOptionId": {
+    "britannia-01-a": "Tacitus names Nero and the two daughters as heirs. Boudica enters the story when the will is ignored.",
+    "britannia-01-b": "Half a kingdom was offered to keep the other half safe. Rome's officials did not stop at half.",
+    "britannia-01-c": "Catus was the tax official. The heirs were Nero and the daughters, though the province behaved as if it had inherited everything.",
+    "britannia-01-d": "The heirs were Nero and the daughters. The chief men lost their estates instead, which is close to the reverse."
+  },
+  "sources": [
+    {
+      "label": "Tacitus, Annals 14.31 — the will, the plundering and the grievances of the Iceni and Trinobantes. A Roman senator writing decades later, critical of how the province was run.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "britannia-04",
+  "regionId": "britannia",
+  "beatIds": [
+    "london-is-left"
+  ],
+  "era": "AD 60–61",
+  "difficulty": 2,
+  "prompt": "Why did Suetonius Paulinus leave London?",
+  "options": [
+    {
+      "id": "britannia-04-a",
+      "text": "He had been ordered back to Rome"
+    },
+    {
+      "id": "britannia-04-b",
+      "text": "He judged that he had too few troops to hold it"
+    },
+    {
+      "id": "britannia-04-c",
+      "text": "He believed Boudica had made peace"
+    },
+    {
+      "id": "britannia-04-d",
+      "text": "London was a colony with strong walls of its own"
+    }
+  ],
+  "correctOptionId": "britannia-04-b",
+  "explanation": "Tacitus says Suetonius considered his small numbers and chose to sacrifice one town to save the whole province.",
+  "feedbackByOptionId": {
+    "britannia-04-a": "The order to hand over his army came later. At London he counted his men and judged that he could not hold the town.",
+    "britannia-04-b": "He gave up one town to save the province. The town was not consulted.",
+    "britannia-04-c": "No peace was on offer. He left because his force was too small to hold the place.",
+    "britannia-04-d": "London was not a colony, and Tacitus mentions no walls to rely on. He left because he had too few troops."
+  },
+  "sources": [
+    {
+      "label": "Tacitus, Annals 14.33 — Suetonius gives up London, Verulamium falls, and the claim of about seventy thousand dead. Tacitus had family ties to a man who served under this governor.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+    }
+  ]
+}
