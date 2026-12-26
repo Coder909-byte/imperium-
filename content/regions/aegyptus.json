@@ -1,0 +1,400 @@
+{
+  "id": "aegyptus",
+  "name": "Aegyptus",
+  "latinName": "Aegyptus",
+  "episode": "The last queen of Egypt",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    33.36,
+    29.6
+  ],
+  "heldFrom": -30,
+  "heldTo": null,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "harbour",
+        "asset": "aegyptus/harbour.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "night-city",
+        "asset": "aegyptus/night-city.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "fleet",
+        "asset": "aegyptus/fleet.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "monument",
+        "asset": "aegyptus/monument.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "gymnasium",
+        "asset": "aegyptus/gymnasium.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "chamber",
+        "asset": "aegyptus/chamber.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "a-tomb-full-of-treasure",
+      "year": "30 BC",
+      "sortYear": -30,
+      "headline": "A tomb full of treasure",
+      "body": "The sea battle at Actium is lost, and the war has followed Antony and Cleopatra home to Alexandria. Octavian, whom Plutarch calls Caesar, is marching on the city from the east. Cleopatra has built herself a tomb beside the temple of Isis. She moves her treasure into it and packs the space around it with torch-wood and tow. The meaning is plain: press me, and it burns. So Octavian keeps writing to her kindly. Dio says he wants the money, and he wants the queen alive to walk in his triumph.",
+      "visibleLayers": [
+        "harbour"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.16,
+          "y": 0.03,
+          "scale": 1.12
+        },
+        "x": 0.14,
+        "y": 0.08,
+        "scale": 1.04,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Plutarch, Life of Antony 74 — the treasure in the tomb, the offers and Antony's cavalry success. A Greek biography written more than a century later, interested in character above all.",
+          "url": "https://lexundria.com/plut_ant/74/prr"
+        },
+        {
+          "label": "Cassius Dio, Roman History 51.5–11 — wealth gathered from shrines, secret offers, and Octavian's wish for both the treasure and the queen. Hostile to Cleopatra, and written over two centuries later.",
+          "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/51*.html"
+        },
+        {
+          "label": "Reading the scene: the city is Thomas Cole's imagined classical harbour of 1836, not a view of Alexandria. It is used because no reliable picture of the royal harbour survives. The crowds on its quays belong to Cole's painting and not to this story."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.2,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "one-good-day-one-bad-night",
+      "year": "30 BC",
+      "sortYear": -30,
+      "headline": "One good day, one bad night",
+      "body": "Antony rides out and beats Octavian's cavalry near the hippodrome. He comes back to the palace still in his armour, kisses Cleopatra and presents his bravest soldier to her. She rewards the man. That night he deserts to Octavian. At supper Antony tells the slaves to pour generously, since tomorrow they may be serving someone else. Around midnight, Plutarch writes, people hear music and shouting pass through the city and out by the gate that faces the enemy. Some say it is Antony's own god, Dionysus, leaving him.",
+      "visibleLayers": [
+        "night-city"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.14,
+          "y": 0.06,
+          "scale": 1.04
+        },
+        "x": -0.1,
+        "y": 0.1,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Plutarch, Life of Antony 74 — the treasure in the tomb, the offers and Antony's cavalry success. A Greek biography written more than a century later, interested in character above all.",
+          "url": "https://lexundria.com/plut_ant/74/prr"
+        },
+        {
+          "label": "Plutarch, Life of Antony 75 — the last supper and the sounds in the night. Plutarch reports the departing god as an interpretation people made, not as a fact.",
+          "url": "https://lexundria.com/plut_ant/75/prr"
+        },
+        {
+          "label": "Reading the scene: the city is Thomas Cole's imagined classical harbour of 1836, not a view of Alexandria. It has been darkened and the torches were added. The procession is a story told about the night before a defeat, and it is shown only as lights."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.3,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-oars-go-up",
+      "year": "30 BC",
+      "sortYear": -30,
+      "headline": "The oars go up",
+      "body": "At daybreak Antony stands on high ground and watches his ships row out to meet the enemy. They come close. Then his crews lift their oars in salute. Octavian's crews salute them back, and the two fleets become one and turn towards the city. His cavalry deserts as he watches. His infantry fights and loses. Antony goes back into Alexandria shouting that Cleopatra has betrayed him. Dio says she had. Plutarch only says that Antony believed it.",
+      "visibleLayers": [
+        "fleet"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.12,
+          "y": 0.0,
+          "scale": 1.03
+        },
+        "x": 0.12,
+        "y": 0.05,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Plutarch, Life of Antony 76 — the ships that changed sides, the false message, Eros and Antony's wound.",
+          "url": "https://lexundria.com/plut_ant/76/prr"
+        },
+        {
+          "label": "Cassius Dio, Roman History 51.10 — a different version, in which Cleopatra herself arranges the desertion of the fleet and means the false message to make Antony kill himself.",
+          "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/51*.html"
+        },
+        {
+          "label": "Reading the scene: the ships are drawn, not reconstructed, and their number is composition. The raised oars show the salute that Plutarch describes. Warships often lowered or left their sails before battle; these carry them so the two sides can be told apart."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.42,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-high-window",
+      "year": "30 BC",
+      "sortYear": -30,
+      "headline": "The high window",
+      "body": "Cleopatra shuts herself in the tomb and sends word that she is dead. Antony believes the message. He asks his slave Eros to kill him, as Eros once promised. Eros draws the sword, turns away and kills himself. Antony stabs himself in the belly and does it badly. Then a second message comes: she is alive. The tomb doors are sealed, so he is tied to ropes, and Cleopatra and two women haul him up to a window while people watch from below. He dies inside, with her.",
+      "visibleLayers": [
+        "monument"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": -0.02,
+          "scale": 1.02
+        },
+        "x": -0.06,
+        "y": 0.02,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Plutarch, Life of Antony 76 — the ships that changed sides, the false message, Eros and Antony's wound.",
+          "url": "https://lexundria.com/plut_ant/76/prr"
+        },
+        {
+          "label": "Plutarch, Life of Antony 77 — Antony is lifted by ropes to the window and dies in the tomb. The speeches are Plutarch's composition.",
+          "url": "https://lexundria.com/plut_ant/77/prr"
+        },
+        {
+          "label": "Cassius Dio, Roman History 51.10 — a different version, in which Cleopatra herself arranges the desertion of the fleet and means the false message to make Antony kill himself.",
+          "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/51*.html"
+        },
+        {
+          "label": "Reading the scene: the tomb is drawn from the story, which needs a sealed door and a high window. Its site and appearance are unknown. The litter hangs empty because the wounded man is not shown."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.24,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "one-caesar-too-many",
+      "year": "30 BC",
+      "sortYear": -30,
+      "headline": "One Caesar too many",
+      "body": "Octavian walks into Alexandria talking with Areius, a philosopher. In the gymnasium the people throw themselves down in front of him. He tells them, in Greek, that the city is forgiven: for Alexander who founded it, for its beauty, and to please his friend Areius. He goes to see Alexander's body. Then there is Caesarion, Cleopatra's son, said to be Julius Caesar's. Areius remarks that it is not good to have too many Caesars. The boy is lured back from the road to India and killed.",
+      "visibleLayers": [
+        "gymnasium"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.1,
+          "y": 0.05,
+          "scale": 1.1
+        },
+        "x": 0.12,
+        "y": 0.09,
+        "scale": 1.03,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "italia_civic",
+          "clip": "idle",
+          "x": -40,
+          "y": 200,
+          "scale": 0.32,
+          "depth": 0.76,
+          "flip": false,
+          "phase": 0
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": 230,
+          "y": 190,
+          "scale": 0.17,
+          "depth": 0.68,
+          "flip": true,
+          "phase": 0,
+          "count": 8,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              200,
+              110
+            ],
+            "jitter": 0.12
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": -300,
+          "y": 190,
+          "scale": 0.17,
+          "depth": 0.68,
+          "flip": false,
+          "phase": 900,
+          "count": 6,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              200,
+              110
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Plutarch, Life of Antony 80–81 — the pardon in the gymnasium, Areius, and the deaths of Antyllus and Caesarion. The link opens chapter 80; chapter 81 follows it.",
+          "url": "https://lexundria.com/plut_ant/80/prr"
+        },
+        {
+          "label": "Cassius Dio, Roman History 51.15–17 — Caesarion's death, the speech in Greek, Alexander's body, and the new government of Egypt.",
+          "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/51*.html"
+        },
+        {
+          "label": "Reading the scene: the city is Thomas Cole's imagined classical harbour of 1836, not a view of Alexandria. Its colonnade stands in for the gymnasium. The two men in conversation reuse the unnamed civic figures made for Italia and are not portraits. The soldiers' equipment is provisional."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.22,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-truth-no-one-knows",
+      "year": "30 BC",
+      "sortYear": -30,
+      "headline": "The truth no one knows",
+      "body": "Cleopatra visits Antony's grave, bathes and dines. A countryman brings a basket of figs, and the guards let him in. She sends Octavian a sealed letter asking to be buried beside Antony. By the time his men break in she is dead on a golden couch, with her women Iras and Charmion dying beside her. A snake in the figs, people said, or poison in a hollow comb. Plutarch says no one knows. Octavian grants the burial. Egypt becomes a Roman possession, closed to senators without his permission.",
+      "visibleLayers": [
+        "chamber"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.14,
+          "y": 0.05,
+          "scale": 1.05
+        },
+        "x": -0.14,
+        "y": 0.1,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Plutarch, Life of Antony 85 — the bath, the meal, the figs, the sealed tablet and the two attendants.",
+          "url": "https://lexundria.com/plut_ant/85/prr"
+        },
+        {
+          "label": "Plutarch, Life of Antony 86 — the asp, the other explanations, and the plain statement that no one knows the truth.",
+          "url": "https://lexundria.com/plut_ant/86/prr"
+        },
+        {
+          "label": "Cassius Dio, Roman History 51.14 — only slight pricks were found on her arm, and the accounts of the cause differ.",
+          "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/51*.html"
+        },
+        {
+          "label": "Cassius Dio, Roman History 51.15–17 — Caesarion's death, the speech in Greek, Alexander's body, and the new government of Egypt.",
+          "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/cassius_dio/51*.html"
+        },
+        {
+          "label": "Reading the scene: the walls are a real bedroom from a Roman villa near Pompeii, kept in New York, not a room in Alexandria. The couch, mantle, diadem and figs are drawn. The queen is not shown, and no snake is pictured because the accounts do not agree that there was one."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.18,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}

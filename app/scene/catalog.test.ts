@@ -21,6 +21,7 @@ describe("multiple campaign integration", () => {
   it("supplies safe campaign names, episode dates and quiz availability", () => {
     const catalog = readCampaignCatalog();
     expect(catalog).toEqual([
+      { id: "aegyptus", name: "Aegyptus", episode: "The last queen of Egypt", beatCount: 6, year: "30 BC", quizAvailable: true },
       { id: "britannia", name: "Britannia", episode: "The revolt of Boudica", beatCount: 6, year: "AD 60–61", quizAvailable: true },
       { id: "gallia", name: "Gallia", episode: "The siege of Alesia", beatCount: 6, year: "52 BC", quizAvailable: true },
       { id: "italia", name: "Italia", episode: "The Rubicon crisis", beatCount: 6, year: "January 49 BC", quizAvailable: true },
@@ -38,6 +39,18 @@ describe("multiple campaign integration", () => {
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
     // The violence of beat two is told, so she must not be staged in it.
     expect(region.beats[1].actors.map(actor => actor.rig)).not.toContain("britannia_boudica");
+  });
+
+  it("gives every Aegyptus beat its own approved backdrop and never stages the two deaths", () => {
+    const region = loadRegionContent("aegyptus");
+    if (!region) throw new Error("Aegyptus missing");
+    const scene = buildSceneProps(region, loadRigs(), loadManifest());
+    expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
+    expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/aegyptus/"))).toBe(true);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["italia_civic", "roman_infantry"]);
+    expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
+    expect(region.beats[3].actors).toEqual([]);
+    expect(region.beats[5].actors).toEqual([]);
   });
 
   it("adapts complete Italia art/audio while preserving the approved prose and linked citations", () => {

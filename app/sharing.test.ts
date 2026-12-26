@@ -14,6 +14,7 @@ describe("sharing and indexing", () => {
     expect(urls).toContain(`${siteOrigin()}/scene/gallia`);
     expect(urls).toContain(`${siteOrigin()}/scene/italia`);
     expect(urls).toContain(`${siteOrigin()}/scene/britannia`);
+    expect(urls).toContain(`${siteOrigin()}/scene/aegyptus`);
     expect(urls).toContain(`${siteOrigin()}/scene/gallia/text`);
     expect(urls.join()).not.toMatch(/placeholder|actor-stress|profile|login|dev/);
   });
