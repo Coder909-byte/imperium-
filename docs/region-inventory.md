@@ -1,13 +1,13 @@
 # Atlas region inventory — updated 2026-10-25
 
-The repository contains **24 map provinces, nine authored playable campaigns, forty-five question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 15 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
+The repository contains **24 map provinces, ten authored playable campaigns, fifty question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 14 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
 
 Era columns describe whether the province can be selected on that historical map, using the province's inclusive `heldFrom`/`heldTo`. They do not claim a scene is available. Totals are 1 / 5 / 23 / 9 for 350 BC / 200 BC / 117 AD / 486 AD. Direct named Coming soon routes remain accessible outside those historical ranges.
 
 | Region ID | Province / Latin label | 350 BC | 200 BC | 117 AD | 486 AD | Route | Authored content / asset readiness |
 |---|---|---|---|---|---|---|---|
 | aegyptus | Aegyptus / Aegyptus | — | — | yes | yes | `/scene/aegyptus` | Six-beat 30 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
-| africa_prov | Africa / Africa Proconsularis | — | — | yes | — | `/scene/africa_prov` | Unauthored; Coming soon |
+| africa_prov | Africa / Africa Proconsularis | — | — | yes | — | `/scene/africa_prov` | Six-beat c. AD 158 episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | anatolia | Cappadocia & Pontus / Cappadocia et Pontus | — | — | yes | yes | `/scene/anatolia` | Unauthored; Coming soon |
 | armenia | Armenia / Armenia | — | — | yes | — | `/scene/armenia` | Unauthored; Coming soon |
 | asia | Asia / Provincia Asiae | — | — | yes | yes | `/scene/asia` | Unauthored; Coming soon |
@@ -86,3 +86,7 @@ The atlas now offers eight stories. The 117 AD map shows 8 scene previews and 15
 ## Syria — 2026-12-27
 
 The atlas now offers nine stories. The 117 AD map shows 9 scene previews and 14 provinces marked Coming soon. [Syria status](regions/syria-status.md) has the details and limits.
+
+## Africa — 2026-12-27
+
+The atlas now offers ten stories. The 117 AD map shows 10 scene previews and 13 provinces marked Coming soon. [Africa status](regions/africa_prov-status.md) has the details and limits.
