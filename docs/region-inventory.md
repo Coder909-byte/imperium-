@@ -1,6 +1,6 @@
 # Atlas region inventory — updated 2026-10-25
 
-The repository contains **24 map provinces, seven authored playable campaigns, thirty-five question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 17 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
+The repository contains **24 map provinces, eight authored playable campaigns, forty question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 16 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
 
 Era columns describe whether the province can be selected on that historical map, using the province's inclusive `heldFrom`/`heldTo`. They do not claim a scene is available. Totals are 1 / 5 / 23 / 9 for 350 BC / 200 BC / 117 AD / 486 AD. Direct named Coming soon routes remain accessible outside those historical ranges.
 
@@ -21,7 +21,7 @@ Era columns describe whether the province can be selected on that historical map
 | graecia | Achaea / Achaea et Macedonia | — | — | yes | yes | `/scene/graecia` | Six-beat 147–146 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | hispania | Hispania / Hispaniae | — | yes | yes | — | `/scene/hispania` | Six-beat 136–133 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | italia | Italia / Italia | — | yes | yes | — | `/scene/italia` | Six-beat January 49 BC episode: editorially approved prose/citations, painted river/town/courtyard art, provisional commander/civic figures, six George recordings and five questions. Locally reviewable; final experience acceptance pending. |
-| judaea | Judaea / Iudaea | — | — | yes | yes | `/scene/judaea` | Unauthored; Coming soon |
+| judaea | Judaea / Iudaea | — | — | yes | yes | `/scene/judaea` | Six-beat AD 73–74 episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | latium | Latium / Ager Romanus | yes | — | — | — | `/scene/latium` | Unauthored; Coming soon |
 | mauretania | Mauretania / Mauretania | — | — | yes | — | `/scene/mauretania` | Unauthored; Coming soon |
 | mesopotamia | Mesopotamia / Mesopotamia | — | — | yes | — | `/scene/mesopotamia` | Unauthored; Coming soon |
@@ -78,3 +78,7 @@ The atlas now offers six stories. The 117 AD map shows 6 scene previews and 17 p
 ## Hispania — 2026-12-27
 
 The atlas now offers seven stories. The 117 AD map shows 7 scene previews and 16 provinces marked Coming soon. [Hispania status](regions/hispania-status.md) has the details and limits.
+
+## Judaea — 2026-12-27
+
+The atlas now offers eight stories. The 117 AD map shows 8 scene previews and 15 provinces marked Coming soon. [Judaea status](regions/judaea-status.md) has the details and limits.

@@ -19,7 +19,7 @@ Look before writing. If this database has been used before, back it up and check
 
 ```bash
 npm run db:migrate          # 0000 to 0003; adds tables, removes nothing
-npm run db:seed-questions   # thirty-five questions; safe to repeat
+npm run db:seed-questions   # forty questions; safe to repeat
 ```
 
 Migration 0002 changes the quiz tables from an early version. On an empty database that does not matter. On one with old quiz rows, read the file first.
@@ -30,7 +30,7 @@ Deploy `main` once its checks are green, then go through this list on the live a
 
 | Check | Expect |
 |---|---|
-| `/`, `/atlas`, `/scene/gallia`, `/scene/italia`, `/scene/britannia`, `/scene/aegyptus`, `/scene/dacia`, `/scene/graecia`, `/scene/hispania` | Load over HTTPS, with sound after the first click |
+| `/`, `/atlas`, `/scene/gallia`, `/scene/italia`, `/scene/britannia`, `/scene/aegyptus`, `/scene/dacia`, `/scene/graecia`, `/scene/hispania`, `/scene/judaea` | Load over HTTPS, with sound after the first click |
 | `/scene/gallia/text` | Full story with JavaScript turned off |
 | `/quiz/gallia` signed out, then sign up by email | Score appears, then its XP on `/profile` |
 | Google sign-in | Returns to the site signed in |

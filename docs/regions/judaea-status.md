@@ -1,0 +1,47 @@
+# Judaea — Masada, AD 73 or 74
+
+**2026-12-27: playable, without narration. The owner has not reviewed it yet.** The owner told Claude to keep building and merging without asking, and to check the work in the morning. Nothing here is accepted for looks, prose or history.
+
+## What is in place
+
+| Area | State |
+|---|---|
+| Story | Six beats, 410–482 characters each, with linked sources and a "Reading the scene" note on every beat. |
+| Scenery | Six different backdrops at 1600×686, marked as drafts. |
+| Figures | The Gallia infantry, unchanged, in beat two only. |
+| Sound | Italia's wind and the existing cloth cue, unchanged. |
+| Narration | **Not made.** The scene says "Narration pending" and autoplay uses reading time. |
+| Quiz | Five questions, 90 XP. |
+
+## Sources
+
+Josephus, *Jewish War* 7, from the description of the rock to the end of the siege, was read online through a reading tool. Modern doubts were read in an encyclopaedia summary, not in the scholars' own work.
+
+## How the pictures were made
+
+`scripts/prepare-judaea-art.py` takes skies from Cole's *Consummation* and Daubigny's landscape, and ground tones from Daubigny and the museum photograph of a Roman bedroom. The rock, palace, camps, ramp, walls and objects are brush strokes drawn by the script. No image-generation model was used. It needs `numpy` and `opencv-python-headless`.
+
+```bash
+<temporary-venv>/bin/python scripts/prepare-judaea-art.py <output-dir>
+```
+
+The WebP files are exported at quality 80. Each has a manifest row with its sources and hash.
+
+## Known limits
+
+| ID | Limit |
+|---|---|
+| JU-H1 | Josephus is the only ancient account of the siege. He was not there, and he wrote for Roman emperors. |
+| JU-H2 | Several scholars doubt the killings happened as he says. The last beat states this, and the quiz does not test them. |
+| JU-H3 | The year is given as AD 73 or 74. |
+| JU-H4 | Masada matters to many people today. A reader who knows the subject well should check the wording before release. |
+| JU-R1 | The rock and palace are drawn from the text and are not to scale. |
+| JU-R2 | Potsherds stand for the lots. Josephus does not say what the lots were. |
+| JU-R3 | The soldiers' equipment was made for Gallia and is provisional here. |
+| JU-R4 | The deaths are told in plain words and not pictured. |
+
+## Still to do
+
+1. Six narration recordings in the existing voice.
+2. The owner's verdict on the story, pictures and quiz.
+3. An outside history reader, shared with the other regions under [M11](../m11-launch-scope.md).
