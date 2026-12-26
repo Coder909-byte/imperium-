@@ -10,6 +10,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { BeatDirector } from "./BeatDirector";
 import { useSceneAudio } from "../audio/useSceneAudio";
 import { SceneCaptions } from "./SceneCaptions";
+import { SceneResume } from "./SceneResume";
 import { SceneArtDiagnostics } from "./SceneArtDiagnostics";
 import { cameraForBeat, LAYER_REVEAL_MS } from "./beatTiming";
 import { SCENE_SPACE } from "./sceneSpace";
@@ -32,6 +33,8 @@ export interface ScenePlayerProps {
   onExit: () => void;
   onQuiz?: () => void;
   onBeatChange?: (beatId: string) => void;
+  /** Beat to open on. An unknown ID opens at the beginning. */
+  initialBeatId?: string;
   /** Dev-only overrides (scene-lab) — the real /scene/[regionId] route never sets these. */
   forcedTier?: DeviceTier;
   forcedLut?: string;
@@ -39,7 +42,7 @@ export interface ScenePlayerProps {
   debugArt?: boolean;
 }
 
-export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
+export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, initialBeatId, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const rendererRef = useRef<SceneRenderer | null>(null);
   const cameraRef = useRef<Camera | null>(null);
@@ -54,7 +57,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, 
   // never actually re-set is the sanctioned way to construct one
   // long-lived non-React object per mount and still use it directly in
   // render/deps arrays, same shape as `[cache] = useState(() => new Map())`.
-  const [beatDirector] = useState(() => new BeatDirector(region.beats));
+  const [beatDirector] = useState(() => new BeatDirector(region.beats, region.beats.findIndex(({ id }) => id === initialBeatId)));
 
   const [engineReady, setEngineReady] = useState(false);
   const [renderError, setRenderError] = useState<string | null>(null);
@@ -299,6 +302,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, 
         ← Return to the map
       </button>
 
+      <SceneResume beatDirector={beatDirector} total={region.beats.length} />
       <SceneCaptions region={region} beat={beat} index={beatState.index} autoplay={beatState.autoplay} audio={audio}
         onQuiz={onQuiz ? () => { stopAudio(); onQuiz(); } : undefined}
         previous={() => beatDirector.previous()} next={() => beatDirector.next()} jumpTo={(index) => beatDirector.jumpTo(index)}

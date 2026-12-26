@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef } from "react";
+import { rememberLastBeat } from "./lastBeat";
 import { rememberBeat } from "./localProgress";
 import type { ProgressInput } from "./contracts";
 
@@ -14,6 +15,7 @@ export function useSceneProgress(regionId: string) {
   }, []);
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); flush(); }, [flush]);
   return useCallback((beatId: string) => {
+    rememberLastBeat(regionId, beatId);
     pending.current = rememberBeat(regionId, beatId) ?? { regionId, beatIds: [beatId] };
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(flush, 500);

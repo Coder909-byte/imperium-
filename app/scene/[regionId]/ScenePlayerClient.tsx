@@ -14,12 +14,14 @@
 // it also keeps Pixi out of any server-side bundle entirely. Separately
 // verified (see CLAUDE.md M4 entry) that this route's *client* bundle
 // doesn't leak into the atlas route either.
+import { useState } from "react";
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { useTransitionStore } from "@/engine/transition/transitionStore";
 import type { SceneRegion } from "@/engine/scene/types";
 import styles from "@/engine/scene/ScenePlayer.module.css";
 import { useSceneProgress } from "@/lib/quiz/useSceneProgress";
+import { resumeBeat } from "@/lib/quiz/lastBeat";
 
 const ScenePlayer = dynamic(() => import("@/engine/scene/ScenePlayer").then((mod) => mod.ScenePlayer), {
   ssr: false,
@@ -35,9 +37,12 @@ export function ScenePlayerClient({ region, quizAvailable = false, progressAvail
   const requestSweep = useTransitionStore((s) => s.requestSweep);
   const recordBeat = useSceneProgress(region.id);
 
+  // Read once: the player writes a new last beat as soon as it mounts.
+  const [initialBeatId] = useState(() => progressAvailable ? resumeBeat(region.id, region.beats.map(beat => beat.id)) : undefined);
+
   return <>
     {previewNotice && <aside role="note" className="border-b border-[#6e5c3b] bg-[#19150f] px-5 py-3 font-serif text-sm leading-relaxed text-[#f4ede0]">{previewNotice}</aside>}
-    <ScenePlayer region={region} onBeatChange={progressAvailable ? recordBeat : undefined}
+    <ScenePlayer region={region} initialBeatId={initialBeatId} onBeatChange={progressAvailable ? recordBeat : undefined}
     onQuiz={quizAvailable ? () => router.push(`/quiz/${region.id}`) : undefined}
     onExit={() => requestSweep(() => router.push("/atlas"))} />
   </>;
