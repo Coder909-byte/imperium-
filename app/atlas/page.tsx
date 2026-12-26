@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import Link from "next/link";
+import { preload } from "react-dom";
 import { AtlasWithProgress } from "./AtlasWithProgress";
 import { readCampaignBeats } from "@/app/scene/catalog";
 import { loadAtlasContent } from "./loadContent";
@@ -19,6 +20,10 @@ export const metadata = publicMetadata({
 export default function AtlasPage() {
   const content = loadAtlasContent();
   const props = buildAtlasProps(content);
+
+  // The relief is the largest thing on the page and sits inside an SVG, where
+  // the browser gives it no early or high-priority fetch of its own.
+  if (props.physical.reliefUrl) preload(props.physical.reliefUrl, { as: "image", fetchPriority: "high" });
 
   return (
     <div className="min-h-screen bg-[#f1eadb] text-[#30271a]">
