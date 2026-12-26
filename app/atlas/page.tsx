@@ -29,11 +29,11 @@ export default function AtlasPage() {
     <div className="min-h-screen bg-[#f1eadb] text-[#30271a]">
       <a href="#main-content" className="sr-only z-50 bg-[#f1eadb] p-4 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to atlas</a>
       <header className="mx-auto flex max-w-[1576px] flex-wrap items-center justify-between gap-5 border-b border-[#c4b594] px-4 py-5 sm:px-8 lg:px-12">
-        <Link href="/" className="font-[family-name:var(--font-cinzel)] text-lg tracking-[.16em] focus-visible:outline-2 focus-visible:outline-offset-4">IMPERIUM</Link>
+        <Link href="/" prefetch={false} className="font-[family-name:var(--font-cinzel)] text-lg tracking-[.16em] focus-visible:outline-2 focus-visible:outline-offset-4">IMPERIUM</Link>
         <nav aria-label="Main navigation" className="flex items-center gap-5 text-sm sm:gap-8">
-          <Link href="/" className="hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Home</Link>
+          <Link href="/" prefetch={false} className="hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Home</Link>
           <Link href="/atlas#stories" prefetch={false} className="hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Stories</Link>
-          <Link href="/login" className="hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Log in <span aria-hidden="true">↗</span></Link>
+          <Link href="/login" prefetch={false} className="hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Log in <span aria-hidden="true">↗</span></Link>
         </nav>
       </header>
       <main id="main-content" className="mx-auto max-w-[1576px] px-4 pb-8 pt-8 sm:px-8 lg:px-12 lg:pt-10">
