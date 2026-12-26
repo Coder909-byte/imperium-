@@ -1,10 +1,12 @@
 import type { RefObject, KeyboardEvent } from "react";
 import { AtlasFilters } from "./AtlasFilters";
 import { AtlasFrame } from "./AtlasFrame";
-import type { AtlasMapProps } from "./types";
+import { LaurelWreath } from "./LaurelWreath";
+import type { AtlasMapProps, CompletedStories } from "./types";
 import styles from "./AtlasMap.module.css";
 
-interface AtlasCanvasProps extends Omit<AtlasMapProps, "eras"> {
+interface AtlasCanvasProps extends Omit<AtlasMapProps, "eras" | "completedStories"> {
+  completedStories: CompletedStories;
   eraLabel: string;
   heldIds: ReadonlySet<string>;
   hoveredId: string | null;
@@ -17,7 +19,7 @@ interface AtlasCanvasProps extends Omit<AtlasMapProps, "eras"> {
   handleProvinceKeyDown: (event: KeyboardEvent<SVGPathElement>, id: string) => void;
 }
 
-export function AtlasCanvas({ width, height, physical, provinces, cities, seas, eraLabel, heldIds, hoveredId, pathRefs, heldOverlayRefs, labelRefs, eraLabelRef, onHover, onSelect, handleProvinceKeyDown }: AtlasCanvasProps) {
+export function AtlasCanvas({ width, height, physical, provinces, cities, seas, completedStories, eraLabel, heldIds, hoveredId, pathRefs, heldOverlayRefs, labelRefs, eraLabelRef, onHover, onSelect, handleProvinceKeyDown }: AtlasCanvasProps) {
   return (
       <svg viewBox={`0 0 ${width} ${height}`} className={styles.svg} data-relief={Boolean(physical.reliefUrl)} role="group" aria-label={`Roman Empire, ${eraLabel}`}>
         <AtlasFilters />
@@ -59,7 +61,7 @@ export function AtlasCanvas({ width, height, physical, provinces, cities, seas, 
                 className={[styles.provinceBase, held ? styles.provinceInteractive : ""].filter(Boolean).join(" ")}
                 role={held ? "button" : undefined}
                 tabIndex={held ? 0 : undefined}
-                aria-label={held ? `${province.name} — ${province.scene ? "open scene preview" : "coming soon"}` : undefined}
+                aria-label={held ? `${province.name} — ${province.scene ? "open scene preview" : "coming soon"}${completedStories.has(province.id) ? ", story completed" : ""}` : undefined}
                 onMouseEnter={held ? () => onHover(province.id) : undefined}
                 onMouseLeave={held ? () => onHover(null) : undefined}
                 onFocus={held ? () => onHover(province.id) : undefined}
@@ -116,6 +118,14 @@ export function AtlasCanvas({ width, height, physical, provinces, cities, seas, 
           >
             {province.name}
           </text>
+        ))}
+
+        {provinces.filter((province) => completedStories.has(province.id)).map((province) => (
+          <g key={`wreath-${province.id}`} data-completed-wreath={province.id} aria-hidden="true" pointerEvents="none"
+            className={[styles.wreath, heldIds.has(province.id) ? styles.wreathHeld : ""].filter(Boolean).join(" ")}
+            transform={`translate(${province.labelX} ${province.labelY - 25})`}>
+            <LaurelWreath />
+          </g>
         ))}
 
         {cities.map((city) => (

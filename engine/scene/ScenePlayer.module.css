@@ -188,4 +188,8 @@
   .controls { flex-wrap: wrap; gap: 0.5rem; }
 }
 
-.navButton:focus-visible, .autoplayButton:focus-visible, .pip:focus-visible, .exitButton:focus-visible, .sources summary:focus-visible { outline: 2px solid #e8c78b; outline-offset: 3px; }
+.navButton:focus-visible, .autoplayButton:focus-visible, .pip:focus-visible, .exitButton:focus-visible, .textLink:focus-visible, .sources summary:focus-visible { outline: 2px solid #e8c78b; outline-offset: 3px; }
+
+.resume { position: absolute; top: 3.4rem; left: 0.6rem; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; padding: 0.5rem 0.75rem; background: #0a0806; border: 1px solid #6e5c3b; color: #f4ede0; font-size: 0.85rem; }
+.resume p { margin: 0; }
+.textLink { padding: 0.4rem 0.25rem; color: #eed09e; font-size: 0.85rem; text-decoration: underline; }

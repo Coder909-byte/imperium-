@@ -36,6 +36,7 @@
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .legend i { display: inline-block; width: 22px; height: 13px; background: #c48d75; }
 .previewKey { border: 2px solid #754817; }
+.wreathKey { width: 22px; height: 22px; fill: #b98a1e; stroke: #4a2f08; stroke-width: .7; }
 .comingSoonKey { border: 1px dashed #3a2510; }
 .teaser { min-height: 3.8em; margin: 0 16px; padding: 12px 4px; border-top: 1px solid #c8b99c; font-family: Georgia, serif; font-size: .85rem; font-style: italic; line-height: 1.6; color: #453722; text-align: center; }
 @media (max-width: 1100px) {

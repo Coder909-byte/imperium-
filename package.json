@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "validate": "tsx scripts/validate-content.ts",
     "unproject": "tsx tools/unproject.cli.ts",
     "forge": "tsx tools/forge/cli.ts",
@@ -16,6 +16,7 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
+    "usage": "tsx scripts/usage-report.ts",
     "db:seed-questions": "tsx scripts/seed-questions.ts --write"
   },
   "dependencies": {
@@ -34,6 +35,7 @@
     "zustand": "^5.0.15"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.62.1",
     "@tailwindcss/postcss": "^4",
     "@types/d3-geo": "^3.1.1",

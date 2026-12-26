@@ -6,6 +6,7 @@ import { z } from "zod";
 import { QuizView } from "@/lib/quiz/contracts";
 import { clientError, quizRequest } from "@/lib/quiz/clientRequest";
 import { rememberQuiz } from "@/lib/quiz/localProgress";
+import { track } from "@/lib/usage/track";
 import { PROGRESSION } from "@/lib/quiz/progression";
 import { QuizQuestion } from "./QuizQuestion";
 import { QuizResults } from "./QuizResults";
@@ -52,6 +53,7 @@ export function QuizClient({ regionId, name, year }: { regionId: string; name: s
     try {
       const next = QuizView.parse(await quizRequest("/api/quiz/session", { regionId }));
       storeActive(next.id); setView(next); setIndex(0); setSelected(""); setResults(false);
+      track({ name: "quiz_started", regionId });
     } catch (cause) { setError(clientError(cause, "The quiz could not start. Check your connection and try again.")); }
     finally { setPending(false); }
   }
@@ -62,6 +64,7 @@ export function QuizClient({ regionId, name, year }: { regionId: string; name: s
     try {
       const next = QuizView.parse(await quizRequest("/api/quiz/answer", { sessionId: view.id, questionId: view.questions[index].id, optionId: selected }));
       setView(next);
+      if (next.finished) track({ name: "quiz_finished", regionId });
       if (next.finished && !next.authenticated && !rememberQuiz(next.id)) setStorageWarning(true);
     } catch (cause) { setError(clientError(cause, "Your answer could not be saved. Check your connection and submit it again.")); }
     finally { setPending(false); }

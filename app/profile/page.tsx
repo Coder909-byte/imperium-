@@ -7,6 +7,9 @@ import { profile } from "@/db/schema";
 import { ProfileView } from "@/app/_components/shell/ProfileView";
 import { LogoutButton } from "./LogoutButton";
 import { profileRecord } from "@/lib/quiz/profileData";
+import { privateMetadata } from "@/lib/site";
+
+export const metadata = privateMetadata("Your record — Imperium");
 
 export default async function ProfilePage() {
   const session = await auth.api.getSession({ headers: await headers() });

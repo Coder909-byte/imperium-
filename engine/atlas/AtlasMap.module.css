@@ -200,3 +200,8 @@
 .graticule { fill: none; stroke: #725a39; stroke-width: .5; stroke-opacity: .22; }
 .compassLabel { font-family: var(--font-cinzel), serif; font-size: 8px; fill: #544026; stroke: none; }
 .imprint { font-family: var(--font-cinzel), serif; font-size: 6px; letter-spacing: .14em; fill: #544026; }
+
+/* Gold on relief needs its own dark edge; the relief runs from pale sand to deep green. */
+.wreath { opacity: 0; transition: opacity 300ms ease; fill: #e3b341; stroke: #4a2f08; stroke-width: 0.7; stroke-linejoin: round; }
+.wreathHeld { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .wreath { transition: none; } }

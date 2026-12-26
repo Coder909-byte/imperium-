@@ -63,6 +63,10 @@ export function createProjection(
     );
 }
 
+// One decimal is at most 0.05 of a map unit: under a tenth of a pixel on
+// the 1000-unit map at full zoom, and the paths are most of the page weight.
+const PATH_DIGITS = 1;
+
 /**
  * Projects one geometry to an SVG path `d` string. `null` when the path
  * generator can't render the geometry at all (e.g. degenerate input) —
@@ -70,7 +74,7 @@ export function createProjection(
  * normalized first — see normalizeWinding.ts.
  */
 export function projectGeometry(geometry: GeoJSON.Geometry, projection: GeoProjection): string | null {
-  return geoPath(projection)(normalizeWinding(geometry));
+  return geoPath(projection).digits(PATH_DIGITS)(normalizeWinding(geometry));
 }
 
 export interface ProjectedFeature {
@@ -89,7 +93,7 @@ export function projectFeatureCollection(
   projection: GeoProjection,
   getId: (feature: GeoJSON.Feature, index: number) => string,
 ): ProjectedFeature[] {
-  const path = geoPath(projection);
+  const path = geoPath(projection).digits(PATH_DIGITS);
   const results: ProjectedFeature[] = [];
   collection.features.forEach((feature, index) => {
     if (!feature.geometry) return;

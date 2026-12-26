@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Imperium
 
-## Getting Started
+An interactive historical atlas. Pick a province on a period map, pass through the clouds into an animated scene that tells you what happened there, then take a five-question quiz on it.
 
-First, run the development server:
+Rome comes first. The rendering engine takes content as arguments, so another civilisation needs writing and art rather than new code.
+
+## What you can play
+
+| Region | Episode | Contents |
+|---|---|---|
+| Gallia | The siege of Alesia, 52 BC | Six narrated scenes and a quiz |
+| Italia | The Rubicon crisis, January 49 BC | Six narrated scenes and a quiz |
+
+The other 22 provinces are on the map and marked as coming soon. No account is needed for the atlas, the scenes or the quizzes. Signing in saves XP, rank, streak and history.
+
+## Run it locally
+
+You need Node.js 24 and a Postgres database.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm ci
+cp .env.example .env.local   # then fill in the values
+npm run db:migrate           # create the tables
+npm run db:seed-questions    # load the quiz questions
+npm run dev                  # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The atlas and scenes work without a database. Quizzes, sign-in and profiles need one.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Check it
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run typecheck
+npm run lint
+npm run validate   # content, rigs, transcripts, licences and asset budgets
+npm run test       # unit tests
+npm run build
+```
 
-## Learn More
+The browser tests in `e2e/` create accounts and quiz attempts, so they refuse to run against anything but a disposable local database. [Testing locally](docs/m9-testing.md) explains the setup.
 
-To learn more about Next.js, take a look at the following resources:
+## How it is organised
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Folder | Contents |
+|---|---|
+| `app/` | Next.js routes and API handlers |
+| `engine/` | Atlas, scene player, cloud transition and audio. Never imports `content/` |
+| `content/` | Regions, questions, borders and rigs as JSON, checked with Zod |
+| `db/`, `lib/` | Database schema, migrations, sign-in and quiz grading |
+| `tools/`, `scripts/` | Art pipeline, content checks and measurement scripts |
+| `docs/` | [Product plan](docs/PRD.md), [current status](docs/project-status.md) and [decision records](docs/adr/README.md) |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Sources and licences
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Every art and audio file is listed in [`content/assets/manifest.json`](content/assets/manifest.json) with its source and licence or approval. Each scene cites its historical sources in the player.

@@ -22,6 +22,12 @@ describe("BeatDirector", () => {
     expect(director.getSnapshot()).toEqual({ index: 0, autoplay: false });
   });
 
+  it("opens on a requested beat and falls back to the first for an invalid one", () => {
+    const beats = [makeBeat("a", 10), makeBeat("b", 10)];
+    expect(new BeatDirector(beats, 1).getSnapshot().index).toBe(1);
+    for (const invalid of [-1, 2, 0.5, Number.NaN]) expect(new BeatDirector(beats, invalid).getSnapshot().index).toBe(0);
+  });
+
   it("next/previous move the index and notify subscribers", () => {
     const director = new BeatDirector([makeBeat("a", 10), makeBeat("b", 10), makeBeat("c", 10)]);
     const listener = vi.fn();

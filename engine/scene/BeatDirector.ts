@@ -26,10 +26,11 @@ export class BeatDirector {
   private dwellTimer: ReturnType<typeof setTimeout> | null = null;
   private narrationStatus: NarrationStatus = "fallback";
 
-  constructor(beats: readonly SceneBeat[]) {
+  constructor(beats: readonly SceneBeat[], startIndex = 0) {
     if (beats.length === 0) throw new Error("BeatDirector requires at least one beat");
     this.beats = beats;
-    this.snapshot = { index: 0, autoplay: false };
+    const start = Number.isInteger(startIndex) && startIndex > 0 && startIndex < beats.length ? startIndex : 0;
+    this.snapshot = { index: start, autoplay: false };
   }
 
   getSnapshot = (): BeatDirectorSnapshot => this.snapshot;

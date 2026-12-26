@@ -1,6 +1,7 @@
 import { test, expect } from "@playwright/test";
 import postgres from "postgres";
 import { assertIsolatedTestDatabase } from "../lib/testDatabase";
+import { loadRegionContent } from "../app/scene/[regionId]/loadContent";
 import { bank, headers, startQuiz, answer, complete, signup } from "./quiz-helpers";
 
 const sql = postgres(assertIsolatedTestDatabase(process.env.DATABASE_URL), { prepare: false, max: 1 });
@@ -45,6 +46,21 @@ test("duplicate/concurrent submissions and concurrent completed sessions cannot 
   expect(counts).toMatchObject({ credits: 5, xp: 90 });
   const [answers] = await sql`select count(*)::int as count from quiz_answer where session_id = ${a.id}`;
   expect(answers.count).toBe(5);
+});
+
+test("a finished story is reported to its own account and to nobody else", async ({ request, playwright, baseURL }) => {
+  await signup(request);
+  const gallia = loadRegionContent("gallia");
+  if (!gallia) throw new Error("Gallia missing");
+  const beatIds = gallia.beats.map(beat => beat.id);
+  const completed = async (from: typeof request) => (await from.get("/api/progress/completed")).json();
+  await request.post("/api/progress/scene", { headers, data: { regionId: "gallia", beatIds: beatIds.slice(0, 5) } });
+  expect(await completed(request)).toEqual({ completed: [] });
+  await request.post("/api/progress/scene", { headers, data: { regionId: "gallia", beatIds: beatIds.slice(5) } });
+  expect(await completed(request)).toEqual({ completed: ["gallia"] });
+  const guest = await playwright.request.newContext({ baseURL });
+  expect(await completed(guest)).toEqual({ completed: [] });
+  await guest.dispose();
 });
 
 test("practice completion advances a UTC streak without new XP, with gaps resetting it", async ({ request }) => {

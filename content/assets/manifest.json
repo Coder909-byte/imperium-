@@ -1179,6 +1179,15 @@
     "notes": "Unmodified variable Cinzel, weights 400–900. Self-hosted with next/font/local only in the shell. Verified official ofl/cinzel/OFL.txt allows embedding and redistribution with its copyright and licence, retained beside font. Font software is OFL, not PD/CC0 art. SHA-256 f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34"
   },
   {
+    "file": "app/_components/shell/fonts/Cinzel-Medium-static.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf",
+    "licence": "SIL Open Font License 1.1",
+    "retrieved": "2026-12-27",
+    "artist": "Natanael Gama / The Cinzel Project Authors",
+    "institution": "Google Fonts / NDISCOVER",
+    "notes": "Static weight-500 instance of the repository's variable Cinzel, made with fontTools varLib.instancer (wght=500 --static). Used only to letter generated share images, whose renderer cannot read variable fonts. The upstream licence declares no Reserved Font Name; OFL text retained beside font. Not PD/CC0 art. Source SHA-256 f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34; output SHA-256 641cdc157cead658af1b8d6c16a5fdf904de632ab71a2c727006eaab87ade892"
+  },
+  {
     "file": "content/assets/shell/cole-consummation.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
     "licence": "Public domain",

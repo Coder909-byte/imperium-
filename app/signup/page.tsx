@@ -1,7 +1,7 @@
-import type { Metadata } from "next";
 import { AuthPage } from "@/app/_components/shell/AuthPage";
+import { privateMetadata } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Sign up — Imperium" };
+export const metadata = privateMetadata("Sign up — Imperium");
 
 export default function SignupPage() {
   return <AuthPage mode="signup" />;

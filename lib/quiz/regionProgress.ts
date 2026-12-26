@@ -1,4 +1,4 @@
-import { and, eq } from "drizzle-orm";
+import { and, eq, isNotNull } from "drizzle-orm";
 import { db } from "@/db";
 import { regionProgress } from "@/db/schema";
 import { loadRegionContent } from "@/app/scene/[regionId]/loadContent";
@@ -29,4 +29,10 @@ export async function saveRegion(userId: string, input: ProgressInput) {
     await lockProfile(tx, userId);
     await mergeRegion(tx, userId, input);
   });
+}
+
+export async function completedRegions(userId: string): Promise<string[]> {
+  const rows = await db.select({ regionId: regionProgress.regionId }).from(regionProgress)
+    .where(and(eq(regionProgress.userId, userId), isNotNull(regionProgress.completedAt)));
+  return rows.map(row => row.regionId);
 }

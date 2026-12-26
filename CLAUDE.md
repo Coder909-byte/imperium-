@@ -94,11 +94,12 @@ Enforced. Do not merge work that breaks these.
 ```bash
 npm run dev            # dev server
 npm run build          # production build
-npm run typecheck      # tsc --noEmit
+npm run typecheck      # next typegen, then tsc --noEmit
 npm run lint           # eslint
 npm run test           # vitest
 npm run test:e2e       # playwright
 npm run validate       # zod-validate all content/ JSON
+npm run usage -- 30    # story/quiz counts and faults for the last 30 days (reads only)
 npm run db:generate    # write a migration file from schema changes
 npm run db:migrate     # apply pending migrations in db/migrations/ to the database
 npm run db:push        # push schema directly, no migration file — throwaway experiments only, never part of a documented flow
@@ -114,6 +115,15 @@ npm run forge -- <file>  # source scan → scene plane (colour or alpha, see PRD
 - Write the test alongside the feature, not after.
 - When a decision from PRD §17 gets made, write a short ADR in `docs/adr/NNN-title.md`: context, decision, consequences. Three paragraphs is plenty.
 - If something in the PRD turns out to be wrong or impossible, say so and propose an alternative. Don't silently work around it.
+
+## Launch work — 2026-12-27 (newest; wins over the dated text below)
+
+The owner asked for the project to be finished as planned, so M11 is active and committing and pushing to a branch is authorized. Deploying, writing to a shared database and approving a new region's episode still need the owner. [Project status](docs/project-status.md) has the evidence, [the M11 checklist](docs/m11-launch-scope.md) has what remains, and [the launch runbook](docs/launch-runbook.md) has the release steps.
+
+- Commit in small, real steps. The owner does not want them squashed.
+- "Story completed" means every beat was viewed (ADR 021). Usage events must never carry identity (ADR 022); if they change, `/privacy` changes with them.
+- The atlas page must stay free of Zod and other validation code on first load. That kept its Lighthouse score above 90.
+- Next region: the [Britannia proposal](docs/regions/britannia-boudica-proposal.md) awaits the owner's decision. Write no prose or art before it.
 
 ## Current state — reconciled 2026-10-23; Italia production 2026-10-25; Italia continuation 2026-10-25
 
@@ -133,7 +143,7 @@ The repository wins over old summaries. [Project status](docs/project-status.md)
 | M8 | **Complete for the current owner-accepted Gallia visuals/narration**, including expanded scoped art, painted personnel and narration. Known representation/historical limits stay in the region record. |
 | M9 | **Quiz/progression complete and Gallia quiz owner-accepted.** |
 | M10 | **Implementation/local audio audit complete.** Existing M8 systems retained; no runtime rebuild needed. |
-| M11 | **Partially delivered**, with accepted shell/profile/atlas work, scoped accessibility, basic metadata/guards and CI already present. Remaining launch checklist is deferred behind region two. |
+| M11 | **Partially delivered.** Sharing, usage counts, fault reports, text editions, completion wreaths and resume were added 2026-12-27. What remains needs the owner, a real device or a live target; see the M11 checklist. |
 
 **Recorded evidence, not invented new passes:** 330 unit tests/44 files, typecheck/lint/39-file content validation/build, 18/18 M9 production browser checks, 12/12 M10 audio checks, full six-recording production autoplay/cleanup and desktop/narrow captures. Gallia references **2,124,928 bytes/31 files** (audio 1,653,554; narration 1,098,432); atlas actual gzip scripts **144,590 bytes**. Review reports document environment/limits. Gallia-checkpoint inventory: 24 province files, one authored campaign, two Test fixtures, five questions, four rigs (three painted drafts plus procedural `legionary`). No phone/Safari/GPU/4G/Lighthouse/live-Google/shared-target pass is inferred.
 

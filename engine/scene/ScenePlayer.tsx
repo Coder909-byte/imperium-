@@ -10,6 +10,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { BeatDirector } from "./BeatDirector";
 import { useSceneAudio } from "../audio/useSceneAudio";
 import { SceneCaptions } from "./SceneCaptions";
+import { SceneResume } from "./SceneResume";
 import { SceneArtDiagnostics } from "./SceneArtDiagnostics";
 import { cameraForBeat, LAYER_REVEAL_MS } from "./beatTiming";
 import { SCENE_SPACE } from "./sceneSpace";
@@ -26,12 +27,20 @@ import styles from "./ScenePlayer.module.css";
 
 const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
 
+export type SceneProblem = "scene_artwork" | "narration" | "ambience";
+
 export interface ScenePlayerProps {
   region: SceneRegion;
   /** Called on Escape or the exit control. Routing lives outside this component. */
   onExit: () => void;
   onQuiz?: () => void;
   onBeatChange?: (beatId: string) => void;
+  /** Reports a recoverable fault. Must be stable between renders. */
+  onProblem?: (kind: SceneProblem, cause?: unknown) => void;
+  /** Address of the same story as a plain article, when one exists. */
+  textHref?: string;
+  /** Beat to open on. An unknown ID opens at the beginning. */
+  initialBeatId?: string;
   /** Dev-only overrides (scene-lab) — the real /scene/[regionId] route never sets these. */
   forcedTier?: DeviceTier;
   forcedLut?: string;
@@ -39,7 +48,7 @@ export interface ScenePlayerProps {
   debugArt?: boolean;
 }
 
-export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
+export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, textHref, initialBeatId, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const rendererRef = useRef<SceneRenderer | null>(null);
   const cameraRef = useRef<Camera | null>(null);
@@ -54,7 +63,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, 
   // never actually re-set is the sanctioned way to construct one
   // long-lived non-React object per mount and still use it directly in
   // render/deps arrays, same shape as `[cache] = useState(() => new Map())`.
-  const [beatDirector] = useState(() => new BeatDirector(region.beats));
+  const [beatDirector] = useState(() => new BeatDirector(region.beats, region.beats.findIndex(({ id }) => id === initialBeatId)));
 
   const [engineReady, setEngineReady] = useState(false);
   const [renderError, setRenderError] = useState<string | null>(null);
@@ -71,6 +80,9 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, 
   useEffect(() => { onBeatChange?.(beat.id); }, [onBeatChange, beat.id]);
   const audio = useSceneAudio(region, beatDirector);
   const { stop: stopAudio } = audio;
+  const narrationFailed = audio.narrationStatus === "failed";
+  useEffect(() => { if (narrationFailed) onProblem?.("narration"); }, [narrationFailed, onProblem]);
+  useEffect(() => { if (audio.failed) onProblem?.("ambience"); }, [audio.failed, onProblem]);
   const exitScene = () => { stopAudio(); onExit(); };
 
   useEffect(() => {
@@ -158,12 +170,14 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, 
       });
 
       setEngineReady(true);
-    }).catch(() => {
+    }).catch((cause: unknown) => {
       layers.destroy();
       cameraRef.current?.destroy();
       cameraRef.current = null;
       renderer.destroy();
-      if (!cancelled) setRenderError("Scene artwork could not load. Reload to retry; the text and sources remain available.");
+      if (cancelled) return;
+      onProblem?.("scene_artwork", cause);
+      setRenderError("Scene artwork could not load. Reload to retry; the text and sources remain available.");
     });
 
     return () => {
@@ -299,7 +313,8 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, forcedTier, 
         ← Return to the map
       </button>
 
-      <SceneCaptions region={region} beat={beat} index={beatState.index} autoplay={beatState.autoplay} audio={audio}
+      <SceneResume beatDirector={beatDirector} total={region.beats.length} />
+      <SceneCaptions region={region} beat={beat} index={beatState.index} autoplay={beatState.autoplay} audio={audio} textHref={textHref}
         onQuiz={onQuiz ? () => { stopAudio(); onQuiz(); } : undefined}
         previous={() => beatDirector.previous()} next={() => beatDirector.next()} jumpTo={(index) => beatDirector.jumpTo(index)}
         toggleAutoplay={() => beatDirector.setAutoplay(!beatState.autoplay)} />

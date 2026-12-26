@@ -96,6 +96,18 @@ describe("scene audio lifecycle", () => {
     director.destroy();
   });
 
+  it("asks a bed to play once while it is still downloading, however many beats pass", () => {
+    const director = new AudioDirector(assets, "wind");
+    director.applyBeat("one", { bedIntensity: 0.2 });
+    director.activate();
+    const [wind] = instances as unknown as { active: boolean; play: ReturnType<typeof vi.fn> }[];
+    wind.active = false; // Howler reports not playing until the file has loaded
+    director.applyBeat("two", { bedIntensity: 0.4 });
+    director.applyBeat("three", { bedIntensity: 0.6 });
+    expect(wind.play).toHaveBeenCalledOnce();
+    director.destroy();
+  });
+
   it("honours initial mute, resumes only the bed on unmute and unloads everything once on exit", () => {
     vi.useFakeTimers();
     const director = new AudioDirector(assets, "wind", true);

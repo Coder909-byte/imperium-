@@ -35,6 +35,9 @@ export interface ProjectedSeaLabel {
   rotation: number;
 }
 
+/** Provinces whose story the reader has finished. Supplied after first paint. */
+export type CompletedStories = ReadonlySet<string>;
+
 export interface PhysicalLayers {
   reliefUrl?: string;
   graticule?: string;
@@ -52,4 +55,5 @@ export interface AtlasMapProps {
   cities: ProjectedCity[];
   seas: ProjectedSeaLabel[];
   eras: Era[]; // exactly four, chronological order — 350 BC, 200 BC, 117 AD, 486 AD
+  completedStories?: CompletedStories;
 }

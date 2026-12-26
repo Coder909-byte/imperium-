@@ -185,8 +185,8 @@ Every item is free. Where I recommend against something you already know, the re
 | Content | **JSON in-repo, Zod-validated** | Version-controlled content, CI-enforced schema. Authoring UI comes in v2. |
 | Assets | **Current: repository `public/assets/`, served by Next** | R2 was a proposed launch storage option; no R2 shipping integration is implemented. |
 | Hosting | **Proposed: Vercel; deployment unverified** | Choose/verify an authorized shipping setup and current terms during M11; this repository audit makes no live-deployment claim. |
-| Analytics | **Planned: PostHog** | Not implemented. M11 must resolve hosted/account constraints and verify events. |
-| Errors | **Planned: Sentry** | Not implemented. M11 must resolve setup and verify a release smoke event. |
+| Analytics | **First-party `usage_event` table** | Implemented; ADR 022 replaces the planned PostHog, which needs an account to ship. |
+| Errors | **First-party `usage_event` table** | Implemented; ADR 022 replaces the planned Sentry, which needs an account to ship. |
 | Fonts | **Self-hosted Cinzel (OFL), Georgia body** | Implemented shell/atlas typography; the root retains its existing Geist setup. EB Garamond was a plan, not installed shell work. |
 | Audio assets | **Approved wind/Kenney CC0 cues; scoped generated narration** | Specific-file rights, manifest and owner scope required. CC-BY is not an implied exception to the PD/CC0 rule; ADR 015 is a separate narration exception. |
 | Testing | **Vitest** + **Playwright** | Content schema validation is a CI gate. |
@@ -292,7 +292,7 @@ M9 authoring uses `content/questionSchema.ts`: exactly four distinct option IDs,
 - Held regions fill vermilion; labels fade in. Hover raises opacity and shows a one-line teaser.
 - Historical held status and scene availability are separate (ADR 010). Authored campaigns are labelled scene previews with solid outlines; unauthored provinces use dashed outlines and named Coming soon destinations. A dated preview catalog makes available campaigns discoverable from every map era.
 - Borders morph between eras via MorphSVG over ~900ms. Lost regions fade out, gained regions fade in.
-- **Pending M11-L6:** completed-region gold wreaths are specified but not implemented. Profile viewed-beat completion is not an atlas mark.
+- A completed region carries a gold laurel wreath in the eras that hold it. Completed means every beat was viewed, not that the quiz was passed (ADR 021).
 - **Implemented data source (ADR 002):** Natural Earth physical GeoJSON and self-authored province geometry, with approximate historical boundaries. GPL historical-basemaps was rejected; DARE remains an unadopted reference candidate. The realistic relief depicts modern geography, not verified ancient terrain.
 
 ### 8.2 Cloud transition
@@ -310,7 +310,7 @@ Clash-of-Clans style. Two cloud masses sweep in from left and right, meet, hold 
 - Pointer parallax on all planes; off under `prefers-reduced-motion`.
 - **Sources drawer** per beat. Costs nothing, buys enormous credibility with the audience most likely to pick you apart.
 - End card: "Test yourself on {Region}" / "Return to the map."
-- Debounced viewed-beat progress POSTs/local storage and account import are implemented. **Pending M11-L6:** last-beat scene resume; the current scene starts at index 0. Quiz resume is already implemented.
+- Debounced viewed-beat progress POSTs/local storage and account import are implemented. A part-read scene reopens at its last beat in the same browser and offers to start over (ADR 021). Quiz resume is also implemented.
 
 ### 8.4 Auth
 
@@ -420,7 +420,7 @@ Preserve M0–M11 and the existing additive M1.5 identifier. [The original plan/
 
 **Current priority, 2026-10-25:** finish the Italia/Rubicon region workstream ahead of M11. The six-beat outline/endpoint, exact prose and scoped art/use batch are owner-approved. The second playable campaign now includes six distinct interpreted settings across seven painted planes/provisional figures, six new George recordings and five server-graded questions. Final owner acceptance of the resulting Italia visuals/listening/quiz remains separate from editorial authorization; specific historical/external limits remain in [regional status](regions/italia-status.md). No development placeholders remain in Italia. Existing engine/progression systems are reused, with no reward/threshold change: Gallia 90 XP + Italia 80 XP = 170 XP maximum, still insufficient for every rank. [Production review](regions/italia-production-review.md) owns exact verification. No M11 launch implementation, Gallia cosmetic reopening, speculative engine expansion, commit/push/deploy or shared-data mutation is authorized. [ADR 019](adr/019-milestone-acceptance-and-region-workstreams.md) retains the sequencing decision.
 
-**M11 remainder:** [item-by-item audit](m11-launch-scope.md): advanced metadata/OG/sitemap/robots; analytics and monitoring setup; launch-wide accessibility/Read as text; completion wreaths/scene resume decisions; Lighthouse and actual-device/network/performance acceptance; approved target/provider/release checks and content-release review. Delivered design work is already complete. These are release checks/work, not new blockers on accepted Gallia or the owner's next-region priority.
+**M11 remainder (updated 2026-12-27; L1–L3, L5 and L6 are now delivered):** [item-by-item audit](m11-launch-scope.md): advanced metadata/OG/sitemap/robots; analytics and monitoring setup; launch-wide accessibility/Read as text; completion wreaths/scene resume decisions; Lighthouse and actual-device/network/performance acceptance; approved target/provider/release checks and content-release review. Delivered design work is already complete. These are release checks/work, not new blockers on accepted Gallia or the owner's next-region priority.
 
 ---
 
@@ -446,7 +446,7 @@ Low-end detection degrades to at most four rendered planes (distinct alternative
 - Every beat's text is real DOM, not baked into canvas. Screen readers get the full narrative.
 - Full keyboard nav: focusable atlas regions, arrow keys drive beats, Escape exits.
 - Captions meet 4.5:1 against the letterbox, not against the scene.
-- **Pending M11-L5:** a "Read as text" article/toggle; scene DOM captions are delivered, but this specified article is not.
+- "Read as text" links every scene to a server-rendered article with the same prose and sources.
 
 ---
 

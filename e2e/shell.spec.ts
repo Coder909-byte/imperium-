@@ -13,7 +13,7 @@ test("landing has honest availability, public CTAs and no scene runtime", async 
   expect(requests.some((url) => /fonts\.googleapis|fonts\.gstatic/.test(url))).toBe(false);
   await page.getByRole("link", { name: "Explore the Atlas", exact: false }).first().click();
   await expect(page).toHaveURL(/\/atlas$/);
-  await expect(page.getByRole("button", { name: "Open Gallia scene preview — 52 BC", exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Gallia 52 BC · 6 beats · Preview artwork", exact: true })).toBeVisible();
   await page.goto("/");
   await page.getByRole("link", { name: "Experience Gallia", exact: false }).first().click();
   await expect(page).toHaveURL(/\/scene\/gallia$/);

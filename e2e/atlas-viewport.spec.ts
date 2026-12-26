@@ -15,10 +15,10 @@ for (const width of [320, 390, 768, 1440]) {
     const before = await measure();
     await expect(page.getByRole("button", { name: "Zoom out", exact: true })).toBeDisabled();
     await page.getByRole("button", { name: "Zoom in", exact: true }).click();
-    await expect(page.getByRole("button", { name: "Reset map zoom" })).toHaveText("125%");
+    await expect(page.getByRole("button", { name: /reset map zoom/ })).toHaveText("125%");
     await expect.poll(async () => (await measure()).content / before.content).toBeCloseTo(1.25, 2);
     await expect.poll(async () => Math.abs((await measure()).centre - before.centre)).toBeLessThan(.01);
-    await page.getByRole("button", { name: "Reset map zoom" }).click();
+    await page.getByRole("button", { name: /reset map zoom/ }).click();
     await expect.poll(async () => (await measure()).content).toBe(before.content);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     for (const era of ["200 BC", "117 AD", "486 AD"]) {
@@ -29,7 +29,7 @@ for (const width of [320, 390, 768, 1440]) {
     }
     await page.getByRole("button", { name: "Switch main map to 117 AD", exact: true }).click();
     await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(23);
-    await expect(page.getByRole("button", { name: /Open Gallia scene preview/ })).toBeVisible();
+    await expect(page.getByRole("button", { name: /^Gallia 52 BC/ })).toBeVisible();
   });
 }
 
@@ -45,7 +45,7 @@ test("map can be panned with the keyboard, with bounded zoom and a centred reset
   const zoomIn = page.getByRole("button", { name: "Zoom in", exact: true });
   for (let i = 0; i < 4; i++) await zoomIn.click();
   await expect(zoomIn).toBeDisabled();
-  await expect(page.getByRole("button", { name: "Reset map zoom" })).toHaveText("200%");
-  await page.getByRole("button", { name: "Reset map zoom" }).click();
+  await expect(page.getByRole("button", { name: /reset map zoom/ })).toHaveText("200%");
+  await page.getByRole("button", { name: /reset map zoom/ }).click();
   await expect.poll(() => viewport.evaluate(el => Math.abs(el.scrollLeft - (el.scrollWidth - el.clientWidth) / 2))).toBeLessThan(2);
 });

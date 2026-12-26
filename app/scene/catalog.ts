@@ -15,7 +15,12 @@ export function readCampaignCatalog() {
       if (!loadProvinceMeta(id)) return [];
       const region = loadRegionContent(id);
       if (!region || region.civilisation === "Test") return [];
-      return [{ id: region.id, name: region.latinName, year: region.beats[0].year,
+      return [{ id: region.id, name: region.latinName, episode: region.episode ?? region.name, beatCount: region.beats.length, year: region.beats[0].year,
         quizAvailable: questions.filter(question => question.regionId === id).length === 5 }];
     });
+}
+
+/** Beat IDs per campaign, so the atlas can tell a finished story from a started one. */
+export function readCampaignBeats(): Record<string, string[]> {
+  return Object.fromEntries(readCampaignCatalog().map(({ id }) => [id, loadRegionContent(id)?.beats.map(beat => beat.id) ?? []]));
 }
