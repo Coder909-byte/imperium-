@@ -8,101 +8,12 @@ Buildings, wreckage, fire and smoke are brush strokes drawn by this script, so
 every added shape can be read, changed and reproduced. Nothing here is a survey
 of a real site. Each plane has a fixed seed and renders the same every time.
 """
-from pathlib import Path
-import sys
 import cv2
 import numpy as np
-
-W, H = 1600, 686
-ROOT = Path(__file__).resolve().parent.parent / "content/assets"
-SOURCES = {
-    "road": ROOT / "staging/gallia/daubigny-source.jpg",
-    "pond": ROOT / "staging/italia/met-river-source.jpg",
-    "city": ROOT / "shell/cole-consummation.webp",
-}
-
-
-def load(name):
-    return cv2.imread(str(SOURCES[name])).astype(np.float32) / 255
-
-
-def crop(image, x, y, width, flip=False, size=(W, H)):
-    height = round(width * size[1] / size[0])
-    part = image[y:y + height, x:x + width]
-    if part.shape[:2] != (height, width):
-        raise ValueError(f"crop leaves the painting: {part.shape} for {width}x{height}")
-    part = cv2.resize(part, size, interpolation=cv2.INTER_CUBIC if width < size[0] else cv2.INTER_AREA)
-    return np.clip(part[:, ::-1] if flip else part, 0, 1).copy()
-
-
-def noise(rng, scale, shape=(H, W)):
-    """Smooth layered noise in 0..1; scale is the largest blob in pixels."""
-    total = np.zeros(shape, np.float32)
-    weight = 1.0
-    while scale >= 3:
-        cells = rng.random((shape[0] // scale + 3, shape[1] // scale + 3)).astype(np.float32)
-        total += weight * cv2.resize(cells, (shape[1], shape[0]), interpolation=cv2.INTER_CUBIC)
-        weight, scale = weight * 0.55, scale // 2
-    low, high = np.percentile(total, [1, 99])
-    return np.clip((total - low) / (high - low), 0, 1)
-
-
-def blend(image, colour, mask):
-    mask = np.clip(mask, 0, 1)[..., None]
-    image[:] = image * (1 - mask) + np.asarray(colour, np.float32) * mask
-
-
-def bgr(text):
-    return np.array([int(text[i:i + 2], 16) for i in (5, 3, 1)], np.float32) / 255
-
-
-def brush(image, rng, start, end, colour, width, opacity=0.85):
-    """One loaded stroke: parallel bristles that vary in tone and run dry."""
-    start, end = np.asarray(start, float), np.asarray(end, float)
-    along = end - start
-    length = max(1.0, float(np.hypot(*along)))
-    across = np.array([-along[1], along[0]]) / length
-    reach = int(width + 4)
-    x0, y0 = np.floor(np.minimum(start, end)).astype(int) - reach
-    x1, y1 = np.ceil(np.maximum(start, end)).astype(int) + reach
-    x0, y0, x1, y1 = max(x0, 0), max(y0, 0), min(x1, image.shape[1]), min(y1, image.shape[0])
-    if x1 <= x0 or y1 <= y0:
-        return
-    paint = image[y0:y1, x0:x1].copy()
-    for offset in np.arange(-width / 2, width / 2 + 0.5, 1.6):
-        a = start + across * offset + along * rng.uniform(0, 0.08) - (x0, y0)
-        b = end + across * offset - along * rng.uniform(0, 0.16) - (x0, y0)
-        tone = np.clip(colour * rng.uniform(0.8, 1.2) + rng.normal(0, 0.012), 0, 1)
-        cv2.line(paint, np.round(a * 16).astype(int), np.round(b * 16).astype(int), tone.tolist(), 2, cv2.LINE_AA, 4)
-    image[y0:y1, x0:x1] = image[y0:y1, x0:x1] * (1 - opacity) + paint * opacity
-
-
-def fill_strokes(image, rng, polygon, colours, direction, width, length, coverage=5.0):
-    """Cover a polygon with strokes, shading from its first colour to its last."""
-    polygon = np.asarray(polygon, np.float32)
-    x, y, w, h = cv2.boundingRect(polygon)
-    layer = image.copy()
-    for _ in range(int(coverage * w * h / (width * length)) + 12):
-        point = np.array([rng.uniform(x, x + w), rng.uniform(y, y + h)])
-        place = np.clip((point[0] - x) / max(w, 1), 0, 0.999) * (len(colours) - 1)
-        base = colours[int(place)] * (1 - place % 1) + colours[int(place) + 1] * (place % 1) if len(colours) > 1 else colours[0]
-        heading = np.asarray(direction(point) if callable(direction) else direction, float)
-        heading = heading / np.hypot(*heading) * length * rng.uniform(0.6, 1.2)
-        brush(layer, rng, point - heading / 2, point + heading / 2, base * rng.uniform(0.72, 1.2), width)
-    mask = np.zeros(image.shape[:2], np.float32)
-    cv2.fillPoly(mask, [np.round(polygon * 16).astype(int)], 1.0, cv2.LINE_AA, 4)
-    mask = cv2.GaussianBlur(mask, (0, 0), 0.9)[..., None]
-    image[:] = image * (1 - mask) + layer * mask
-
+from scene_paint import H, W, bgr, brush, crop, fill_strokes, flames, grade, load, noise, remove, render, shadow, smoke
 
 THATCH = [bgr("#8f7a4c"), bgr("#6f5b38"), bgr("#3a2f21")]
 DAUB = [bgr("#8a7455"), bgr("#6a5640"), bgr("#3d3226")]
-
-
-def shadow(image, x, y, width, height, strength=0.55):
-    mask = np.zeros(image.shape[:2], np.float32)
-    cv2.ellipse(mask, (int(x), int(y)), (int(width), int(height)), 0, 0, 360, 1.0, -1, cv2.LINE_AA)
-    blend(image, bgr("#14130e"), cv2.GaussianBlur(mask, (0, 0), max(2, height / 2)) * strength)
 
 
 def roundhouse(image, rng, x, y, radius, door=True, tone=1.0):
@@ -138,61 +49,6 @@ def timber_house(image, rng, x, y, width, height, burning=False):
     for place in (0.2, 0.62):
         opening = [(x + width * place, y - height * 0.2), (x + width * place, y - height * 0.7), (x + width * (place + 0.16), y - height * 0.7), (x + width * (place + 0.16), y - height * 0.2)]
         fill_strokes(image, rng, opening, [bgr("#f08a2e") if burning else bgr("#15110d")], (0, 1), 4, height * 0.25)
-
-
-def flames(image, rng, x, y, width, height, count=60):
-    """Tapered strokes from red to pale yellow, with their glow on nearby paint."""
-    glow = np.zeros(image.shape[:2], np.float32)
-    cv2.ellipse(glow, (int(x), int(y - height * 0.35)), (int(width * 0.8), int(height * 0.7)), 0, 0, 360, 1.0, -1)
-    glow = cv2.GaussianBlur(glow, (0, 0), max(6, height * 0.42))[..., None]
-    image[:] = np.clip(image + glow * bgr("#ff7a22") * 0.42, 0, 1)
-    layer, touched = image.copy(), np.zeros(image.shape[:2], np.float32)
-    for tint, size in (("#8f2a0c", 1.0), ("#d9571a", 0.8), ("#ff9a35", 0.56), ("#ffdf94", 0.3)):
-        for _ in range(count):
-            spread = np.clip(rng.normal(0, 0.36), -0.9, 0.9)
-            tall = height * size * rng.uniform(0.3, 1.0) * max(0.18, 1 - spread * spread * 1.4)
-            sway, lean = rng.uniform(-0.1, 0.1) * tall, rng.uniform(0.02, 0.24) * tall
-            foot = np.array([x + spread * width * 0.62, y + rng.uniform(-3, 5)])
-            thick = max(2.5, width * 0.075 * size)
-            path = [foot + (sway * np.sin(t * 5) + lean * t * t, -tall * t) for t in np.linspace(0, 1, 7)]
-            for step, (a, b) in enumerate(zip(path, path[1:])):
-                ends, weight = (np.round(a * 16).astype(int), np.round(b * 16).astype(int)), max(1, round(thick * (1 - step / 6.5)))
-                cv2.line(layer, *ends, (bgr(tint) * rng.uniform(0.85, 1.1)).tolist(), weight, cv2.LINE_AA, 4)
-                cv2.line(touched, *ends, 1.0, weight + 2, cv2.LINE_AA, 4)
-        layer = cv2.GaussianBlur(layer, (0, 0), 1.1)
-    touched = cv2.GaussianBlur(touched, (0, 0), 1.4)[..., None]
-    image[:] = image * (1 - touched) + np.clip(layer, 0, 1) * touched
-
-
-def smoke(image, rng, x, y, width, height, colour="#2b2623", strength=0.8, lean=0.35):
-    """A rising column that widens and leans with the wind."""
-    ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
-    rise = np.clip((y - ys) / height, 0, 1.2)
-    wander = (noise(rng, 160) - 0.5) * width * 0.9 * rise
-    centre = x + lean * height * rise ** 1.4 + wander
-    spread = width * (0.22 + 0.9 * rise)
-    body = np.exp(-((xs - centre) / spread) ** 2) * (ys < y) * np.clip(1.15 - rise, 0, 1) * np.clip(rise * 9, 0, 1)
-    billow = noise(rng, 90)
-    mask = np.clip(body * (0.45 + billow * 1.1), 0, 1) * strength
-    light = bgr(colour)[None, None] * (0.75 + 0.75 * noise(rng, 60)[..., None])
-    image[:] = image * (1 - mask[..., None]) + np.clip(light, 0, 1) * mask[..., None]
-
-
-def grade(image, rng, tint="#ffffff", gamma=1.0, saturation=1.0):
-    image = np.clip(image, 0, 1) ** gamma
-    grey = image.mean(axis=2, keepdims=True)
-    image = (grey + (image - grey) * saturation) * bgr(tint)
-    # One canvas weave over sources and additions keeps their surfaces alike.
-    weave = cv2.GaussianBlur(rng.normal(0, 1, (H, W)).astype(np.float32), (0, 0), 0.8)
-    return np.clip(image * (1 + 0.035 * weave[..., None]), 0, 1)
-
-
-def remove(image, boxes):
-    mask = np.zeros(image.shape[:2], np.uint8)
-    for x, y, w, h in boxes:
-        mask[y:y + h, x:x + w] = 255
-    fixed = cv2.inpaint((image * 255).astype(np.uint8), mask, 7, cv2.INPAINT_TELEA)
-    return fixed.astype(np.float32) / 255
 
 
 # Nineteenth-century details in Daubigny's painting, in its own pixels.
@@ -419,11 +275,4 @@ def cloaked_figure(rng):
 PLANES = {"farmstead": farmstead, "plundered-house": plundered, "colony": colony, "london": london, "narrow-ground": narrow_ground, "burned-land": burned_land, "boudica": cloaked_figure}
 
 if __name__ == "__main__":
-    output = Path(sys.argv[1])
-    output.mkdir(parents=True, exist_ok=True)
-    for index, (name, paint) in enumerate(PLANES.items()):
-        if len(sys.argv) > 2 and name not in sys.argv[2:]:
-            continue
-        result = paint(np.random.default_rng(6100 + index))
-        cv2.imwrite(str(output / f"{name}.png"), np.round(result * 255).astype(np.uint8))
-        print(name, flush=True)
+    render(PLANES, 6100)
