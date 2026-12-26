@@ -1,0 +1,351 @@
+{
+  "id": "germania",
+  "name": "Germania",
+  "latinName": "Germania",
+  "episode": "Varus and the three legions",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    8.1,
+    52.0
+  ],
+  "heldFrom": 85,
+  "heldTo": 476,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "dinner-in-the-tent",
+        "asset": "germania/dinner-in-the-tent.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "wagons-in-the-forest",
+        "asset": "germania/wagons-in-the-forest.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "storm-in-the-trees",
+        "asset": "germania/storm-in-the-trees.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "burned-wagons",
+        "asset": "germania/burned-wagons.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "fort-at-night",
+        "asset": "germania/fort-at-night.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "mask-in-the-ground",
+        "asset": "germania/mask-in-the-ground.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "friends-at-dinner",
+      "year": "AD 9",
+      "sortYear": 9,
+      "headline": "Friends at dinner",
+      "body": "Varus governs the land beyond the Rhine for the emperor Augustus. He thinks the hard part is over. When German villages ask for soldiers to guard a road or catch robbers, he sends some, until his army is spread thinly all over the place. Two German nobles, Arminius and Segimer, often eat at his table. They are planning to destroy him. Some people tell Varus so. He tells them off for being nervous and for saying bad things about his friends. Then news comes of a revolt a long way off.",
+      "visibleLayers": [
+        "dinner-in-the-tent"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.08,
+          "y": 0.02,
+          "scale": 1.02
+        },
+        "x": 0.06,
+        "y": -0.08,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 56.19 — the scattered garrisons, the dinner guests and the ignored warning. Dio wrote about two hundred years later.",
+          "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.2"
+        },
+        {
+          "label": "Reading the scene: the tent, couches and cups are drawn. Dio says they shared his table but does not describe the room."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.18,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "bring-the-family",
+      "year": "AD 9",
+      "sortYear": 9,
+      "headline": "Bring the family",
+      "body": "Varus sets out to deal with it, and marches as if it were peacetime. There are wagons and pack animals, and a great many women, children and servants. His German friends see him off, then ask to be excused. They will collect some troops, they say, and catch him up. The road goes in among steep hills and very tall trees. The soldiers have to cut a way through and bridge the gaps. The column stretches out. All over the country, the villages are killing the soldiers they had asked for.",
+      "visibleLayers": [
+        "wagons-in-the-forest"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.08,
+          "y": 0.02,
+          "scale": 1.03
+        },
+        "x": -0.06,
+        "y": -0.08,
+        "scale": 1.13,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 62,
+          "y": 176,
+          "scale": 0.18,
+          "depth": 0.72,
+          "flip": false,
+          "phase": 200,
+          "count": 6,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              250,
+              190
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 56.19 — the scattered garrisons, the dinner guests and the ignored warning. Dio wrote about two hundred years later.",
+          "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.2"
+        },
+        {
+          "label": "Cassius Dio, Roman History 56.20 — the forest, the wagons and families, the storm and the first attack.",
+          "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.3"
+        },
+        {
+          "label": "Reading the scene: the forest and wagons are drawn from Dio's words, and the toy horse stands for the children. The soldiers' equipment is provisional."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.26,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "rain",
+      "year": "AD 9",
+      "sortYear": 9,
+      "headline": "Rain",
+      "body": "A violent storm comes down on them. The ground turns slippery round the roots and logs. Treetops snap off and fall. The column is in pieces, with soldiers mixed up among wagons and children, and that is when the Germans attack. They know the paths and come out of the thickest part of the wood on every side. At first they throw spears from a distance. Hardly anyone fights back, so they come closer. The Romans cannot even form a line. They were never marching in one.",
+      "visibleLayers": [
+        "storm-in-the-trees"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.08,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": 0.08,
+        "y": -0.06,
+        "scale": 1.15,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 56.20 — the forest, the wagons and families, the storm and the first attack.",
+          "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.3"
+        },
+        {
+          "label": "Reading the scene: fallen trees and lost shields stand for the attack. Dio's forest may owe something to the way ancient writers usually described the far north."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.5,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-fourth-day",
+      "year": "AD 9",
+      "sortYear": 9,
+      "headline": "The fourth day",
+      "body": "They manage to make a camp. They burn most of the wagons and leave behind anything they do not need. For the next two days they keep moving, in better order, in and out of the trees. It costs them more men each time. On the fourth day the storm comes back. Dio says that the wet made their bows, spears and shields almost useless, while the Germans had less to carry. More of them were arriving too, now that it looked safe. Varus was already wounded. He and his senior officers killed themselves. After that the army stopped fighting.",
+      "visibleLayers": [
+        "burned-wagons"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.08,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": -0.06,
+        "y": -0.08,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 56.21 — the burned wagons, the fourth day and the death of Varus.",
+          "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.4"
+        },
+        {
+          "label": "Cassius Dio, Roman History 56.22 — the fort that held out and the trumpeters.",
+          "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.5"
+        },
+        {
+          "label": "Reading the scene: burning wagons stand for the camp. The fighting and the deaths are told and not pictured."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.34,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-trumpet-trick",
+      "year": "AD 9",
+      "sortYear": 9,
+      "headline": "The trumpet trick",
+      "body": "One Roman fort holds out. It has plenty of archers, and the Germans do not know how to besiege it. They wait for the food to run out instead. When it does, the people inside pick a stormy night and creep out, a few soldiers and many who are not. They pass the first guards, and the second. At the third they are seen. The children are cold and call out in the dark. Then the trumpeters play the signal for a fast march. The Germans think a relief army has come, and stop chasing them.",
+      "visibleLayers": [
+        "fort-at-night"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.06,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": 0.06,
+        "y": -0.1,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 56.22 — the fort that held out and the trumpeters.",
+          "url": "https://www.livius.org/sources/content/cassius-dio/cassius-dio-on-the-teutoburg-forest?level=1.5"
+        },
+        {
+          "label": "Reading the scene: the fort is a simple wooden one, not a plan of a known site. The horn is drawn much larger than life."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.36,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "what-stayed-in-the-ground",
+      "year": "AD 9 and after",
+      "sortYear": 15,
+      "headline": "What stayed in the ground",
+      "body": "Three legions were gone. Suetonius says Augustus let his beard grow for months and hit his head against a door, shouting, “Quintilius Varus, give me back my legions!” Six years later a Roman army found the place, with the bones still lying where the men had fallen, and buried them. At Kalkriese in northern Germany, archaeologists have found a turf wall, pits of cut bones, a cavalryman's face mask, and coins stamped VAR. Most scholars read that as Varus. Rome kept its border on the Rhine.",
+      "visibleLayers": [
+        "mask-in-the-ground"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.06,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": -0.04,
+        "y": -0.03,
+        "scale": 1.17,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Suetonius, Life of Augustus 23 — three legions lost, the uncut beard and the words at the door.",
+          "url": "https://lexundria.com/suet_aug/23/r"
+        },
+        {
+          "label": "Tacitus, Annals 1.61–62 — Germanicus reaches the battlefield six years later and buries the bones.",
+          "url": "https://www.livius.org/sources/content/tacitus/tacitus-on-the-teutoburg-forest/"
+        },
+        {
+          "label": "Livius.org, Teutoburg Forest — the turf wall, coins, face mask and bones found at Kalkriese in northern Germany.",
+          "url": "https://livius.org/articles/battle/teutoburg-forest-9-ce/teutoburg-forest-4"
+        },
+        {
+          "label": "Reading the scene: the mask and coins are drawn after the kinds of things found at Kalkriese. They are not copies, and they were not found together like this."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.14,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}

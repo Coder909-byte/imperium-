@@ -15,8 +15,8 @@ describe("atlas scene availability", () => {
   it("lists every authored atlas preview and keeps engine fixtures out of the catalog", () => {
     const content = loadAtlasContent();
     const props = buildAtlasProps(content);
-    expect(content.provinces).toHaveLength(24);
-    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "africa_prov", "asia", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"]);
+    expect(content.provinces).toHaveLength(25);
+    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "africa_prov", "asia", "britannia", "dacia", "gallia", "germania", "graecia", "hispania", "italia", "judaea", "syria"]);
     expect(props.provinces.filter((province) => province.scene !== null)).toMatchObject([
       { id: "aegyptus", scene: { beatCount: 6, year: "30 BC" } },
       { id: "africa_prov", scene: { beatCount: 6, year: "c. AD 158" } },
@@ -24,6 +24,7 @@ describe("atlas scene availability", () => {
       { id: "britannia", scene: { beatCount: 6, year: "AD 60–61" } },
       { id: "dacia", scene: { beatCount: 6, year: "AD 101" } },
       { id: "gallia", scene: { beatCount: 6, year: "52 BC" } },
+      { id: "germania", scene: { beatCount: 6, year: "AD 9" } },
       { id: "graecia", scene: { beatCount: 6, year: "147 BC" } },
       { id: "hispania", scene: { beatCount: 6, year: "136 BC" } },
       { id: "italia", scene: { beatCount: 6, year: "January 49 BC" } },
