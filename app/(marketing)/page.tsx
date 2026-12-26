@@ -18,6 +18,7 @@ const paintedStories = [
   { id: "hispania", title: "Hispania · The siege of Numantia, 134–133 BC" },
   { id: "judaea", title: "Judaea · Masada, AD 73 or 74" },
   { id: "syria", title: "Syria · Zenobia of Palmyra, AD 272" },
+  { id: "africa_prov", title: "Africa · The trial of Apuleius, c. AD 158" },
 ];
 
 export default function Home() {

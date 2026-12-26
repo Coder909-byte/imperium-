@@ -11,8 +11,8 @@ const bank = readdirSync("content/questions").filter(file => file.endsWith(".jso
 
 describe("campaign quiz content and grading boundary", () => {
   it("has five questions per campaign grounded in the final scenes and citations", () => {
-    expect(bank).toHaveLength(45);
-    const regions = ["aegyptus", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
+    expect(bank).toHaveLength(50);
+    const regions = ["aegyptus", "africa_prov", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
     expect(validateQuizReferences(bank, regions)).toEqual([]);
     expect(validateQuizReferences(bank.slice(1), regions)).toContain("aegyptus: a quiz requires exactly five questions");
   });
@@ -83,6 +83,11 @@ describe("campaign quiz content and grading boundary", () => {
     const ending = syria.find(question => question.beatIds[0] === "two-endings-for-a-queen");
     expect(ending?.options.find(option => option.id === ending.correctOptionId)?.text).toBe("They disagree with one another");
     expect(eligibleCredits(syria.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
+  });
+  it("never claims a verdict for the trial of Apuleius", () => {
+    const africa = bank.filter(question => question.regionId === "africa_prov");
+    expect(JSON.stringify(africa.map(question => ({ ...question, sources: [] })))).not.toMatch(/acquit|verdict|found guilty/i);
+    expect(eligibleCredits(africa.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
   });
   it("lets the Aegyptus quiz reward doubt about Cleopatra's death instead of naming a cause", () => {
     const aegyptus = bank.filter(question => question.regionId === "aegyptus");

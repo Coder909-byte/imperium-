@@ -1,0 +1,42 @@
+{
+  "id": "africa_prov-04",
+  "regionId": "africa_prov",
+  "beatIds": [
+    "one-line-of-a-letter"
+  ],
+  "era": "c. AD 158",
+  "difficulty": 3,
+  "prompt": "How had the prosecution used Pudentilla's letter?",
+  "options": [
+    {
+      "id": "africa_prov-04-a",
+      "text": "They quoted a few words without the rest"
+    },
+    {
+      "id": "africa_prov-04-b",
+      "text": "They forged the whole letter"
+    },
+    {
+      "id": "africa_prov-04-c",
+      "text": "They hid the letter from the court"
+    },
+    {
+      "id": "africa_prov-04-d",
+      "text": "They mistranslated it from Punic"
+    }
+  ],
+  "correctOptionId": "africa_prov-04-a",
+  "explanation": "She was complaining that others now called Apuleius a magician. The accusers quoted only the accusation.",
+  "feedbackByOptionId": {
+    "africa_prov-04-a": "The words were hers and the meaning was the opposite. Reading on would have spoiled it.",
+    "africa_prov-04-b": "The letter was real. That is what made the short version so useful.",
+    "africa_prov-04-c": "They carried it round the forum. What they kept quiet was the rest of the sentence.",
+    "africa_prov-04-d": "It was written in Greek. The trouble was where they stopped reading."
+  },
+  "sources": [
+    {
+      "label": "Apuleius, Apologia 82–89 — the letter read in part and in full, the country wedding and Pudentilla's age.",
+      "url": "https://faculty.georgetown.edu/jod/apuleius/text.trans7.html"
+    }
+  ]
+}

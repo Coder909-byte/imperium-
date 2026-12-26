@@ -1,0 +1,42 @@
+{
+  "id": "africa_prov-01",
+  "regionId": "africa_prov",
+  "beatIds": [
+    "the-lodger"
+  ],
+  "era": "c. AD 158",
+  "difficulty": 1,
+  "prompt": "Who persuaded Apuleius to marry Pudentilla?",
+  "options": [
+    {
+      "id": "africa_prov-01-a",
+      "text": "The governor"
+    },
+    {
+      "id": "africa_prov-01-b",
+      "text": "Her son Pontianus"
+    },
+    {
+      "id": "africa_prov-01-c",
+      "text": "Her brother-in-law Aemilianus"
+    },
+    {
+      "id": "africa_prov-01-d",
+      "text": "A fortune-teller in Oea"
+    }
+  ],
+  "correctOptionId": "africa_prov-01-b",
+  "explanation": "Apuleius says his friend Pontianus, Pudentilla's elder son, urged the marriage on him.",
+  "feedbackByOptionId": {
+    "africa_prov-01-a": "The governor came in later, as the judge. Her son arranged the match.",
+    "africa_prov-01-b": "He wanted a stepfather he could trust. The rest of the family wanted a lawyer.",
+    "africa_prov-01-c": "He was one of the accusers. Pontianus did the persuading.",
+    "africa_prov-01-d": "There was enough talk of magic without one. It was her elder son."
+  },
+  "sources": [
+    {
+      "label": "Apuleius, Apologia 68–73 — Pudentilla's years as a widow, the doctors, and how Pontianus arranged the marriage. This is the accused man's own version.",
+      "url": "https://faculty.georgetown.edu/jod/apuleius/text.trans6.html"
+    }
+  ]
+}

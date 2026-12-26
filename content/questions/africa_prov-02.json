@@ -1,0 +1,42 @@
+{
+  "id": "africa_prov-02",
+  "regionId": "africa_prov",
+  "beatIds": [
+    "charged-with-toothpaste"
+  ],
+  "era": "c. AD 158",
+  "difficulty": 1,
+  "prompt": "Which of these was used as evidence against Apuleius?",
+  "options": [
+    {
+      "id": "africa_prov-02-a",
+      "text": "A black cat"
+    },
+    {
+      "id": "africa_prov-02-b",
+      "text": "A flying carpet"
+    },
+    {
+      "id": "africa_prov-02-c",
+      "text": "A book of curses"
+    },
+    {
+      "id": "africa_prov-02-d",
+      "text": "A poem sent with some tooth powder"
+    }
+  ],
+  "correctOptionId": "africa_prov-02-d",
+  "explanation": "Apuleius says the accusers read out a verse he had sent with a gift of tooth powder.",
+  "feedbackByOptionId": {
+    "africa_prov-02-a": "No cat appears. The household item under suspicion was tooth powder.",
+    "africa_prov-02-b": "The prosecution was not that ambitious. It had a mirror and some tooth powder.",
+    "africa_prov-02-c": "That would have helped them. They had a poem about cleaning teeth.",
+    "africa_prov-02-d": "Clean teeth were suspicious in a philosopher. He pleaded guilty to them."
+  },
+  "sources": [
+    {
+      "label": "Apuleius, Apologia 4–28, translated by H. E. Butler — the accusers, the good looks, the tooth powder, the mirror and the boy who fell.",
+      "url": "https://gutenberg.org/files/26294/26294-h/26294-h.htm"
+    }
+  ]
+}

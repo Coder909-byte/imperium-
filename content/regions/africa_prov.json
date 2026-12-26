@@ -1,0 +1,327 @@
+{
+  "id": "africa_prov",
+  "name": "Africa",
+  "latinName": "Africa Proconsularis",
+  "episode": "The trial of Apuleius",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    13.0,
+    32.7
+  ],
+  "heldFrom": -146,
+  "heldTo": 439,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "house-by-the-sea",
+        "asset": "africa_prov/house-by-the-sea.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "the-court",
+        "asset": "africa_prov/the-court.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "fish-on-the-table",
+        "asset": "africa_prov/fish-on-the-table.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "ebony-mercury",
+        "asset": "africa_prov/ebony-mercury.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "half-a-letter",
+        "asset": "africa_prov/half-a-letter.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "the-sealed-will",
+        "asset": "africa_prov/the-sealed-will.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "the-lodger",
+      "year": "c. AD 158",
+      "sortYear": 158,
+      "headline": "The lodger",
+      "body": "Pudentilla is a rich widow in the port of Oea, now Tripoli in Libya. Her husband has been dead about fourteen years and she is a little over forty. Apuleius is a writer who gives talks on philosophy. He falls ill on a journey and stays in the town. Her elder son Pontianus knows him from their student days in Athens, and has an idea. His mother ought to marry again, and it would be safer if she married a friend. He talks Apuleius into it. Then the rest of the family find out.",
+      "visibleLayers": [
+        "house-by-the-sea"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.16,
+          "y": 0.04,
+          "scale": 1.02
+        },
+        "x": 0.06,
+        "y": -0.06,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Apuleius, Apologia 68–73 — Pudentilla's years as a widow, the doctors, and how Pontianus arranged the marriage. This is the accused man's own version.",
+          "url": "https://faculty.georgetown.edu/jod/apuleius/text.trans6.html"
+        },
+        {
+          "label": "Apuleius, Apologia 4–28, translated by H. E. Butler — the accusers, the good looks, the tooth powder, the mirror and the boy who fell.",
+          "url": "https://gutenberg.org/files/26294/26294-h/26294-h.htm"
+        },
+        {
+          "label": "Reading the scene: the house and porch are drawn. Apuleius does not describe the building, and this is not a view of ancient Tripoli."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.16,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "charged-with-toothpaste",
+      "year": "c. AD 158",
+      "sortYear": 158,
+      "headline": "Charged with toothpaste",
+      "body": "They marry. Then Pontianus dies, and Pudentilla's in-laws take Apuleius to court. They say that a woman like that would never have married him unless he used magic, and magic can mean death. The case is heard at Sabrata, along the coast, by the governor Claudius Maximus. Apuleius defends himself. He reports the evidence with some enjoyment. He is good-looking. He owns a mirror. He once sent a friend some tooth powder with a poem. A slave boy fell down near him, and he answers that the boy had epilepsy long before they met.",
+      "visibleLayers": [
+        "the-court"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.1,
+          "y": 0.04,
+          "scale": 1.02
+        },
+        "x": 0.08,
+        "y": -0.06,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Apuleius, Apologia 4–28, translated by H. E. Butler — the accusers, the good looks, the tooth powder, the mirror and the boy who fell.",
+          "url": "https://gutenberg.org/files/26294/26294-h/26294-h.htm"
+        },
+        {
+          "label": "Apuleius, Apologia 27–45, translated by H. E. Butler — the fish, the shells and pebbles, and the fits of the boy Thallus.",
+          "url": "https://gutenberg.org/files/26294/26294-h/26294-h.htm"
+        },
+        {
+          "label": "Reading the scene: the governor's empty chair stands for the court. The hall is drawn and is not a plan of the one at Sabrata."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.24,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "suspicious-fish",
+      "year": "c. AD 158",
+      "sortYear": 158,
+      "headline": "Suspicious fish",
+      "body": "The prosecution has found out that he pays fishermen for unusual fish. Fish, they say, are used in love spells. Apuleius says he cuts them up to see how they are made, as Aristotle did, and that he has done it in front of plenty of people. One had twelve little bones in its belly. If collecting sea creatures is a crime, he asks, what about shells and pebbles, and crabs' claws? You can pick those up on any beach. He asks if anyone who looks for fish must be a magician.",
+      "visibleLayers": [
+        "fish-on-the-table"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": -0.06,
+        "y": -0.05,
+        "scale": 1.15,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Apuleius, Apologia 27–45, translated by H. E. Butler — the fish, the shells and pebbles, and the fits of the boy Thallus.",
+          "url": "https://gutenberg.org/files/26294/26294-h/26294-h.htm"
+        },
+        {
+          "label": "Reading the scene: the opened fish, shells and pebbles are drawn. Apuleius does not name every kind he studied, and this one is a general fish. The knife is imagined."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.2,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-skeleton",
+      "year": "c. AD 158",
+      "sortYear": 158,
+      "headline": "The skeleton",
+      "body": "Next, he is said to own a secret idol, a horrible thing in the shape of a skeleton, and to pray to it at night. Apuleius says it is a statue of Mercury. He calls the carver, Saturninus, who is well known in town. Pontianus had found some ebony for it. Then Apuleius has the figure brought into court and handed to the governor. It has a pleasant young face and good hair. He asks them to point out the skeleton. There was also something wrapped in a handkerchief. He says that is a religious matter, and he will not tell them what it is.",
+      "visibleLayers": [
+        "ebony-mercury"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.08,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": 0.06,
+        "y": -0.04,
+        "scale": 1.17,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Apuleius, Apologia 53–63 — the handkerchief, Saturninus the carver and the ebony Mercury.",
+          "url": "https://www.faculty.umb.edu/gary_zabel/Courses/Phil%20281b/Philosophy%20of%20Magic/Arcana/Neoplatonism/Apologia%20Apuleii2.htm"
+        },
+        {
+          "label": "Reading the scene: the statuette is drawn with Mercury's usual hat, wings and purse. No picture of the real one survives. The cloth it stands on is imagined."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.22,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "one-line-of-a-letter",
+      "year": "c. AD 158",
+      "sortYear": 158,
+      "headline": "One line of a letter",
+      "body": "Now the serious evidence. The prosecution has a letter from Pudentilla to her son, and one of them has been carrying it round the forum. It says, in her own words, that Apuleius is a magician. Apuleius asks for the rest to be read. The whole sentence is a complaint. She wants to marry, she says, and her son was in favour of it. Now spiteful people have been talking to him, and suddenly Apuleius is a magician. She writes that she has not been bewitched. His accusers had shown everyone the middle of a sentence.",
+      "visibleLayers": [
+        "half-a-letter"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.08,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": -0.06,
+        "y": -0.04,
+        "scale": 1.16,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Apuleius, Apologia 82–89 — the letter read in part and in full, the country wedding and Pudentilla's age.",
+          "url": "https://faculty.georgetown.edu/jod/apuleius/text.trans7.html"
+        },
+        {
+          "label": "Reading the scene: dark cloth covers most of a letter, to stand for what was left out. The marks on the page are not real writing."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.28,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "follow-the-money",
+      "year": "c. AD 158",
+      "sortYear": 158,
+      "headline": "Follow the money",
+      "body": "Why would a man use magic to marry for money, and then not take any? Her dowry was 300,000 sesterces, he says, small for a woman with millions, and it goes back to her family. Then he comes to her will. The other side is sure that it names him. He asks the governor to have it opened. The heir is her younger son, Pudens, in whose name the case was brought. Apuleius gets a small gift, for politeness. The speech ends there and gives no verdict. He is usually thought to have won, since he was later a well-known speaker in Carthage.",
+      "visibleLayers": [
+        "the-sealed-will"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.08,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": 0.06,
+        "y": -0.05,
+        "scale": 1.16,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Apuleius, Apologia 92–103 — the dowry, the will and the closing words. The speech records no verdict.",
+          "url": "https://faculty.georgetown.edu/jod/apuleius/text.trans8.html"
+        },
+        {
+          "label": "Apuleius, Apologia 4–28, translated by H. E. Butler — the accusers, the good looks, the tooth powder, the mirror and the boy who fell.",
+          "url": "https://gutenberg.org/files/26294/26294-h/26294-h.htm"
+        },
+        {
+          "label": "Reading the scene: the tablets, cord and seals follow the general form of a Roman will. The marks are not real writing."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.16,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}

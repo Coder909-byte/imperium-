@@ -10,6 +10,7 @@ const stories = [
   { id: "hispania", entry: "Hispania 136 BC · 6 beats · Preview artwork" },
   { id: "judaea", entry: "Judaea AD 73 or 74 · 6 beats · Preview artwork" },
   { id: "syria", entry: "Syria AD 272 · 6 beats · Preview artwork" },
+  { id: "africa_prov", entry: "Africa c. AD 158 · 6 beats · Preview artwork" },
 ];
 
 for (const story of stories) {
