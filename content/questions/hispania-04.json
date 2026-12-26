@@ -1,0 +1,42 @@
+{
+  "id": "hispania-04",
+  "regionId": "hispania",
+  "beatIds": [
+    "knives-in-the-river"
+  ],
+  "era": "136–133 BC",
+  "difficulty": 2,
+  "prompt": "How did Scipio close the river Durius?",
+  "options": [
+    {
+      "id": "hispania-04-a",
+      "text": "He turned it into a new channel"
+    },
+    {
+      "id": "hispania-04-b",
+      "text": "He built a stone bridge across it"
+    },
+    {
+      "id": "hispania-04-c",
+      "text": "He tied bladed timbers across it"
+    },
+    {
+      "id": "hispania-04-d",
+      "text": "He kept warships on it"
+    }
+  ],
+  "correctOptionId": "hispania-04-c",
+  "explanation": "Two towers held ropes with timbers full of knives and spearheads, which the current kept turning.",
+  "feedbackByOptionId": {
+    "hispania-04-a": "Appian describes no new channel. The river stayed, with blades in it.",
+    "hispania-04-b": "It was too wide and fast to bridge. He floated timbers set with blades.",
+    "hispania-04-c": "The river did the work, turning the blades day and night. It was not on anyone's side.",
+    "hispania-04-d": "Nothing so large was needed. Timbers, ropes and knives did it."
+  },
+  "sources": [
+    {
+      "label": "Appian, Wars in Spain 90–92 — the forts, the wall, the river barrier, the signals and the army's numbers.",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/14.85-15.93"
+    }
+  ]
+}

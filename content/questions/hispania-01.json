@@ -1,0 +1,42 @@
+{
+  "id": "hispania-01",
+  "regionId": "hispania",
+  "beatIds": [
+    "nobody-wants-the-general"
+  ],
+  "era": "136–133 BC",
+  "difficulty": 1,
+  "prompt": "What happened when Rome handed Mancinus to the Numantines?",
+  "options": [
+    {
+      "id": "hispania-01-a",
+      "text": "They executed him"
+    },
+    {
+      "id": "hispania-01-b",
+      "text": "They made him their king"
+    },
+    {
+      "id": "hispania-01-c",
+      "text": "They ransomed him for silver"
+    },
+    {
+      "id": "hispania-01-d",
+      "text": "They refused to take him"
+    }
+  ],
+  "correctOptionId": "hispania-01-d",
+  "explanation": "Appian says he was delivered naked and that the Numantines refused to receive him.",
+  "feedbackByOptionId": {
+    "hispania-01-a": "They declined him. A treaty was what they had asked for.",
+    "hispania-01-b": "He was offered to them naked and tied to a broken promise. They sent him back.",
+    "hispania-01-c": "No price was discussed. The Numantines would not have him at all.",
+    "hispania-01-d": "Rome tried to return a treaty by returning the man. The Numantines could tell the difference."
+  },
+  "sources": [
+    {
+      "label": "Appian, Wars in Spain 83 — the rejected treaty and the general sent back. Appian wrote in Greek nearly 300 years later, from older accounts now lost.",
+      "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-17/"
+    }
+  ]
+}

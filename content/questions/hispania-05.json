@@ -1,0 +1,42 @@
+{
+  "id": "hispania-05",
+  "regionId": "hispania",
+  "beatIds": [
+    "a-bridge-in-pieces"
+  ],
+  "era": "136–133 BC",
+  "difficulty": 3,
+  "prompt": "Who told Scipio that Lutia's young men wanted to help Numantia?",
+  "options": [
+    {
+      "id": "hispania-05-a",
+      "text": "Rhetogenes, under torture"
+    },
+    {
+      "id": "hispania-05-b",
+      "text": "The older men of Lutia"
+    },
+    {
+      "id": "hispania-05-c",
+      "text": "A deserter from Numantia"
+    },
+    {
+      "id": "hispania-05-d",
+      "text": "Avarus, in return for terms"
+    }
+  ],
+  "correctOptionId": "hispania-05-b",
+  "explanation": "Appian says the older citizens of Lutia secretly informed Scipio.",
+  "feedbackByOptionId": {
+    "hispania-05-a": "Rhetogenes asked for the help. The warning came from Lutia's own elders.",
+    "hispania-05-b": "They saved the town by reporting its sons. The sons paid for it.",
+    "hispania-05-c": "The report came from inside Lutia, not from Numantia.",
+    "hispania-05-d": "Avarus came later and asked for terms for his own town. Lutia's elders sent the warning."
+  },
+  "sources": [
+    {
+      "label": "Appian, Wars in Spain 93–95 — Rhetogenes, the bridge in sections, Lutia, and the killing of Avarus.",
+      "url": "https://fgh.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/15.90-15.95"
+    }
+  ]
+}

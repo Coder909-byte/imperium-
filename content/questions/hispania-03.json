@@ -1,0 +1,46 @@
+{
+  "id": "hispania-03",
+  "regionId": "hispania",
+  "beatIds": [
+    "a-wall-around-a-town"
+  ],
+  "era": "136–133 BC",
+  "difficulty": 2,
+  "prompt": "What did Scipio do when the Numantines offered battle?",
+  "options": [
+    {
+      "id": "hispania-03-a",
+      "text": "He refused, and built a wall around them"
+    },
+    {
+      "id": "hispania-03-b",
+      "text": "He attacked at once with his cavalry"
+    },
+    {
+      "id": "hispania-03-c",
+      "text": "He offered them a treaty"
+    },
+    {
+      "id": "hispania-03-d",
+      "text": "He retreated to the coast"
+    }
+  ],
+  "correctOptionId": "hispania-03-a",
+  "explanation": "Appian says Scipio would not fight them and shut them in with a ditch, wall and towers.",
+  "feedbackByOptionId": {
+    "hispania-03-a": "He had seven times their numbers and still preferred a ditch. Earlier generals had tried fighting.",
+    "hispania-03-b": "That was how earlier commanders had lost. Scipio reached for shovels.",
+    "hispania-03-c": "Rome had just thrown one treaty away. Scipio built a wall.",
+    "hispania-03-d": "He stayed, and so did his wall, for about nine kilometres."
+  },
+  "sources": [
+    {
+      "label": "Appian, Wars in Spain 90–92 — the forts, the wall, the river barrier, the signals and the army's numbers.",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/14.85-15.93"
+    },
+    {
+      "label": "Appian, Wars in Spain 96–98 — the hunger, the surrender, the triumph and the end of the town.",
+      "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-20/"
+    }
+  ]
+}
