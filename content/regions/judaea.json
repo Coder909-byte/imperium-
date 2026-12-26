@@ -1,0 +1,378 @@
+{
+  "id": "judaea",
+  "name": "Judaea",
+  "latinName": "Iudaea",
+  "episode": "Masada",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    35.1,
+    31.9
+  ],
+  "heldFrom": 6,
+  "heldTo": null,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "rock-palace",
+        "asset": "judaea/rock-palace.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "desert-camp",
+        "asset": "judaea/desert-camp.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "siege-ramp",
+        "asset": "judaea/siege-ramp.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "burning-wall",
+        "asset": "judaea/burning-wall.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "ten-lots",
+        "asset": "judaea/ten-lots.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "silent-court",
+        "asset": "judaea/silent-court.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "a-palace-for-a-frightened-king",
+      "year": "AD 73 or 74",
+      "sortYear": 73,
+      "headline": "A palace for a frightened king",
+      "body": "Masada is a flat rock above the Dead Sea with cliffs on every side. A century earlier King Herod built a palace on it, with baths, storerooms and tanks cut in the stone for rain. Josephus says Herod was afraid of two things: his own people, and Cleopatra. Now Rome has crushed the great Jewish revolt and burned Jerusalem. A group called the Sicarii, led by Eleazar, holds the rock with their families. They are living on food that Herod is said to have stored.",
+      "visibleLayers": [
+        "rock-palace"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.14,
+          "y": 0.04,
+          "scale": 1.02
+        },
+        "x": 0.06,
+        "y": -0.06,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Josephus, Jewish War 7.280–303 — the rock, Herod's walls and palace, the cisterns, the stores and his two fears. Josephus had fought Rome, surrendered, and wrote under the protection of the Roman emperors.",
+          "url": "https://lexundria.com/j_bj/7.280-7.303/wst"
+        },
+        {
+          "label": "Siege of Masada, an overview of modern views — the year is given as AD 73 or 74. Several scholars doubt Josephus's ending, and one says that the remains can neither prove nor disprove it.",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Masada"
+        },
+        {
+          "label": "Reading the scene: the rock, palace terraces and winding path are drawn from Josephus's description and simplified. The buildings are shown larger than life against the cliff."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.2,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "carrying-water-to-an-army",
+      "year": "AD 73 or 74",
+      "sortYear": 73,
+      "headline": "Carrying water to an army",
+      "body": "The Roman governor, Silva, arrives with an army and builds a wall right around the foot of the rock. Its purpose is to keep people in. He puts his main camp where the rock almost touches the next hill. There is no spring nearby. Every jar of water and every sack of food has to come across the desert, and Josephus says who carries it: Jews, under orders, and suffering badly. Up on the rock, the people inside have full tanks.",
+      "visibleLayers": [
+        "desert-camp"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": 0.05,
+          "scale": 1.03
+        },
+        "x": -0.08,
+        "y": -0.16,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": -330,
+          "y": 196,
+          "scale": 0.18,
+          "depth": 0.72,
+          "flip": false,
+          "phase": 0,
+          "count": 6,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.12
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": 330,
+          "y": 196,
+          "scale": 0.18,
+          "depth": 0.72,
+          "flip": true,
+          "phase": 800,
+          "count": 6,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Josephus, Jewish War 7.275–319 — Silva's wall and camps, the ramp, the tower and ram, the second wall and the change of wind.",
+          "url": "https://lexundria.com/j_bj/7.275-7.319/wst"
+        },
+        {
+          "label": "Siege of Masada, an overview of modern views — the year is given as AD 73 or 74. Several scholars doubt Josephus's ending, and one says that the remains can neither prove nor disprove it.",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Masada"
+        },
+        {
+          "label": "Reading the scene: the jars and skins stand for the people who carried them. The wall, tents and rock are drawn, and the soldiers' equipment is provisional."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.26,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "building-a-road-uphill",
+      "year": "AD 73 or 74",
+      "sortYear": 73,
+      "headline": "Building a road uphill",
+      "body": "Two paths lead up, and neither is any use to an army. On the west side a spur of pale rock reaches part of the way. Silva has his men pile earth and stone on top of it until there is a ramp. Josephus says it stood 200 cubits high, with a stone platform above that. They drag up a tower covered in iron, 60 cubits tall. From the top they shoot at anyone who shows a face on the wall. Then they bring up the ram.",
+      "visibleLayers": [
+        "siege-ramp"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.14,
+          "y": 0.0,
+          "scale": 1.02
+        },
+        "x": 0.12,
+        "y": 0.06,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Josephus, Jewish War 7.275–319 — Silva's wall and camps, the ramp, the tower and ram, the second wall and the change of wind.",
+          "url": "https://lexundria.com/j_bj/7.275-7.319/wst"
+        },
+        {
+          "label": "Siege of Masada, an overview of modern views — the year is given as AD 73 or 74. Several scholars doubt Josephus's ending, and one says that the remains can neither prove nor disprove it.",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Masada"
+        },
+        {
+          "label": "Reading the scene: the ramp, tower and covered ram are drawn. The numbers are Josephus's, and the picture is not to scale. A ramp can still be seen on the west side of the rock."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.34,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-wind-turns",
+      "year": "AD 73 or 74",
+      "sortYear": 73,
+      "headline": "The wind turns",
+      "body": "The ram breaks the stone wall. Behind it the defenders have already built another, of timber and packed earth, and it is cleverer. Each blow only packs the earth tighter. So Silva orders his men to throw torches at it. The wood burns well, but a north wind blows the flames back at the Romans, and they fear for their machines. Then the wind turns to the south. Josephus calls it the hand of God. By evening the wall has burned through. The Romans will come in the morning.",
+      "visibleLayers": [
+        "burning-wall"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.08,
+          "scale": 1.03
+        },
+        "x": -0.06,
+        "y": -0.08,
+        "scale": 1.16,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Josephus, Jewish War 7.275–319 — Silva's wall and camps, the ramp, the tower and ram, the second wall and the change of wind.",
+          "url": "https://lexundria.com/j_bj/7.275-7.319/wst"
+        },
+        {
+          "label": "Siege of Masada, an overview of modern views — the year is given as AD 73 or 74. Several scholars doubt Josephus's ending, and one says that the remains can neither prove nor disprove it.",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Masada"
+        },
+        {
+          "label": "Reading the scene: the broken stone wall and the timber wall are drawn from Josephus's description of rows of beams with earth between them."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.42,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "ten-lots",
+      "year": "AD 73 or 74",
+      "sortYear": 73,
+      "headline": "Ten lots",
+      "body": "What follows is Josephus's account of the night. Eleazar tells his people that they should die free. They burn what they own. The men kill their own families. Ten men are chosen by lot to kill the others, and one of the ten to kill the rest and then himself. Josephus counts 960 dead, with the women and children. He was not there. He gives Eleazar long and beautiful speeches, and no one who could have written them down was alive in the morning.",
+      "visibleLayers": [
+        "ten-lots"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.08,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": 0.08,
+        "y": -0.03,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Josephus, Jewish War 7, chapter 9 — the ten men chosen by lot, the number of the dead, the survivors and the Romans' entry.",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/maps/primary/josephusmasada.html"
+        },
+        {
+          "label": "Siege of Masada, an overview of modern views — the year is given as AD 73 or 74. Several scholars doubt Josephus's ending, and one says that the remains can neither prove nor disprove it.",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Masada"
+        },
+        {
+          "label": "Reading the scene: ten marked pieces of pottery stand for the ten men. Josephus does not say what the lots were made of. The marks are not names, and the deaths are not pictured."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.12,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "two-women-and-five-children",
+      "year": "AD 73 or 74",
+      "sortYear": 73,
+      "headline": "Two women and five children",
+      "body": "In the morning the Romans lay planks across and come in ready to fight. Nobody meets them. There is a fire burning, and silence. They shout. Two women and five children climb out of an underground water channel, and one of the women tells them what happened. Josephus says the Romans did not cheer. Many scholars doubt parts of this story, and the bones found on the rock have not settled it. The survivors are the only witnesses Josephus mentions, and he does not give their names.",
+      "visibleLayers": [
+        "silent-court"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": -0.04,
+        "y": -0.16,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Josephus, Jewish War 7, chapter 9 — the ten men chosen by lot, the number of the dead, the survivors and the Romans' entry.",
+          "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/maps/primary/josephusmasada.html"
+        },
+        {
+          "label": "Siege of Masada, an overview of modern views — the year is given as AD 73 or 74. Several scholars doubt Josephus's ending, and one says that the remains can neither prove nor disprove it.",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Masada"
+        },
+        {
+          "label": "Reading the scene: the court, jars and cistern mouth are drawn. Nobody is shown, because the story is about who was not there."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.16,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}
