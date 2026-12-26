@@ -1,0 +1,374 @@
+{
+  "id": "graecia",
+  "name": "Achaea",
+  "latinName": "Achaea et Macedonia",
+  "episode": "The fall of Corinth",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    22.9,
+    38.6
+  ],
+  "heldFrom": -146,
+  "heldTo": null,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "assembly",
+        "asset": "graecia/assembly.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "money-table",
+        "asset": "graecia/money-table.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "freed-and-armed",
+        "asset": "graecia/freed-and-armed.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "isthmus",
+        "asset": "graecia/isthmus.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "open-gate",
+        "asset": "graecia/open-gate.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "painting-on-the-ground",
+        "asset": "graecia/painting-on-the-ground.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "an-order-in-corinth",
+      "year": "147 BC",
+      "sortYear": -147,
+      "headline": "An order in Corinth",
+      "body": "The Achaean League runs most of southern Greece, with Rome watching. A Roman envoy, Orestes, calls its leaders to his lodging in Corinth and reads them an order. Sparta must leave the League. So must Argos, and so must Corinth itself. The leaders run out before he has finished. A crowd starts seizing anyone who looks Spartan, going by names, clothes and shoes. Some run to the envoy's house for safety, and the crowd tries to drag them out. The Romans go home and complain.",
+      "visibleLayers": [
+        "assembly"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.14,
+          "y": 0.06,
+          "scale": 1.03
+        },
+        "x": -0.12,
+        "y": -0.06,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Pausanias, Description of Greece 7.14–15 — the Roman order, the meeting at Corinth, Critolaus and Diaeus. A Greek traveller writing about 300 years later, who blames the Achaean leaders.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.14.1-7.15.7"
+        },
+        {
+          "label": "Polybius, Histories 38–39, in extracts — the riot, the debts, the quotas and the dice. Polybius was an Achaean, a former hostage in Rome and a friend of powerful Romans, and he despised Critolaus and Diaeus.",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/polybius-corinth146.asp"
+        },
+        {
+          "label": "Reading the scene: the crowd and city are part of Thomas Cole's imagined city of 1836. It is a festival in his painting and not a riot, and it is not a view of Corinth."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.22,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "nobody-pays",
+      "year": "146 BC",
+      "sortYear": -146,
+      "headline": "Nobody pays",
+      "body": "A general named Critolaus spends the winter going from town to town, making speeches. He tells the magistrates to stop collecting debts and to lock nobody up for owing money. It makes war very popular. On paper the League is only fighting Sparta. Polybius, who comes from the same League, says everyone knew the real enemy was Rome. In spring a Roman army catches Critolaus in the north. After the battle he is not among the living or the dead, and nobody ever finds out what happened to him.",
+      "visibleLayers": [
+        "money-table"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.12,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": 0.06,
+        "y": -0.12,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Polybius, Histories 38–39, in extracts — the riot, the debts, the quotas and the dice. Polybius was an Achaean, a former hostage in Rome and a friend of powerful Romans, and he despised Critolaus and Diaeus.",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/polybius-corinth146.asp"
+        },
+        {
+          "label": "Pausanias, Description of Greece 7.14–15 — the Roman order, the meeting at Corinth, Critolaus and Diaeus. A Greek traveller writing about 300 years later, who blames the Achaean leaders.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.14.1-7.15.7"
+        },
+        {
+          "label": "Reading the scene: the table, tablets, coins and colonnade are drawn to show debts that may not be collected. No particular building is meant."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.18,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "freedom-by-quota",
+      "year": "146 BC",
+      "sortYear": -146,
+      "headline": "Freedom by quota",
+      "body": "Diaeus takes over, and he needs soldiers. He orders every town to free and arm its slaves, a fixed number from each. Polybius says the numbers were set almost at random. Rich men must pay for the war, and women hand over their own jewellery and their children's. Pausanias counts about 14,000 on foot and 600 on horses. The Romans offer terms once more. Diaeus refuses. For the slaves it is freedom, on the condition that they stand in front of a Roman army.",
+      "visibleLayers": [
+        "freed-and-armed"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": 0.05,
+          "scale": 1.03
+        },
+        "x": -0.08,
+        "y": -0.22,
+        "scale": 1.13,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Polybius, Histories 38–39, in extracts — the riot, the debts, the quotas and the dice. Polybius was an Achaean, a former hostage in Rome and a friend of powerful Romans, and he despised Critolaus and Diaeus.",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/polybius-corinth146.asp"
+        },
+        {
+          "label": "Pausanias, Description of Greece 7.14–15 — the Roman order, the meeting at Corinth, Critolaus and Diaeus. A Greek traveller writing about 300 years later, who blames the Achaean leaders.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.14.1-7.15.7"
+        },
+        {
+          "label": "Pausanias, Description of Greece 7.16–17 — the raid, the battle, the open gates, the fire and what Rome did next.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.16.1-7.17.4"
+        },
+        {
+          "label": "Reading the scene: the building, spears, shields and open shackles are drawn. Neither source describes how the freed men were armed."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.26,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "five-hundred-shields",
+      "year": "146 BC",
+      "sortYear": -146,
+      "headline": "Five hundred shields",
+      "body": "The consul Mummius camps near Corinth. Pausanias gives him 23,000 foot soldiers and 3,500 cavalry. His outpost is careless. The Achaeans attack it at night and carry off 500 shields. It is their best moment, and it ruins them. They march out in daylight and offer battle to an army far larger than their own. Their cavalry runs at the first charge. The infantry holds until a thousand picked Romans hit it from the side. Diaeus rides home, kills his wife so she cannot be captured, and takes poison.",
+      "visibleLayers": [
+        "isthmus"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.12,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": 0.12,
+        "y": -0.12,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -330,
+          "y": 170,
+          "scale": 0.17,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 0,
+          "count": 10,
+          "formation": {
+            "columns": 5,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.12
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 120,
+          "y": 190,
+          "scale": 0.18,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 600,
+          "count": 12,
+          "formation": {
+            "columns": 6,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Pausanias, Description of Greece 7.16–17 — the raid, the battle, the open gates, the fire and what Rome did next.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.16.1-7.17.4"
+        },
+        {
+          "label": "Reading the scene: the coast is simplified so the two seas show on either side of the narrow land. The soldiers' equipment was made for Gallia a century later and is provisional."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.42,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-gates-are-open",
+      "year": "146 BC",
+      "sortYear": -146,
+      "headline": "The gates are open",
+      "body": "Corinth's gates stand open. Most of the people have fled in the night. Mummius does not go in, because he thinks it is a trap. He waits until the third day after the battle. Then he storms a city that is hardly defended and sets fire to it. Pausanias says most of the people found inside were killed, and that the women and children were sold. So were the freed slaves who had lived through the battle. Their freedom had lasted for one campaign.",
+      "visibleLayers": [
+        "open-gate"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.0,
+          "y": 0.1,
+          "scale": 1.03
+        },
+        "x": 0.02,
+        "y": -0.14,
+        "scale": 1.18,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Pausanias, Description of Greece 7.16–17 — the raid, the battle, the open gates, the fire and what Rome did next.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.16.1-7.17.4"
+        },
+        {
+          "label": "Reading the scene: the gate, wall, houses and hill are drawn. Corinth did stand below a high rock, but this is not a reconstruction of it. The killings and the sale are told and not pictured."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.36,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "dice-on-a-painting",
+      "year": "146 BC",
+      "sortYear": -146,
+      "headline": "Dice on a painting",
+      "body": "Polybius arrives in time to see it. Famous paintings are lying on the ground, and Roman soldiers are playing dice on them. One is a Dionysus by Aristeides. The best pieces go to Rome, and lesser ones go to an ally's general. Town walls come down, the leagues are broken up, and Greece starts paying tax. A few years later Rome lifts the fines and lets the leagues return. The Greeks had a saying about losing so fast: had we not perished quickly, we had not been saved.",
+      "visibleLayers": [
+        "painting-on-the-ground"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.02,
+          "scale": 1.03
+        },
+        "x": -0.04,
+        "y": -0.08,
+        "scale": 1.18,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Polybius, Histories 38–39, in extracts — the riot, the debts, the quotas and the dice. Polybius was an Achaean, a former hostage in Rome and a friend of powerful Romans, and he despised Critolaus and Diaeus.",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/polybius-corinth146.asp"
+        },
+        {
+          "label": "Pausanias, Description of Greece 7.16–17 — the raid, the battle, the open gates, the fire and what Rome did next.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.16.1-7.17.4"
+        },
+        {
+          "label": "Reading the scene: the picture on the ground is part of a real wall painting from a Roman villa near Pompeii, turned on its side. The Dionysus by Aristeides is lost, and nobody knows what it looked like."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.2,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}
