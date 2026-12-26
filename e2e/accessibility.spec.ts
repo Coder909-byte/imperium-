@@ -26,6 +26,7 @@ const PAGES = [
   { path: "/scene/judaea", ready: '[data-engine-ready="true"]' },
   { path: "/scene/syria", ready: '[data-engine-ready="true"]' },
   { path: "/scene/africa_prov", ready: '[data-engine-ready="true"]' },
+  { path: "/scene/asia", ready: '[data-engine-ready="true"]' },
   { path: "/quiz/gallia", ready: "h1" },
 ];
 
