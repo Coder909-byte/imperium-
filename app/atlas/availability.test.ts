@@ -16,14 +16,15 @@ describe("atlas scene availability", () => {
     const content = loadAtlasContent();
     const props = buildAtlasProps(content);
     expect(content.provinces).toHaveLength(24);
-    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "britannia", "gallia", "italia"]);
+    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "britannia", "dacia", "gallia", "italia"]);
     expect(props.provinces.filter((province) => province.scene !== null)).toMatchObject([
       { id: "aegyptus", scene: { beatCount: 6, year: "30 BC" } },
       { id: "britannia", scene: { beatCount: 6, year: "AD 60–61" } },
+      { id: "dacia", scene: { beatCount: 6, year: "AD 101" } },
       { id: "gallia", scene: { beatCount: 6, year: "52 BC" } },
       { id: "italia", scene: { beatCount: 6, year: "January 49 BC" } },
     ]);
-    expect(props.provinces.filter((province) => province.scene === null)).toHaveLength(20);
+    expect(props.provinces.filter((province) => province.scene === null)).toHaveLength(19);
   });
 
   it("preserves metadata for every actual province ID, including Africa's underscore", () => {

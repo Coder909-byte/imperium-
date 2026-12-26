@@ -1,0 +1,42 @@
+{
+  "id": "dacia-01",
+  "regionId": "dacia",
+  "beatIds": [
+    "a-message-on-a-mushroom"
+  ],
+  "era": "AD 101–106",
+  "difficulty": 1,
+  "prompt": "What did the writing on the mushroom ask Trajan to do?",
+  "options": [
+    {
+      "id": "dacia-01-a",
+      "text": "Pay the Dacians more money"
+    },
+    {
+      "id": "dacia-01-b",
+      "text": "Turn back and keep the peace"
+    },
+    {
+      "id": "dacia-01-c",
+      "text": "Send Longinus as a hostage"
+    },
+    {
+      "id": "dacia-01-d",
+      "text": "Build a bridge over the Danube"
+    }
+  ],
+  "correctOptionId": "dacia-01-b",
+  "explanation": "Dio says the Buri and other allies advised Trajan, in Latin letters on a large mushroom, to turn back and keep the peace.",
+  "feedbackByOptionId": {
+    "dacia-01-a": "The payments were his complaint, not the message. The mushroom asked him to go home.",
+    "dacia-01-b": "Advice is easier to ignore when it arrives on a vegetable. Trajan marched on.",
+    "dacia-01-c": "Longinus was seized in the second war, by invitation and not by mushroom.",
+    "dacia-01-d": "The bridge was Trajan's own idea, some years later. The message wanted him on the other bank."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 68.6–8 — the yearly payments, the mushroom, the bandages and the altar. Dio wrote about a century later, and his account of these years survives only in later summaries.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+    }
+  ]
+}

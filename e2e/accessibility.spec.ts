@@ -15,10 +15,11 @@ const PAGES = [
   { path: "/signup", ready: "form" },
   { path: "/scene/gallia/text", ready: "h1" },
   { path: "/scene/italia/text", ready: "h1" },
-  { path: "/scene/dacia", ready: "h1" },
+  { path: "/scene/latium", ready: "h1" },
   { path: "/scene/gallia", ready: '[data-engine-ready="true"]' },
   { path: "/scene/britannia", ready: '[data-engine-ready="true"]' },
   { path: "/scene/aegyptus", ready: '[data-engine-ready="true"]' },
+  { path: "/scene/dacia", ready: '[data-engine-ready="true"]' },
   { path: "/scene/italia", ready: '[data-engine-ready="true"]' },
   { path: "/quiz/gallia", ready: "h1" },
 ];

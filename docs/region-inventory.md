@@ -1,6 +1,6 @@
 # Atlas region inventory — updated 2026-10-25
 
-The repository contains **24 map provinces, four authored playable campaigns, twenty question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 20 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
+The repository contains **24 map provinces, five authored playable campaigns, twenty-five question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 19 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
 
 Era columns describe whether the province can be selected on that historical map, using the province's inclusive `heldFrom`/`heldTo`. They do not claim a scene is available. Totals are 1 / 5 / 23 / 9 for 350 BC / 200 BC / 117 AD / 486 AD. Direct named Coming soon routes remain accessible outside those historical ranges.
 
@@ -15,7 +15,7 @@ Era columns describe whether the province can be selected on that historical map
 | corsica | Corsica / Corsica | — | yes | yes | — | `/scene/corsica` | Unauthored; Coming soon |
 | creta | Creta / Creta et Cyrenaica | — | — | yes | yes | `/scene/creta` | Unauthored; Coming soon |
 | cyprus | Cyprus / Cyprus | — | — | yes | yes | `/scene/cyprus` | Unauthored; Coming soon |
-| dacia | Dacia / Dacia Traiana | — | — | yes | — | `/scene/dacia` | Unauthored; Coming soon |
+| dacia | Dacia / Dacia Traiana | — | — | yes | — | `/scene/dacia` | Six-beat AD 101–106 episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | dalmatia | Dalmatia / Illyricum | — | — | yes | — | `/scene/dalmatia` | Unauthored; Coming soon |
 | gallia | Gallia / Gallia Comata | — | — | yes | — | `/scene/gallia` | Accepted current six-beat visuals/narration and quiz; approved art, three painted provisional infantry rigs/crowds, six recordings + wind/two cues. Two placeholder planes and absent specialist roles are documented in [Gallia status](regions/gallia-status.md). |
 | graecia | Achaea / Achaea et Macedonia | — | — | yes | yes | `/scene/graecia` | Unauthored; Coming soon |
@@ -66,3 +66,7 @@ The atlas now offers three stories. The 117 AD map shows 3 scene previews and 20
 ## Aegyptus — 2026-12-27
 
 The atlas now offers four stories. The 117 AD map shows 4 scene previews and 19 provinces marked Coming soon. [Aegyptus status](regions/aegyptus-status.md) has the details and limits.
+
+## Dacia — 2026-12-27
+
+The atlas now offers five stories. The 117 AD map shows 5 scene previews and 18 provinces marked Coming soon. [Dacia status](regions/dacia-status.md) has the details and limits.

@@ -123,7 +123,7 @@ The owner asked for the project to be finished as planned, so M11 is active and 
 - Commit in small, real steps. The owner does not want them squashed.
 - "Story completed" means every beat was viewed (ADR 021). Usage events must never carry identity (ADR 022); if they change, `/privacy` changes with them.
 - The atlas page must stay free of Zod and other validation code on first load. That kept its Lighthouse score above 90.
-- Third and fourth regions: [Britannia](docs/regions/britannia-status.md) and [Aegyptus](docs/regions/aegyptus-status.md) are playable without narration and await the owner's review. On 2026-12-27 the owner said to keep building and merging without asking. Current inventory: 24 provinces, four playable campaigns, 20 unauthored, twenty questions, seven rigs.
+- Newer regions: [Britannia](docs/regions/britannia-status.md), [Aegyptus](docs/regions/aegyptus-status.md) and [Dacia](docs/regions/dacia-status.md) are playable without narration and await the owner's review. On 2026-12-27 the owner said to keep building and merging without asking. Current inventory: 24 provinces, five playable campaigns, 19 unauthored, twenty-five questions, seven rigs.
 
 ## Current state — reconciled 2026-10-23; Italia production 2026-10-25; Italia continuation 2026-10-25
 

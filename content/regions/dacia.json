@@ -1,0 +1,423 @@
+{
+  "id": "dacia",
+  "name": "Dacia",
+  "latinName": "Dacia Traiana",
+  "episode": "Trajan and the last king of Dacia",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    24.7,
+    45.9
+  ],
+  "heldFrom": 106,
+  "heldTo": 271,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "mountain-pass",
+        "asset": "dacia/mountain-pass.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "field-hospital",
+        "asset": "dacia/field-hospital.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "roman-camp",
+        "asset": "dacia/roman-camp.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "captive-hut",
+        "asset": "dacia/captive-hut.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "great-bridge",
+        "asset": "dacia/great-bridge.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "hidden-river",
+        "asset": "dacia/hidden-river.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "a-message-on-a-mushroom",
+      "year": "AD 101",
+      "sortYear": 101,
+      "headline": "A message on a mushroom",
+      "body": "Rome has been paying the Dacians every year, and the emperor Trajan does not like the bill. He marches north of the Danube against their king, Decebalus. Near a place called Tapae, Dio says, someone brings him a very large mushroom. There is writing on it, in Latin letters. The Buri and other allies advise him to turn back and keep the peace. It may be the strangest diplomatic note in Roman history. Trajan reads it and keeps going.",
+      "visibleLayers": [
+        "mountain-pass"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.14,
+          "y": -0.02,
+          "scale": 1.02
+        },
+        "x": -0.04,
+        "y": -0.3,
+        "scale": 1.16,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 68.6–8 — the yearly payments, the mushroom, the bandages and the altar. Dio wrote about a century later, and his account of these years survives only in later summaries.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "The years follow the usual modern dating of Trajan's two Dacian wars, 101–102 and 105–106. Dio's surviving text does not number them."
+        },
+        {
+          "label": "Reading the scene: the mushroom is drawn far larger than life so its message can be seen. The marks on it are not words, because Dio gives the sense and not the text. The mountains are not a survey of Tapae."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.22,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-emperors-clothes",
+      "year": "AD 101",
+      "sortYear": 101,
+      "headline": "The emperor's clothes",
+      "body": "The two armies meet near Tapae. Trajan's side kills many of the enemy, and a great many of his own men are carried back wounded. The bandages run out. Dio says the emperor does not spare his own clothing. He has it cut into strips. For the soldiers who died he orders an altar, and funeral rites every year. Dio admired Trajan, and this is the kind of story told about emperors people admire. It may still be true. Somebody had to find the cloth.",
+      "visibleLayers": [
+        "field-hospital"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": -0.1,
+          "scale": 1.03
+        },
+        "x": -0.1,
+        "y": -0.2,
+        "scale": 1.1,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": -560,
+          "y": 235,
+          "scale": 0.2,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 0,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              150,
+              90
+            ],
+            "jitter": 0.12
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": 390,
+          "y": 250,
+          "scale": 0.2,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 700,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              150,
+              90
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 68.6–8 — the yearly payments, the mushroom, the bandages and the altar. Dio wrote about a century later, and his account of these years survives only in later summaries.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "The years follow the usual modern dating of Trajan's two Dacian wars, 101–102 and 105–106. Dio's surviving text does not number them."
+        },
+        {
+          "label": "Reading the scene: the coloured strips stand for the cut-up clothing. The altar, tents and soldiers' equipment are provisional, and the wounded are described but not shown."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.3,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-king-on-the-ground",
+      "year": "AD 102",
+      "sortYear": 102,
+      "headline": "The king on the ground",
+      "body": "Trajan takes one fortified mountain after another. In them he finds weapons, siege engines and a Roman standard lost in an earlier defeat. His officer Maximus captures the king's sister. Decebalus comes to Trajan, drops to the ground and throws his weapons away. He must give up his arms, his engines and the men who build them, hand back deserters and pull down his forts. The senate gives him peace. Dio says he agreed only to catch his breath.",
+      "visibleLayers": [
+        "roman-camp"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.06,
+          "y": -0.1,
+          "scale": 1.03
+        },
+        "x": 0.04,
+        "y": -0.3,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": -330,
+          "y": 185,
+          "scale": 0.18,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 0,
+          "count": 8,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.12
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": 330,
+          "y": 185,
+          "scale": 0.18,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 800,
+          "count": 8,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 68.9–10 — the surrender, its terms, and the breaches that Dio lists. The claim that Decebalus never meant to keep his word is Dio's.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "The years follow the usual modern dating of Trajan's two Dacian wars, 101–102 and 105–106. Dio's surviving text does not number them."
+        },
+        {
+          "label": "Reading the scene: the king is not shown, because no checked figure of him exists here. His surrendered weapons are drawn. The camp is a general Roman marching camp and the soldiers' equipment is provisional."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.28,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-guest-who-would-not-talk",
+      "year": "AD 105",
+      "sortYear": 105,
+      "headline": "The guest who would not talk",
+      "body": "Decebalus collects weapons again, takes in deserters and rebuilds his forts. Rome declares war. He sends deserters to kill Trajan, and one is caught and talks. Then he invites a Roman commander, Longinus, to a meeting and seizes him. Longinus tells him nothing. The king offers to trade him for land and money. Longinus gets poison through his freedman, sends the freedman safely to Trajan with a letter, and drinks it that night. There is nobody left to trade.",
+      "visibleLayers": [
+        "captive-hut"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": -0.05,
+          "scale": 1.02
+        },
+        "x": 0.02,
+        "y": -0.2,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 68.9–10 — the surrender, its terms, and the breaches that Dio lists. The claim that Decebalus never meant to keep his word is Dio's.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "Cassius Dio, Roman History 68.11–12 — the deserters sent to kill Trajan, and the capture and death of Longinus.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "The years follow the usual modern dating of Trajan's two Dacian wars, 101–102 and 105–106. Dio's surviving text does not number them."
+        },
+        {
+          "label": "Reading the scene: the hut, table, letter and cup are drawn from the story. Dio says Longinus was watched but not chained. His death is not pictured."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.16,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "twenty-piers",
+      "year": "AD 105",
+      "sortYear": 105,
+      "headline": "Twenty piers",
+      "body": "Trajan wants an army that can cross the Danube in any season. So he has the river bridged. Dio counts twenty stone piers, each 150 feet high and 60 wide, standing 170 feet apart in fast, deep water. He says he cannot admire it enough. By his own day only the piers are left. Hadrian, the next emperor, feared that enemies could use it to cross the other way, and he took off the top. A bridge does not care who is walking on it.",
+      "visibleLayers": [
+        "great-bridge"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.15,
+          "y": 0.02,
+          "scale": 1.03
+        },
+        "x": 0.14,
+        "y": 0.08,
+        "scale": 1.1,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 68.13 — the bridge, its measurements, and why Hadrian took the deck away.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "The years follow the usual modern dating of Trajan's two Dacian wars, 101–102 and 105–106. Dio's surviving text does not number them."
+        },
+        {
+          "label": "Reading the scene: Dio gives the piers. The timber arches follow the bridge carved on Trajan's Column, simplified. The count and size of the drawn spans are not to scale, and the river is imagined."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.34,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "gold-under-the-river",
+      "year": "AD 106",
+      "sortYear": 106,
+      "headline": "Gold under the river",
+      "body": "Trajan takes the king's capital. Decebalus kills himself before he can be caught, and his head goes to Rome. A cavalryman named Maximus has it carved on his gravestone that he captured the king. Dio adds a last secret. Decebalus had turned a river aside, buried his gold in its bed and let the water back. Then he killed the prisoners who dug. A companion, Bicilis, gave the place away. Historians doubt it. The games in Rome last 123 days, and Dacia becomes a province.",
+      "visibleLayers": [
+        "hidden-river"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.0,
+          "y": 0.06,
+          "scale": 1.02
+        },
+        "x": -0.02,
+        "y": -0.34,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Cassius Dio, Roman History 68.14–15 — the end of the war, the treasure, Bicilis and the games.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "The gravestone of Tiberius Claudius Maximus — a summary of the inscription and its carving. Trajan's Column shows the king taking his own life, so the word captured is Maximus's claim.",
+          "url": "https://en.wikipedia.org/wiki/Tiberius_Claudius_Maximus"
+        },
+        {
+          "label": "The editor of the online Dio text adds a note to the treasure story. It says that none of it is true and that a similar tale is told elsewhere about a river of the same name.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+        },
+        {
+          "label": "The years follow the usual modern dating of Trajan's two Dacian wars, 101–102 and 105–106. Dio's surviving text does not number them."
+        },
+        {
+          "label": "Reading the scene: the burning fort is a drawn stand-in for the capital. The gold is shown where the story puts it, and the story may not be true."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.3,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}

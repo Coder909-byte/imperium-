@@ -1,0 +1,42 @@
+{
+  "id": "dacia-03",
+  "regionId": "dacia",
+  "beatIds": [
+    "the-king-on-the-ground"
+  ],
+  "era": "AD 101–106",
+  "difficulty": 2,
+  "prompt": "Besides weapons, whom did the first peace require Decebalus to hand over?",
+  "options": [
+    {
+      "id": "dacia-03-a",
+      "text": "The builders of his war engines, and Roman deserters"
+    },
+    {
+      "id": "dacia-03-b",
+      "text": "His sons, to be raised in Rome"
+    },
+    {
+      "id": "dacia-03-c",
+      "text": "The Buri who wrote on the mushroom"
+    },
+    {
+      "id": "dacia-03-d",
+      "text": "Longinus and ten captives"
+    }
+  ],
+  "correctOptionId": "dacia-03-a",
+  "explanation": "The terms included his arms, his engines, the men who made them, and the deserters he had taken in.",
+  "feedbackByOptionId": {
+    "dacia-03-a": "Rome took the engines and then the people who could make more. Someone had thought about it.",
+    "dacia-03-b": "Dio lists no sons in the terms. He lists engines, their makers and deserters.",
+    "dacia-03-c": "The mushroom's authors are not in the treaty. Engine-makers and deserters are.",
+    "dacia-03-d": "That bargain belongs to the second war, and it came to nothing."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 68.9–10 — the surrender, its terms, and the breaches that Dio lists. The claim that Decebalus never meant to keep his word is Dio's.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+    }
+  ]
+}

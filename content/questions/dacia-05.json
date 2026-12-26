@@ -1,0 +1,46 @@
+{
+  "id": "dacia-05",
+  "regionId": "dacia",
+  "beatIds": [
+    "gold-under-the-river"
+  ],
+  "era": "AD 101–106",
+  "difficulty": 3,
+  "prompt": "Maximus's gravestone says he captured Decebalus. What does Dio say?",
+  "options": [
+    {
+      "id": "dacia-05-a",
+      "text": "That the king escaped across the river"
+    },
+    {
+      "id": "dacia-05-b",
+      "text": "That the king killed himself before he could be caught"
+    },
+    {
+      "id": "dacia-05-c",
+      "text": "That Bicilis handed the king over"
+    },
+    {
+      "id": "dacia-05-d",
+      "text": "That the king died in Rome after the games"
+    }
+  ],
+  "correctOptionId": "dacia-05-b",
+  "explanation": "Dio says Decebalus, facing capture, killed himself and that his head was taken to Rome. The gravestone claims a capture.",
+  "feedbackByOptionId": {
+    "dacia-05-a": "No escape is recorded. Dio ends the king by his own hand.",
+    "dacia-05-b": "Maximus's stone is a career summary. Those have always been generous to their subject.",
+    "dacia-05-c": "Bicilis gave away the treasure, not the king. Dio has the king take his own life.",
+    "dacia-05-d": "Only his head reached Rome, according to Dio."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 68.14–15 — the end of the war, the treasure, Bicilis and the games.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+    },
+    {
+      "label": "The gravestone of Tiberius Claudius Maximus — a summary of the inscription and its carving. Trajan's Column shows the king taking his own life, so the word captured is Maximus's claim.",
+      "url": "https://en.wikipedia.org/wiki/Tiberius_Claudius_Maximus"
+    }
+  ]
+}

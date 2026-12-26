@@ -25,11 +25,11 @@ test("initial atlas exposes Gallia's dated preview without mislabelling unauthor
   await expect(page.getByRole("heading", { name: "The hill", exact: true })).toBeVisible();
 });
 
-test("117 AD map distinguishes the previews from 19 Coming soon provinces", async ({ page }, testInfo) => {
+test("117 AD map distinguishes the previews from 18 Coming soon provinces", async ({ page }, testInfo) => {
   await page.goto("/atlas");
   await page.getByRole("button", { name: "Switch main map to 117 AD" }).click();
-  await expect(page.locator('path[role="button"][data-scene-status="preview"]')).toHaveCount(4);
-  await expect(page.locator('path[role="button"][data-scene-status="coming-soon"]')).toHaveCount(19);
+  await expect(page.locator('path[role="button"][data-scene-status="preview"]')).toHaveCount(5);
+  await expect(page.locator('path[role="button"][data-scene-status="coming-soon"]')).toHaveCount(18);
   const gallia = page.locator('path[aria-label="Gallia — open scene preview"]');
   const africa = page.locator('path[aria-label="Africa — coming soon"]');
   await expect(page.locator('path[data-held-overlay="gallia"]')).toHaveCSS("opacity", "1");

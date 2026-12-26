@@ -1,0 +1,42 @@
+{
+  "id": "dacia-02",
+  "regionId": "dacia",
+  "beatIds": [
+    "the-emperors-clothes"
+  ],
+  "era": "AD 101–106",
+  "difficulty": 1,
+  "prompt": "What did Trajan do when the bandages ran out?",
+  "options": [
+    {
+      "id": "dacia-02-a",
+      "text": "Asked Decebalus for a truce"
+    },
+    {
+      "id": "dacia-02-b",
+      "text": "Sent the wounded back to Rome"
+    },
+    {
+      "id": "dacia-02-c",
+      "text": "Took cloth from Dacian prisoners"
+    },
+    {
+      "id": "dacia-02-d",
+      "text": "Had his own clothing cut into strips"
+    }
+  ],
+  "correctOptionId": "dacia-02-d",
+  "explanation": "Dio says Trajan did not spare even his own clothing, and cut it into strips for the wounded.",
+  "feedbackByOptionId": {
+    "dacia-02-a": "No truce is recorded. The shortage was met from the imperial wardrobe.",
+    "dacia-02-b": "Rome was weeks away. The cloth he was wearing was closer.",
+    "dacia-02-c": "Dio's point is the reverse: the cloth was Trajan's own.",
+    "dacia-02-d": "Imperial clothing rarely did anyone much good. Here it stopped some bleeding."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 68.6–8 — the yearly payments, the mushroom, the bandages and the altar. Dio wrote about a century later, and his account of these years survives only in later summaries.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+    }
+  ]
+}

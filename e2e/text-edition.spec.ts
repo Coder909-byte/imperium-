@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { loadRegionContent } from "../app/scene/[regionId]/loadContent";
 
-for (const id of ["gallia", "italia", "britannia", "aegyptus"]) {
+for (const id of ["gallia", "italia", "britannia", "aegyptus", "dacia"]) {
   const region = loadRegionContent(id);
   if (!region) throw new Error(`${id} missing`);
 
@@ -33,5 +33,5 @@ test("the player links to the text edition, which can mark the story finished", 
 });
 
 test("unwritten provinces and fixtures have no text edition", async ({ request }) => {
-  for (const id of ["dacia", "placeholder", "nowhere"]) expect((await request.get(`/scene/${id}/text`)).status()).toBe(404);
+  for (const id of ["latium", "placeholder", "nowhere"]) expect((await request.get(`/scene/${id}/text`)).status()).toBe(404);
 });

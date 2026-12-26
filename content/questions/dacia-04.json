@@ -1,0 +1,42 @@
+{
+  "id": "dacia-04",
+  "regionId": "dacia",
+  "beatIds": [
+    "twenty-piers"
+  ],
+  "era": "AD 101–106",
+  "difficulty": 2,
+  "prompt": "Why did Hadrian remove the top of the bridge, according to Dio?",
+  "options": [
+    {
+      "id": "dacia-04-a",
+      "text": "It had been damaged by ice"
+    },
+    {
+      "id": "dacia-04-b",
+      "text": "He needed the timber for a wall"
+    },
+    {
+      "id": "dacia-04-c",
+      "text": "He feared enemies could cross it into Roman land"
+    },
+    {
+      "id": "dacia-04-d",
+      "text": "The senate thought it cost too much"
+    }
+  ],
+  "correctOptionId": "dacia-04-c",
+  "explanation": "Dio says Hadrian feared that barbarians could overpower the guards and cross easily into Moesia.",
+  "feedbackByOptionId": {
+    "dacia-04-a": "Ice worried Trajan, who built the bridge. Hadrian worried about who might use it.",
+    "dacia-04-b": "Dio mentions no wall. The fear was an enemy army walking into Roman land.",
+    "dacia-04-c": "Two emperors, one bridge, opposite conclusions. Both of them had a point.",
+    "dacia-04-d": "The senate has no part in this. Dio gives Hadrian a military reason."
+  },
+  "sources": [
+    {
+      "label": "Cassius Dio, Roman History 68.13 — the bridge, its measurements, and why Hadrian took the deck away.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/cassius_dio/68*.html"
+    }
+  ]
+}
