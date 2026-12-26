@@ -33,6 +33,8 @@ Era columns describe whether the province can be selected on that historical map
 
 `content/regions/placeholder.json` has five engine-test beats at `/scene/placeholder`; `actor-stress.json` has one performance-test beat at `/scene/actor-stress`. Both have civilisation `Test`, procedural art and no province polygon, so neither appears in the campaign catalog. The existing `?dev=1` placeholder link is still explicitly marked as development access. Germania is named in the PRD's proposed launch list but has neither a province file nor a scene file; it is not a hidden clickable region.
 
+**2026-12-27:** inventory unchanged. Britannia has a [proposal](regions/britannia-boudica-proposal.md) awaiting the owner; it is still unauthored and shows as Coming soon.
+
 ## Historical diagnosis and entry behaviour — Gallia-only checkpoint
 
 - Every held province previously announced “open scene”, irrespective of content. Held province actions now say either “open scene preview” or “coming soon”, with solid/dashed outlines and a legend. Keyboard focus exposes the same status teaser as pointer hover.
