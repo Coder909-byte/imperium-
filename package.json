@@ -16,6 +16,7 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
+    "usage": "tsx scripts/usage-report.ts",
     "db:seed-questions": "tsx scripts/seed-questions.ts --write"
   },
   "dependencies": {

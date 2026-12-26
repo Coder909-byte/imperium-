@@ -27,12 +27,16 @@ import styles from "./ScenePlayer.module.css";
 
 const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
 
+export type SceneProblem = "scene_artwork" | "narration" | "ambience";
+
 export interface ScenePlayerProps {
   region: SceneRegion;
   /** Called on Escape or the exit control. Routing lives outside this component. */
   onExit: () => void;
   onQuiz?: () => void;
   onBeatChange?: (beatId: string) => void;
+  /** Reports a recoverable fault. Must be stable between renders. */
+  onProblem?: (kind: SceneProblem, cause?: unknown) => void;
   /** Address of the same story as a plain article, when one exists. */
   textHref?: string;
   /** Beat to open on. An unknown ID opens at the beginning. */
@@ -44,7 +48,7 @@ export interface ScenePlayerProps {
   debugArt?: boolean;
 }
 
-export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, textHref, initialBeatId, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
+export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, textHref, initialBeatId, forcedTier, forcedLut, forcedChainEnabled, debugArt = false }: ScenePlayerProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const rendererRef = useRef<SceneRenderer | null>(null);
   const cameraRef = useRef<Camera | null>(null);
@@ -76,6 +80,9 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, textHref, in
   useEffect(() => { onBeatChange?.(beat.id); }, [onBeatChange, beat.id]);
   const audio = useSceneAudio(region, beatDirector);
   const { stop: stopAudio } = audio;
+  const narrationFailed = audio.narrationStatus === "failed";
+  useEffect(() => { if (narrationFailed) onProblem?.("narration"); }, [narrationFailed, onProblem]);
+  useEffect(() => { if (audio.failed) onProblem?.("ambience"); }, [audio.failed, onProblem]);
   const exitScene = () => { stopAudio(); onExit(); };
 
   useEffect(() => {
@@ -163,12 +170,14 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, textHref, in
       });
 
       setEngineReady(true);
-    }).catch(() => {
+    }).catch((cause: unknown) => {
       layers.destroy();
       cameraRef.current?.destroy();
       cameraRef.current = null;
       renderer.destroy();
-      if (!cancelled) setRenderError("Scene artwork could not load. Reload to retry; the text and sources remain available.");
+      if (cancelled) return;
+      onProblem?.("scene_artwork", cause);
+      setRenderError("Scene artwork could not load. Reload to retry; the text and sources remain available.");
     });
 
     return () => {

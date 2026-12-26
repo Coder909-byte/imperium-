@@ -1,6 +1,7 @@
 import {
   boolean,
   check,
+  index,
   integer,
   jsonb,
   pgTable,
@@ -170,3 +171,16 @@ export const quizCredit = pgTable("quiz_credit", {
   xp: integer("xp").notNull(),
   createdAt: timestamp("created_at").notNull().defaultNow(),
 }, table => [unique("quiz_credit_user_question_unique").on(table.userId, table.questionId)]);
+
+// Anonymous product measurements and fault reports (ADR 022). There is no
+// user column on purpose: visitId is random, lives for one browser tab and
+// must never be joined to an account.
+export const usageEvent = pgTable("usage_event", {
+  id: text("id").primaryKey().$defaultFn(() => crypto.randomUUID()),
+  visitId: text("visit_id").notNull(),
+  name: text("name").notNull(),
+  regionId: text("region_id"),
+  beatId: text("beat_id"),
+  detail: text("detail"),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+}, table => [index("usage_event_created_at_idx").on(table.createdAt)]);

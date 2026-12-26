@@ -14,13 +14,15 @@
 // it also keeps Pixi out of any server-side bundle entirely. Separately
 // verified (see CLAUDE.md M4 entry) that this route's *client* bundle
 // doesn't leak into the atlas route either.
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { useTransitionStore } from "@/engine/transition/transitionStore";
 import type { SceneRegion } from "@/engine/scene/types";
 import styles from "@/engine/scene/ScenePlayer.module.css";
 import { useSceneProgress } from "@/lib/quiz/useSceneProgress";
+import { describeProblem, track } from "@/lib/usage/track";
+import type { SceneProblem } from "@/engine/scene/ScenePlayer";
 import { resumeBeat } from "@/lib/quiz/lastBeat";
 
 const ScenePlayer = dynamic(() => import("@/engine/scene/ScenePlayer").then((mod) => mod.ScenePlayer), {
@@ -40,9 +42,17 @@ export function ScenePlayerClient({ region, quizAvailable = false, progressAvail
   // Read once: the player writes a new last beat as soon as it mounts.
   const [initialBeatId] = useState(() => progressAvailable ? resumeBeat(region.id, region.beats.map(beat => beat.id)) : undefined);
 
+  const onBeatChange = useCallback((beatId: string) => {
+    recordBeat(beatId);
+    track({ name: "beat_viewed", regionId: region.id, beatId });
+  }, [recordBeat, region.id]);
+  const onProblem = useCallback((kind: SceneProblem, cause?: unknown) => {
+    track({ name: "problem", kind, regionId: region.id, ...(cause === undefined ? {} : { detail: describeProblem(cause) }) });
+  }, [region.id]);
+
   return <>
     {previewNotice && <aside role="note" className="border-b border-[#6e5c3b] bg-[#19150f] px-5 py-3 font-serif text-sm leading-relaxed text-[#f4ede0]">{previewNotice}</aside>}
-    <ScenePlayer region={region} initialBeatId={initialBeatId} textHref={textHref} onBeatChange={progressAvailable ? recordBeat : undefined}
+    <ScenePlayer region={region} initialBeatId={initialBeatId} textHref={textHref} onBeatChange={progressAvailable ? onBeatChange : undefined} onProblem={progressAvailable ? onProblem : undefined}
     onQuiz={quizAvailable ? () => router.push(`/quiz/${region.id}`) : undefined}
     onExit={() => requestSweep(() => router.push("/atlas"))} />
   </>;
