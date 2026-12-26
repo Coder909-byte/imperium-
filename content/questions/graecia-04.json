@@ -1,0 +1,42 @@
+{
+  "id": "graecia-04",
+  "regionId": "graecia",
+  "beatIds": [
+    "the-gates-are-open"
+  ],
+  "era": "147–146 BC",
+  "difficulty": 2,
+  "prompt": "Why did Mummius wait outside Corinth when its gates were open?",
+  "options": [
+    {
+      "id": "graecia-04-a",
+      "text": "He was waiting for more ships"
+    },
+    {
+      "id": "graecia-04-b",
+      "text": "The senate had told him to spare it"
+    },
+    {
+      "id": "graecia-04-c",
+      "text": "The Achaeans had offered terms"
+    },
+    {
+      "id": "graecia-04-d",
+      "text": "He suspected a trap"
+    }
+  ],
+  "correctOptionId": "graecia-04-d",
+  "explanation": "Pausanias says he hesitated because he suspected an ambush, and entered on the third day after the battle.",
+  "feedbackByOptionId": {
+    "graecia-04-a": "His army was already far larger than the defenders'. He was wary of the open gate.",
+    "graecia-04-b": "Nothing in Pausanias suggests that. He burned it on the third day.",
+    "graecia-04-c": "The terms had come from the Romans, and Diaeus had refused them.",
+    "graecia-04-d": "An open gate frightened him more than a shut one would have. There was nobody behind it."
+  },
+  "sources": [
+    {
+      "label": "Pausanias, Description of Greece 7.16–17 — the raid, the battle, the open gates, the fire and what Rome did next.",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.16.1-7.17.4"
+    }
+  ]
+}

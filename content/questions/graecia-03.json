@@ -1,0 +1,46 @@
+{
+  "id": "graecia-03",
+  "regionId": "graecia",
+  "beatIds": [
+    "freedom-by-quota"
+  ],
+  "era": "147–146 BC",
+  "difficulty": 2,
+  "prompt": "How did Diaeus find more soldiers?",
+  "options": [
+    {
+      "id": "graecia-03-a",
+      "text": "He hired Roman deserters"
+    },
+    {
+      "id": "graecia-03-b",
+      "text": "He ordered towns to free and arm slaves"
+    },
+    {
+      "id": "graecia-03-c",
+      "text": "He made peace with Sparta"
+    },
+    {
+      "id": "graecia-03-d",
+      "text": "He brought ships from Egypt"
+    }
+  ],
+  "correctOptionId": "graecia-03-b",
+  "explanation": "Diaeus ordered the towns to free, arm and send a set number of slaves to Corinth.",
+  "feedbackByOptionId": {
+    "graecia-03-a": "No deserters appear in this account. He ordered towns to free and arm slaves.",
+    "graecia-03-b": "The towns got quotas and the slaves got spears. Polybius thought the numbers were guesswork.",
+    "graecia-03-c": "The quarrel with Sparta was the excuse for the war. His new soldiers were freed slaves.",
+    "graecia-03-d": "No ships came. The men came from the League's own households."
+  },
+  "sources": [
+    {
+      "label": "Polybius, Histories 38–39, in extracts — the riot, the debts, the quotas and the dice. Polybius was an Achaean, a former hostage in Rome and a friend of powerful Romans, and he despised Critolaus and Diaeus.",
+      "url": "https://sourcebooks.web.fordham.edu/ancient/polybius-corinth146.asp"
+    },
+    {
+      "label": "Pausanias, Description of Greece 7.14–15 — the Roman order, the meeting at Corinth, Critolaus and Diaeus. A Greek traveller writing about 300 years later, who blames the Achaean leaders.",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.14.1-7.15.7"
+    }
+  ]
+}

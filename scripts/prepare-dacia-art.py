@@ -9,26 +9,7 @@ real site is surveyed here.
 """
 import cv2
 import numpy as np
-from scene_paint import H, W, bgr, brush, crop, fill_strokes, flames, grade, load, noise, remove, render, shadow, smoke
-
-
-# A nineteenth-century cart on Daubigny's road, in the painting's own pixels.
-CART = (1040, 1080, 180, 170)
-
-
-def ridge(image, rng, base, height, colour, scale, floor=H):
-    """One mountain line, painted down its slopes and fading into mist at the foot."""
-    xs = np.linspace(-20, W + 20, 90)
-    line = np.interp(np.arange(0, 90), np.arange(0, 91, scale), rng.random(90 // scale + 1)) + rng.normal(0, 0.035, 90)
-    ys = base - height * (0.25 + 0.75 * line)
-    polygon = list(zip(xs, ys)) + [(W + 20, floor), (-20, floor)]
-    layer, slope = image.copy(), (noise(rng, 130) - 0.5) * 2.6
-    fill_strokes(layer, rng, polygon, [bgr(colour) * 1.08, bgr(colour), bgr(colour) * 0.9], lambda p: (slope[int(np.clip(p[1], 0, H - 1)), int(np.clip(p[0], 0, W - 1))], 1), 6, 46, 5)
-    # Broad light and shade break the line into spurs and gullies.
-    spurs = cv2.GaussianBlur(noise(rng, 110), (0, 0), 3)[..., None]
-    layer = np.clip(layer * (0.72 + 0.56 * spurs), 0, 1)
-    mist = np.clip((np.arange(H) - base) / 90, 0, 0.55)[:, None, None]
-    image[:] = layer * (1 - mist) + image * mist
+from scene_paint import CART, H, W, bgr, brush, crop, fill_strokes, flames, grade, load, meadow, noise, remove, render, ridge, shadow, smoke, tent
 
 
 def fir(image, rng, x, y, height, tone=1.0):
@@ -38,12 +19,6 @@ def fir(image, rng, x, y, height, tone=1.0):
         for side in (-1, 1):
             droop = reach * rng.uniform(0.25, 0.55)
             brush(image, rng, (x, y - height * t), (x + side * reach * rng.uniform(0.75, 1.15), y - height * t + droop), bgr("#2c3b2a") * tone * rng.uniform(0.65, 1.25), max(2.2, height * 0.035), 0.95)
-
-
-def meadow(image, rng, top, source_x=1500, source_y=1130, width=1050):
-    part = crop(remove(load("road"), [CART]), source_x, source_y, width, size=(W, H - top))
-    edge = np.clip(np.arange(H - top) / 26, 0, 1)[:, None, None]
-    image[top:] = image[top:] * (1 - edge) + part * edge
 
 
 def mountain_pass(rng):
@@ -70,14 +45,6 @@ def mountain_pass(rng):
             if rng.random() < 0.55:
                 brush(image, rng, (left + 7, y + row), (left + 4, y + row + 10), bgr("#2f1a0e"), 2, 0.95)
     return grade(image, rng, "#fff3e2", 0.82, 0.95)
-
-
-def tent(image, rng, x, y, size, tone=1.0):
-    shadow(image, x + size * 0.2, y + 3, size * 0.9, size * 0.08, 0.5)
-    peak, depth = (x, y - size * 0.72), size * 0.7
-    fill_strokes(image, rng, [(x + size * 0.5, y), peak, (x + depth, y - size * 0.76), (x + size * 0.5 + depth, y - size * 0.07)], [bgr("#8c7350") * tone, bgr("#5d4933") * tone], (0.5, 0.72), 5, size * 0.3)
-    fill_strokes(image, rng, [(x - size * 0.5, y), peak, (x + size * 0.5, y)], [bgr("#c9ac7b") * tone, bgr("#96794f") * tone], (0.1, 1), 5, size * 0.3)
-    fill_strokes(image, rng, [(x - size * 0.13, y), (x, y - size * 0.56), (x + size * 0.13, y)], [bgr("#1d150e")], (0, 1), 4, size * 0.2)
 
 
 def field_hospital(rng):
