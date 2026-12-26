@@ -16,9 +16,10 @@ describe("atlas scene availability", () => {
     const content = loadAtlasContent();
     const props = buildAtlasProps(content);
     expect(content.provinces).toHaveLength(24);
-    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"]);
+    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "africa_prov", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"]);
     expect(props.provinces.filter((province) => province.scene !== null)).toMatchObject([
       { id: "aegyptus", scene: { beatCount: 6, year: "30 BC" } },
+      { id: "africa_prov", scene: { beatCount: 6, year: "c. AD 158" } },
       { id: "britannia", scene: { beatCount: 6, year: "AD 60–61" } },
       { id: "dacia", scene: { beatCount: 6, year: "AD 101" } },
       { id: "gallia", scene: { beatCount: 6, year: "52 BC" } },
@@ -28,15 +29,15 @@ describe("atlas scene availability", () => {
       { id: "judaea", scene: { beatCount: 6, year: "AD 73 or 74" } },
       { id: "syria", scene: { beatCount: 6, year: "AD 272" } },
     ]);
-    expect(props.provinces.filter((province) => province.scene === null)).toHaveLength(15);
+    expect(props.provinces.filter((province) => province.scene === null)).toHaveLength(14);
   });
 
   it("preserves metadata for every actual province ID, including Africa's underscore", () => {
     const dir = join(process.cwd(), "content", "borders", "provinces");
     const ids = readdirSync(dir).filter((file) => file.endsWith(".json")).map((file) => file.slice(0, -5));
     for (const id of ids) expect(loadProvinceMeta(id)?.id).toBe(id);
-    expect(loadProvinceMeta("africa_prov")?.latinName).toBe("Africa Proconsularis");
-    expect(loadRegionContent("africa_prov")).toBeNull();
+    expect(loadProvinceMeta("creta")?.latinName).toBe("Creta et Cyrenaica");
+    expect(loadRegionContent("creta")).toBeNull();
     expect(loadProvinceMeta("../gallia")).toBeNull();
     expect(loadRegionContent("../gallia")).toBeNull();
   });
