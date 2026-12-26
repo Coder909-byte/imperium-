@@ -3,21 +3,29 @@
 import { useEffect, useState } from "react";
 import { AtlasMap } from "@/engine/atlas/AtlasMap";
 import type { AtlasMapProps } from "@/engine/atlas/types";
+import { accountCompletions } from "@/lib/quiz/accountCompletions";
 
-export function AtlasWithProgress({ campaignBeats, ...atlas }: Omit<AtlasMapProps, "completedStories"> & { campaignBeats: Record<string, string[]> }) {
+type CampaignBeats = Record<string, string[]>;
+
+// The validating reader is only fetched when this browser has something
+// saved, so a first visit never downloads it.
+async function localCompletions(campaignBeats: CampaignBeats): Promise<string[]> {
+  try {
+    if (localStorage.length === 0) return [];
+    return (await import("@/lib/quiz/completion")).localCompletions(campaignBeats);
+  } catch { return []; }
+}
+
+export function AtlasWithProgress({ campaignBeats, ...atlas }: Omit<AtlasMapProps, "completedStories"> & { campaignBeats: CampaignBeats }) {
   const [completed, setCompleted] = useState<ReadonlySet<string>>(() => new Set());
 
-  // Loaded after mount so the map stays static and its first-load script
-  // budget does not pay for validation code most visitors never need.
   useEffect(() => {
     const controller = new AbortController();
-    void import("@/lib/quiz/completion").then(async ({ localCompletions, accountCompletions }) => {
-      if (controller.signal.aborted) return;
-      const local = localCompletions(campaignBeats);
-      if (local.length) setCompleted(new Set(local));
-      const account = await accountCompletions(controller.signal);
-      if (!controller.signal.aborted && account.length) setCompleted(new Set([...local, ...account]));
-    }).catch(() => {});
+    const add = (ids: string[]) => {
+      if (!controller.signal.aborted && ids.length) setCompleted(previous => new Set([...previous, ...ids]));
+    };
+    void localCompletions(campaignBeats).then(add);
+    void accountCompletions(controller.signal).then(add);
     return () => controller.abort();
   }, [campaignBeats]);
 
