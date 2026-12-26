@@ -16,10 +16,11 @@ describe("atlas scene availability", () => {
     const content = loadAtlasContent();
     const props = buildAtlasProps(content);
     expect(content.provinces).toHaveLength(24);
-    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "africa_prov", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"]);
+    expect(content.regions.map((region) => region.id)).toEqual(["aegyptus", "africa_prov", "asia", "britannia", "dacia", "gallia", "graecia", "hispania", "italia", "judaea", "syria"]);
     expect(props.provinces.filter((province) => province.scene !== null)).toMatchObject([
       { id: "aegyptus", scene: { beatCount: 6, year: "30 BC" } },
       { id: "africa_prov", scene: { beatCount: 6, year: "c. AD 158" } },
+      { id: "asia", scene: { beatCount: 6, year: "Mid-50s AD" } },
       { id: "britannia", scene: { beatCount: 6, year: "AD 60–61" } },
       { id: "dacia", scene: { beatCount: 6, year: "AD 101" } },
       { id: "gallia", scene: { beatCount: 6, year: "52 BC" } },
@@ -29,7 +30,7 @@ describe("atlas scene availability", () => {
       { id: "judaea", scene: { beatCount: 6, year: "AD 73 or 74" } },
       { id: "syria", scene: { beatCount: 6, year: "AD 272" } },
     ]);
-    expect(props.provinces.filter((province) => province.scene === null)).toHaveLength(14);
+    expect(props.provinces.filter((province) => province.scene === null)).toHaveLength(13);
   });
 
   it("preserves metadata for every actual province ID, including Africa's underscore", () => {
