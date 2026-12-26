@@ -1,0 +1,42 @@
+{
+  "id": "judaea-02",
+  "regionId": "judaea",
+  "beatIds": [
+    "carrying-water-to-an-army"
+  ],
+  "era": "AD 73 or 74",
+  "difficulty": 1,
+  "prompt": "Who had to carry food and water to Silva's camp?",
+  "options": [
+    {
+      "id": "judaea-02-a",
+      "text": "Greek merchants"
+    },
+    {
+      "id": "judaea-02-b",
+      "text": "The soldiers' families"
+    },
+    {
+      "id": "judaea-02-c",
+      "text": "The defenders of Masada"
+    },
+    {
+      "id": "judaea-02-d",
+      "text": "Jews forced to do it"
+    }
+  ],
+  "correctOptionId": "judaea-02-d",
+  "explanation": "Josephus says the food and water were brought from a distance by Jews assigned to the work.",
+  "feedbackByOptionId": {
+    "judaea-02-a": "No merchants are mentioned. Jewish people were made to do it.",
+    "judaea-02-b": "Josephus says it was Jews, under orders and in great hardship.",
+    "judaea-02-c": "They had their own cisterns. Other Jews were forced to supply the army.",
+    "judaea-02-d": "Rome besieged one group of Jews with the labour of another. Josephus mentions it in passing."
+  },
+  "sources": [
+    {
+      "label": "Josephus, Jewish War 7.275–319 — Silva's wall and camps, the ramp, the tower and ram, the second wall and the change of wind.",
+      "url": "https://lexundria.com/j_bj/7.275-7.319/wst"
+    }
+  ]
+}

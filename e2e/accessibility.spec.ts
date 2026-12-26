@@ -23,6 +23,7 @@ const PAGES = [
   { path: "/scene/italia", ready: '[data-engine-ready="true"]' },
   { path: "/scene/graecia", ready: '[data-engine-ready="true"]' },
   { path: "/scene/hispania", ready: '[data-engine-ready="true"]' },
+  { path: "/scene/judaea", ready: '[data-engine-ready="true"]' },
   { path: "/quiz/gallia", ready: "h1" },
 ];
 

@@ -1,0 +1,42 @@
+{
+  "id": "judaea-04",
+  "regionId": "judaea",
+  "beatIds": [
+    "the-wind-turns"
+  ],
+  "era": "AD 73 or 74",
+  "difficulty": 3,
+  "prompt": "Why did the ram fail against the second wall?",
+  "options": [
+    {
+      "id": "judaea-04-a",
+      "text": "It was built of larger stones"
+    },
+    {
+      "id": "judaea-04-b",
+      "text": "The Romans had run out of men"
+    },
+    {
+      "id": "judaea-04-c",
+      "text": "The blows packed its earth tighter"
+    },
+    {
+      "id": "judaea-04-d",
+      "text": "The wind blew the ram aside"
+    }
+  ],
+  "correctOptionId": "judaea-04-c",
+  "explanation": "The wall was two rows of timbers with earth between, so blows weakened and packed it more firmly.",
+  "feedbackByOptionId": {
+    "judaea-04-a": "It had no large stones. Timber and earth took the blows and gave way a little.",
+    "judaea-04-b": "The men were there. The wall was simply built to be hit.",
+    "judaea-04-c": "A wall that improves when you hit it is a fine idea. It still burned.",
+    "judaea-04-d": "The wind mattered for the fire. The ram was beaten by packed earth."
+  },
+  "sources": [
+    {
+      "label": "Josephus, Jewish War 7.275–319 — Silva's wall and camps, the ramp, the tower and ram, the second wall and the change of wind.",
+      "url": "https://lexundria.com/j_bj/7.275-7.319/wst"
+    }
+  ]
+}
