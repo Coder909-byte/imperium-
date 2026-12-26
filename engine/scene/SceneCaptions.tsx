@@ -48,6 +48,7 @@ export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audi
                 type="button"
                 className={styles.pip}
                 role="tab"
+                aria-selected={index === activeIndex}
                 aria-current={index === activeIndex}
                 aria-label={`Go to beat ${index + 1}: ${b.headline}`}
                 onClick={() => jumpTo(index)}

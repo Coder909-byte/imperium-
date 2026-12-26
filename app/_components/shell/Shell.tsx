@@ -18,7 +18,7 @@ export function Compass({ className = "" }: { className?: string }) {
 export function Shell({ children, account = false, authArt = false, backdrop }: { children: ReactNode; account?: boolean; authArt?: boolean; backdrop?: ReactNode }) {
   return (
     <div className={`${inscription.variable} atlas-shell ${backdrop ? "landing-shell" : ""} flex min-h-screen flex-col`}>
-      {backdrop && <div className="landing-artwork">{backdrop}</div>}
+      {backdrop && <div className="landing-artwork" role="region" aria-label="Background painting">{backdrop}</div>}
       <a className="shell-skip" href="#main-content">Skip to content</a>
       <header className="shell-header shell-width flex flex-wrap items-center justify-between gap-4">
         <Link href="/" aria-label="Imperium home" className="shell-brand flex items-center gap-3">

@@ -84,7 +84,7 @@ try {
       const entryClient = await entryContext.newCDPSession(entryPage);
       await entryClient.send('Emulation.setCPUThrottlingRate', { rate });
       await entryPage.goto(new URL('/atlas', base).href);
-      const preview = entryPage.getByRole('button', { name: 'Open Gallia scene preview — 52 BC', exact: true });
+      const preview = entryPage.getByRole('button', { name: 'Gallia 52 BC · 6 beats · Preview artwork', exact: true });
       await preview.waitFor();
       await entryPage.waitForFunction(() => document.querySelector('[data-testid="cloud-sweep"]')?.getAttribute('data-active') === 'false');
       await preview.evaluate((button) => {

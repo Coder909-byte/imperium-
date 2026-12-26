@@ -27,15 +27,15 @@ test("a part-read story reopens at the last beat and can start over", async ({ p
 
 test("finishing a story marks it on the atlas in the eras that hold it", async ({ page }) => {
   await page.goto("/atlas");
-  await expect(page.getByRole("button", { name: "Open Gallia scene preview — 52 BC", exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Gallia 52 BC · 6 beats · Preview artwork", exact: true })).toBeVisible();
   await expect(page.locator("[data-completed-wreath]")).toHaveCount(0);
 
   await openScene(page, "gallia");
   for (let step = 0; step < 5; step++) await next(page).click();
   await expect(page.getByRole("button", { name: /^Test yourself on/ })).toBeVisible();
   await page.goto("/atlas");
-  await expect(page.getByRole("button", { name: "Open Gallia scene preview — 52 BC, story completed", exact: true })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Open Italia scene preview — January 49 BC", exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Gallia 52 BC · 6 beats · Story completed", exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Italia January 49 BC · 6 beats · Preview artwork", exact: true })).toBeVisible();
   const wreath = page.locator('[data-completed-wreath="gallia"]');
   await expect(wreath).toHaveCSS("opacity", "0");
   await page.getByRole("button", { name: /117 AD/ }).click();
@@ -50,6 +50,6 @@ test("finishing a story marks it on the atlas in the eras that hold it", async (
 test("an unreachable progress service leaves the atlas usable", async ({ page }) => {
   await page.route("**/api/progress/completed", route => route.abort());
   await page.goto("/atlas");
-  await expect(page.getByRole("button", { name: /Open Gallia scene preview/ })).toBeEnabled();
+  await expect(page.getByRole("button", { name: /^Gallia 52 BC/ })).toBeEnabled();
   await expect(page.locator("[data-completed-wreath]")).toHaveCount(0);
 });

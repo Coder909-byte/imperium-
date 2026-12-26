@@ -49,9 +49,10 @@ export default async function ScenePage(props: PageProps<"/scene/[regionId]">) {
   const quizAvailable = readQuestionBank().filter(question => question.regionId === regionId).length === 5;
   // Fixtures have no text edition: the catalog is what decides a story is real.
   const textHref = readCampaignCatalog().some(entry => entry.id === regionId) ? `/scene/${regionId}/text` : undefined;
-  return <>
+  return <main>
+    <h1 className="sr-only">{region.episode ?? region.name}</h1>
     {textHref && <noscript><p className="p-6">The animated scene needs JavaScript. <a className="underline" href={textHref}>Read the story as text</a>.</p></noscript>}
     <ScenePlayerClient region={buildSceneProps(region, loadRigs(), loadManifest())} quizAvailable={quizAvailable}
     progressAvailable={region.civilisation !== "Test"} previewNotice={region.scene.previewNotice} textHref={textHref} />
-  </>;
+  </main>;
 }

@@ -48,7 +48,7 @@ test("Italia scene → narrow keyboard quiz → results → retry and atlas", as
   await page.getByRole("button", { name: "Retry quiz", exact: true }).click();
   await expect(page.getByRole("group", { name: bank[0].prompt })).toBeVisible();
   await page.goto("/atlas");
-  await expect(page.getByRole("button", { name: /Open Italia scene preview/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Italia January 49 BC/ })).toBeVisible();
 });
 
 test("Italia sessions hide keys and reject Gallia question/option IDs", async ({ request }) => {

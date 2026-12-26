@@ -17,7 +17,7 @@ test("initial atlas exposes Gallia's dated preview without mislabelling unauthor
   await expect(page.getByRole("group", { name: "Roman Empire, 350 BC", exact: true })).toBeVisible();
   await expect(page.locator('path[aria-label="Latium — coming soon"]')).toBeVisible();
   await expect(page.locator('path[aria-label$="open scene preview"]')).toHaveCount(0);
-  const preview = page.getByRole("button", { name: "Open Gallia scene preview — 52 BC", exact: true });
+  const preview = page.getByRole("button", { name: "Gallia 52 BC · 6 beats · Preview artwork", exact: true });
   await page.screenshot({ path: testInfo.outputPath("atlas-initial-preview.png"), fullPage: true });
   await preview.focus();
   await preview.press("Enter");
@@ -71,7 +71,7 @@ test("Coming soon remains readable and keyboard operable on a narrow reduced-mot
   await back.focus();
   await back.press("Enter");
   await page.waitForURL("**/atlas");
-  await expect(page.getByRole("button", { name: "Open Gallia scene preview — 52 BC", exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Gallia 52 BC · 6 beats · Preview artwork", exact: true })).toBeVisible();
 });
 
 test("an unknown region returns 404 instead of pretending to be a coming campaign", async ({ request }) => {

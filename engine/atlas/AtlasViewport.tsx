@@ -34,7 +34,7 @@ export function AtlasViewport({ children }: { children: ReactNode }) {
       </div>
       <div className={styles.zoomControls} role="group" aria-label="Map zoom">
         <button type="button" onClick={() => changeZoom(Math.min(2, zoom + .25))} disabled={zoom === 2} aria-label="Zoom in">+</button>
-        <button type="button" onClick={() => changeZoom(1, true)} aria-label="Reset map zoom">
+        <button type="button" onClick={() => changeZoom(1, true)} aria-label={`${Math.round(zoom * 100)}%, reset map zoom`}>
           <span aria-live="polite" aria-atomic="true">{Math.round(zoom * 100)}%</span>
         </button>
         <button type="button" onClick={() => changeZoom(Math.max(1, zoom - .25))} disabled={zoom === 1} aria-label="Zoom out">−</button>

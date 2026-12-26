@@ -28,7 +28,6 @@ export function AtlasSceneCatalog({
             key={province.id}
             className={styles.previewButton}
             onClick={() => onSelect(province.id)}
-            aria-label={`Open ${province.name} scene preview — ${province.scene?.year}${completedStories.has(province.id) ? ", story completed" : ""}`}
           >
             <span>{province.name}<span aria-hidden="true"> →</span></span>
             <span className={styles.previewDetail}>

@@ -29,7 +29,7 @@ test("the player links to the text edition, which can mark the story finished", 
   await page.getByRole("button", { name: "Mark this story as read" }).click();
   await expect(page.getByText("This story now has a wreath on the atlas.")).toBeVisible();
   await page.getByRole("link", { name: "Return to the atlas" }).click();
-  await expect(page.getByRole("button", { name: /Open Gallia scene preview.*story completed/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Gallia 52 BC.*Story completed/ })).toBeVisible();
 });
 
 test("unwritten provinces and fixtures have no text edition", async ({ request }) => {

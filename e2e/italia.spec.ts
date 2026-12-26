@@ -14,8 +14,8 @@ test.beforeEach(async ({ page }) => {
 
 test("Italia is discoverable from the earliest era with its actual episode date", async ({ page }) => {
   await page.goto("/atlas");
-  await expect(page.getByRole("button", { name: "Open Gallia scene preview — 52 BC", exact: true })).toBeVisible();
-  const preview = page.getByRole("button", { name: "Open Italia scene preview — January 49 BC", exact: true });
+  await expect(page.getByRole("button", { name: "Gallia 52 BC · 6 beats · Preview artwork", exact: true })).toBeVisible();
+  const preview = page.getByRole("button", { name: "Italia January 49 BC · 6 beats · Preview artwork", exact: true });
   await preview.focus();
   await preview.press("Enter");
   await expect(page).toHaveURL(/\/scene\/italia$/);
@@ -61,7 +61,7 @@ test("navigation between campaigns preserves Gallia and offers the authored Ital
   await page.getByRole("tab", { name: /^Go to beat 6:/ }).click();
   await page.keyboard.press("Escape");
   await expect(page).toHaveURL(/\/atlas$/);
-  await page.getByRole("button", { name: "Open Gallia scene preview — 52 BC", exact: true }).click();
+  await page.getByRole("button", { name: "Gallia 52 BC · 6 beats · Preview artwork", exact: true }).click();
   await expect(page.getByRole("heading", { name: "The hill", exact: true })).toBeVisible();
   await expect(page.getByRole("note")).toHaveCount(0);
   await page.getByRole("tab", { name: /^Go to beat 6:/ }).click();
