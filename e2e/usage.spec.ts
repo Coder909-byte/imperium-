@@ -8,6 +8,8 @@ test.afterAll(async () => { await sql.end({ timeout: 5 }); });
 
 const visitOf = (page: import("@playwright/test").Page) => page.evaluate(() => sessionStorage.getItem("imperium.visit.v1"));
 
+// Grouped, because React runs effects twice in development. The report
+// counts visits, so repeats never change a figure.
 test("reading and quizzing leave anonymous counts for one visit", async ({ page }) => {
   await page.goto("/scene/gallia");
   await page.getByRole("button", { name: "Next beat" }).click();
@@ -15,7 +17,7 @@ test("reading and quizzing leave anonymous counts for one visit", async ({ page 
   await page.getByRole("button", { name: "Start quiz" }).click();
   await expect(page.getByRole("radio").first()).toBeVisible();
   const visit = await visitOf(page);
-  await expect.poll(async () => (await sql`select name, region_id, beat_id from usage_event where visit_id = ${visit} order by created_at`).map(row => ({ ...row }))).toEqual([
+  await expect.poll(async () => (await sql`select name, region_id, beat_id from usage_event where visit_id = ${visit} group by name, region_id, beat_id order by min(created_at)`).map(row => ({ ...row }))).toEqual([
     { name: "beat_viewed", region_id: "gallia", beat_id: "the-hill" },
     { name: "beat_viewed", region_id: "gallia", beat_id: "eighteen-kilometres" },
     { name: "quiz_started", region_id: "gallia", beat_id: null },
