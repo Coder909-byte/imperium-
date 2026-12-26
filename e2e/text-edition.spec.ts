@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { loadRegionContent } from "../app/scene/[regionId]/loadContent";
 
-for (const id of ["gallia", "italia", "britannia"]) {
+for (const id of ["gallia", "italia", "britannia", "aegyptus"]) {
   const region = loadRegionContent(id);
   if (!region) throw new Error(`${id} missing`);
 
