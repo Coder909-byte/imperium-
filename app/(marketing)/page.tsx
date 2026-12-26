@@ -1,13 +1,14 @@
 import Link from "next/link";
-import type { Metadata } from "next";
 import { Shell, Compass } from "@/app/_components/shell/Shell";
 import { Artwork } from "@/app/_components/shell/Artwork";
+import { publicMetadata } from "@/lib/site";
 import "./landing.css";
 
-export const metadata: Metadata = {
+export const metadata = publicMetadata({
   title: "Imperium — An interactive historical atlas",
   description: "Explore the Roman world through a period atlas and narrated stories. Begin with Gallia and the siege of Alesia in 52 BC. No account required.",
-};
+  path: "/",
+});
 
 export default function Home() {
   return (

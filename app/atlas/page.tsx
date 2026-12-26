@@ -1,15 +1,16 @@
 import { Suspense } from "react";
-import type { Metadata } from "next";
 import Link from "next/link";
 import { AtlasMap } from "@/engine/atlas/AtlasMap";
 import { loadAtlasContent } from "./loadContent";
 import { buildAtlasProps } from "./buildAtlasProps";
 import { DevPlaceholderLink } from "./DevPlaceholderLink";
+import { publicMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata = publicMetadata({
   title: "Atlas — Imperium",
   description: "An interactive period map of the Roman world, 350 BC to 486 AD.",
-};
+  path: "/atlas",
+});
 
 // Server Component shell: loads content and does all projection work
 // here, so the client only ever receives finished path strings — see

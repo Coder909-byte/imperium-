@@ -8,6 +8,8 @@ import { loadProvinceMeta } from "./loadProvince";
 import { loadRigs } from "./loadRigs";
 import { loadManifest } from "./loadManifest";
 import { readQuestionBank } from "@/lib/quiz/bank";
+import { privateMetadata, publicMetadata } from "@/lib/site";
+import { readCampaignCatalog } from "../catalog";
 
 function titleCase(slug: string): string {
   return slug
@@ -19,8 +21,15 @@ function titleCase(slug: string): string {
 
 export async function generateMetadata(props: PageProps<"/scene/[regionId]">): Promise<Metadata> {
   const { regionId } = await props.params;
+  const campaign = readCampaignCatalog().find(entry => entry.id === regionId);
+  if (campaign) return publicMetadata({
+    title: `${campaign.episode}, ${campaign.year} — Imperium`,
+    description: `${campaign.episode}, told in ${campaign.beatCount} narrated scenes set in ${campaign.name}, ${campaign.year}. Every scene lists its sources.`,
+    path: `/scene/${campaign.id}`, type: "article", image: `/scene/${campaign.id}/opengraph-image`,
+  });
+  // Coming-soon provinces and engine fixtures have nothing worth finding yet.
   const province = loadProvinceMeta(regionId);
-  return { title: `${province?.name ?? titleCase(regionId)} — Imperium` };
+  return privateMetadata(`${province?.name ?? titleCase(regionId)} — Imperium`);
 }
 
 export default async function ScenePage(props: PageProps<"/scene/[regionId]">) {
