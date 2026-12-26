@@ -1,0 +1,42 @@
+{
+  "id": "britannia-05",
+  "regionId": "britannia",
+  "beatIds": [
+    "what-the-war-cost"
+  ],
+  "era": "AD 60–61",
+  "difficulty": 2,
+  "prompt": "What did the new procurator Classicianus report to Rome?",
+  "options": [
+    {
+      "id": "britannia-05-a",
+      "text": "The fighting would not end while Suetonius stayed in command"
+    },
+    {
+      "id": "britannia-05-b",
+      "text": "Suetonius should be given a second province"
+    },
+    {
+      "id": "britannia-05-c",
+      "text": "The Britons had no reason left to resist"
+    },
+    {
+      "id": "britannia-05-d",
+      "text": "Boudica had been captured alive"
+    }
+  ],
+  "correctOptionId": "britannia-05-a",
+  "explanation": "Tacitus, who disliked Classicianus, says he told Rome to expect no end to the fighting until Suetonius was replaced.",
+  "feedbackByOptionId": {
+    "britannia-05-a": "A tax official told the emperor that the general was the problem. It was slow to work, but it worked.",
+    "britannia-05-b": "He argued the opposite. In his view the fighting would continue as long as Suetonius was in charge.",
+    "britannia-05-c": "He expected resistance to go on, and named the governor as the reason.",
+    "britannia-05-d": "Tacitus says poison and Dio says sickness. Neither has her captured, and the report concerned the governor."
+  },
+  "sources": [
+    {
+      "label": "Tacitus, Annals 14.38–39 — reprisals, famine, the quarrel with Classicianus and the change of governor. Tacitus is hostile to Classicianus and to the quieter governor who followed.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+    }
+  ]
+}

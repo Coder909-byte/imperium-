@@ -1,0 +1,42 @@
+{
+  "id": "britannia-03",
+  "regionId": "britannia",
+  "beatIds": [
+    "camulodunum"
+  ],
+  "era": "AD 60–61",
+  "difficulty": 1,
+  "prompt": "What made Camulodunum hard to defend?",
+  "options": [
+    {
+      "id": "britannia-03-a",
+      "text": "It had no walls"
+    },
+    {
+      "id": "britannia-03-b",
+      "text": "Its garrison had sailed to Gaul"
+    },
+    {
+      "id": "britannia-03-c",
+      "text": "Its river had flooded"
+    },
+    {
+      "id": "britannia-03-d",
+      "text": "Its temple had already burned"
+    }
+  ],
+  "correctOptionId": "britannia-03-a",
+  "explanation": "Tacitus says the colony had no fortifications. The temple of Claudius was the last place to hold, for two days.",
+  "feedbackByOptionId": {
+    "britannia-03-a": "A colony of veterans had built a temple and no wall. The order of works proved unwise.",
+    "britannia-03-b": "It was the procurator Catus who fled to Gaul, and only afterwards. The town's own problem was that it had no walls.",
+    "britannia-03-c": "No flood is reported. The town simply had no walls, which needs no help from the weather.",
+    "britannia-03-d": "The temple held out for two days after the rest fell. It was the missing wall that left the town open."
+  },
+  "sources": [
+    {
+      "label": "Tacitus, Annals 14.31–32 — the unwalled colony, the two hundred men, the temple siege and the defeat of Cerialis. The omens he reports are left out here.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+    }
+  ]
+}

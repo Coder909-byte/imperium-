@@ -1,0 +1,46 @@
+{
+  "id": "britannia-02",
+  "regionId": "britannia",
+  "beatIds": [
+    "what-was-taken"
+  ],
+  "era": "AD 60–61",
+  "difficulty": 3,
+  "prompt": "How do Tacitus and Dio differ over the cause of the revolt?",
+  "options": [
+    {
+      "id": "britannia-02-a",
+      "text": "Tacitus blames debt, while Dio blames a failed harvest"
+    },
+    {
+      "id": "britannia-02-b",
+      "text": "Both say a religious ban started it"
+    },
+    {
+      "id": "britannia-02-c",
+      "text": "Tacitus stresses the abuse of the royal house and seized land, while Dio stresses recalled money"
+    },
+    {
+      "id": "britannia-02-d",
+      "text": "Tacitus says Rome was innocent, while Dio blames Boudica"
+    }
+  ],
+  "correctOptionId": "britannia-02-c",
+  "explanation": "Tacitus describes the plundering of the kingdom and the violence done to Boudica and her daughters. Dio gives money as the excuse for war, including Seneca's loan.",
+  "feedbackByOptionId": {
+    "britannia-02-a": "Debt is Dio's cause, not Tacitus'. The hunger came after the fighting, when fields had gone unsown.",
+    "britannia-02-b": "Neither says so in the passages cited here. Tacitus stresses abuse and seizure; Dio stresses recalled money.",
+    "britannia-02-c": "Two authors, two charge sheets. In both of them the Romans are collecting.",
+    "britannia-02-d": "Tacitus spares the officials very little. He describes plunder, flogging and rape before a single Briton takes up arms."
+  },
+  "sources": [
+    {
+      "label": "Tacitus, Annals 14.31 — the will, the plundering and the grievances of the Iceni and Trinobantes. A Roman senator writing decades later, critical of how the province was run.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+    },
+    {
+      "label": "Cassius Dio, Roman History 62.2 — recalled money and Seneca's loan as the cause, and the description of Boudica. Written over a century later and surviving as a later abridgement.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html"
+    }
+  ]
+}

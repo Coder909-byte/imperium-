@@ -1,6 +1,6 @@
 # Atlas region inventory — updated 2026-10-25
 
-The repository contains **24 map provinces, two authored playable campaigns, ten question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 22 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
+The repository contains **24 map provinces, three authored playable campaigns, fifteen question files and two development fixtures**. Gallia's current experience is owner-accepted. Italia's outline, exact prose and artwork/use batch are approved; seven painted planes/six distinct settings, provisional commander/civic rigs, permitted infantry reuse, six new George recordings and five questions are integrated. Final Italia visual/listening/quiz acceptance remains distinct from production authorization. The other 22 provinces have no campaign file. See [Italia status](regions/italia-status.md). All IDs below are exact filenames; `africa_prov` deliberately includes an underscore.
 
 Era columns describe whether the province can be selected on that historical map, using the province's inclusive `heldFrom`/`heldTo`. They do not claim a scene is available. Totals are 1 / 5 / 23 / 9 for 350 BC / 200 BC / 117 AD / 486 AD. Direct named Coming soon routes remain accessible outside those historical ranges.
 
@@ -11,7 +11,7 @@ Era columns describe whether the province can be selected on that historical map
 | anatolia | Cappadocia & Pontus / Cappadocia et Pontus | — | — | yes | yes | `/scene/anatolia` | Unauthored; Coming soon |
 | armenia | Armenia / Armenia | — | — | yes | — | `/scene/armenia` | Unauthored; Coming soon |
 | asia | Asia / Provincia Asiae | — | — | yes | yes | `/scene/asia` | Unauthored; Coming soon |
-| britannia | Britannia / Britannia | — | — | yes | — | `/scene/britannia` | Unauthored; Coming soon |
+| britannia | Britannia / Britannia | — | — | yes | — | `/scene/britannia` | Six-beat AD 60–61 episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | corsica | Corsica / Corsica | — | yes | yes | — | `/scene/corsica` | Unauthored; Coming soon |
 | creta | Creta / Creta et Cyrenaica | — | — | yes | yes | `/scene/creta` | Unauthored; Coming soon |
 | cyprus | Cyprus / Cyprus | — | — | yes | yes | `/scene/cyprus` | Unauthored; Coming soon |
@@ -33,7 +33,6 @@ Era columns describe whether the province can be selected on that historical map
 
 `content/regions/placeholder.json` has five engine-test beats at `/scene/placeholder`; `actor-stress.json` has one performance-test beat at `/scene/actor-stress`. Both have civilisation `Test`, procedural art and no province polygon, so neither appears in the campaign catalog. The existing `?dev=1` placeholder link is still explicitly marked as development access. Germania is named in the PRD's proposed launch list but has neither a province file nor a scene file; it is not a hidden clickable region.
 
-**2026-12-27:** inventory unchanged. Britannia has a [proposal](regions/britannia-boudica-proposal.md) awaiting the owner; it is still unauthored and shows as Coming soon.
 
 ## Historical diagnosis and entry behaviour — Gallia-only checkpoint
 
@@ -59,3 +58,7 @@ Current Gallia visuals/narration and its working quiz are owner-accepted; M8/M9 
 ## Italia integration continuation — 2026-10-25
 
 The atlas now exposes both Gallia and Italia previews from every era, with explicit episode dates independent of historical holdings. The 117 AD map has 2 scene previews and 21 Coming soon provinces; the complete inventory has 22 unauthored provinces. `app/atlas/availability.test.ts` and `e2e/region-entry.spec.ts` now assert that current inventory. Dedicated `e2e/italia.spec.ts` covers all six draft bodies/sources at desktop/narrow widths, clear temporary status, independent viewed-beat storage, campaign navigation and absence of an unwritten quiz. Exact fresh results and final-art limits live in the Italia status record; older counts above are retained as history.
+
+## Britannia — 2026-12-27
+
+The atlas now offers three stories. The 117 AD map shows 3 scene previews and 20 provinces marked Coming soon. [Britannia status](regions/britannia-status.md) has the details and limits.

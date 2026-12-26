@@ -13,8 +13,9 @@ describe("sharing and indexing", () => {
     const urls = sitemap().map(entry => entry.url);
     expect(urls).toContain(`${siteOrigin()}/scene/gallia`);
     expect(urls).toContain(`${siteOrigin()}/scene/italia`);
+    expect(urls).toContain(`${siteOrigin()}/scene/britannia`);
     expect(urls).toContain(`${siteOrigin()}/scene/gallia/text`);
-    expect(urls.join()).not.toMatch(/placeholder|actor-stress|britannia|profile|login|dev/);
+    expect(urls.join()).not.toMatch(/placeholder|actor-stress|profile|login|dev/);
   });
 
   it("keeps API and development routes out of crawls and names the sitemap", () => {
@@ -28,7 +29,7 @@ describe("sharing and indexing", () => {
     expect(metadata.robots).toBeUndefined();
   });
 
-  it.each(["britannia", "placeholder", "actor-stress"])("does not offer %s for indexing", async id => {
+  it.each(["dacia", "placeholder", "actor-stress"])("does not offer %s for indexing", async id => {
     expect(await sceneMetadata(id)).toMatchObject({ robots: { index: false } });
   });
 

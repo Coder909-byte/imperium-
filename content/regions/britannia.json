@@ -1,0 +1,555 @@
+{
+  "id": "britannia",
+  "name": "Britannia",
+  "latinName": "Britannia",
+  "episode": "The revolt of Boudica",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    -2.255,
+    51.138
+  ],
+  "heldFrom": 43,
+  "heldTo": 410,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "farmstead",
+        "asset": "britannia/farmstead.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "plundered-house",
+        "asset": "britannia/plundered-house.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "colony",
+        "asset": "britannia/colony.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "london",
+        "asset": "britannia/london.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "narrow-ground",
+        "asset": "britannia/narrow-ground.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "burned-land",
+        "asset": "britannia/burned-land.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "the-kings-will",
+      "year": "AD 60–61",
+      "sortYear": 60,
+      "headline": "The king's will",
+      "body": "Prasutagus rules the Iceni, in what is now Norfolk, as an ally of Rome. He has no son to follow him. In his will he names the emperor Nero as his heir, together with his own two daughters. Tacitus says he hoped this would keep his kingdom and his household out of harm's way. It is a careful man's bargain: give Rome a share, and Rome may leave the rest alone. Then he dies, and the Romans in Britain read the will differently.",
+      "visibleLayers": [
+        "farmstead"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.14,
+          "y": 0.04,
+          "scale": 1.04
+        },
+        "x": 0.12,
+        "y": 0.08,
+        "scale": 1.1,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "britannia_boudica",
+          "clip": "idle",
+          "x": 60,
+          "y": 190,
+          "scale": 0.3,
+          "depth": 0.75,
+          "flip": false,
+          "phase": 0
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "idle",
+          "x": -120,
+          "y": 165,
+          "scale": 0.2,
+          "depth": 0.66,
+          "flip": false,
+          "phase": 0
+        },
+        {
+          "rig": "gaul_warrior",
+          "clip": "idle",
+          "x": -185,
+          "y": 170,
+          "scale": 0.2,
+          "depth": 0.66,
+          "flip": false,
+          "phase": 900
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Tacitus, Annals 14.31 — the will, the plundering and the grievances of the Iceni and Trinobantes. A Roman senator writing decades later, critical of how the province was run.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+        },
+        {
+          "label": "Reading the scene: the farmstead is a painted interpretation, not a surveyed Iceni site. 'No son' is inferred from the will, which names only daughters. The two men reuse the provisional figures made for Gallia; British dress has not been separately checked."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.18,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "what-was-taken",
+      "year": "AD 60–61",
+      "sortYear": 60,
+      "headline": "What was taken",
+      "body": "Rome treats the kingdom as if it had been conquered. Centurions strip the land, Tacitus writes, and slaves strip the king's house. Leading Iceni lose estates their families had held for generations. The king's widow, Boudica, is flogged. Her daughters are raped. Dio, writing later, gives another cause: money. Grants from Claudius are called back, and Seneca demands repayment of forty million sesterces. The two accounts differ, but both begin with Romans taking what they believe they are owed.",
+      "visibleLayers": [
+        "plundered-house"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.14,
+          "y": -0.02,
+          "scale": 1.02
+        },
+        "x": -0.06,
+        "y": 0.06,
+        "scale": 1.08,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": 150,
+          "y": 185,
+          "scale": 0.24,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 0
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": 232,
+          "y": 178,
+          "scale": 0.23,
+          "depth": 0.69,
+          "flip": true,
+          "phase": 800
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": 330,
+          "y": 182,
+          "scale": 0.23,
+          "depth": 0.69,
+          "flip": false,
+          "phase": 1500
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Tacitus, Annals 14.31 — the will, the plundering and the grievances of the Iceni and Trinobantes. A Roman senator writing decades later, critical of how the province was run.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+        },
+        {
+          "label": "Cassius Dio, Roman History 62.2 — recalled money and Seneca's loan as the cause, and the description of Boudica. Written over a century later and surviving as a later abridgement.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html"
+        },
+        {
+          "label": "Reading the scene: the violence is stated and not shown. Boudica is absent from the picture for that reason. The Roman figures wear equipment of about a century earlier and are provisional."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.2,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "camulodunum",
+      "year": "AD 60–61",
+      "sortYear": 60,
+      "headline": "A colony without walls",
+      "body": "The Iceni rise, and the Trinobantes join them. Their target is Camulodunum, modern Colchester, where retired soldiers have driven local people from their homes and called them captives and slaves. A temple to the dead emperor Claudius stands over the town. There is no wall. The colonists ask for help and the procurator sends about two hundred men, badly armed. The town burns. The last defenders hold the temple for two days. A legion marching to save them loses its infantry on the road; its commander escapes with the cavalry.",
+      "visibleLayers": [
+        "colony"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.12,
+          "y": 0.02,
+          "scale": 1.12
+        },
+        "x": 0.1,
+        "y": 0.08,
+        "scale": 1.04,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "gaul_warrior",
+          "clip": "march",
+          "x": -250,
+          "y": 205,
+          "scale": 0.15,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 0,
+          "count": 12,
+          "formation": {
+            "columns": 6,
+            "spacing": [
+              270,
+              130
+            ],
+            "jitter": 0.4
+          }
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "march",
+          "x": 40,
+          "y": 222,
+          "scale": 0.165,
+          "depth": 0.72,
+          "flip": false,
+          "phase": 700,
+          "count": 8,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              290,
+              130
+            ],
+            "jitter": 0.4
+          }
+        }
+      ],
+      "fx": [
+        "smoke",
+        "embers"
+      ],
+      "sources": [
+        {
+          "label": "Tacitus, Annals 14.31–32 — the unwalled colony, the two hundred men, the temple siege and the defeat of Cerialis. The omens he reports are left out here.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+        },
+        {
+          "label": "Warwick Classics Network, the Boudican revolt — burnt layers, the dispute over AD 60 or 61, and cautions about ancient figures. A teaching resource, not an excavation report.",
+          "url": "https://warwick.ac.uk/fac/arts/classics/warwickclassicsnetwork/romancoventry/resources/boudica/revolt"
+        },
+        {
+          "label": "Reading the scene: the temple front comes from Thomas Cole's imagined classical city of 1836, not from remains at Colchester. The houses are drawn. The British fighters reuse Gallia's provisional figures."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.4,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "london-is-left",
+      "year": "AD 60–61",
+      "sortYear": 60,
+      "headline": "London is left",
+      "body": "The governor, Suetonius Paulinus, has been fighting on Mona, the island of Anglesey. He marches back through hostile country to London, a town busy with traders but never made a colony. He looks at the number of his troops and decides he cannot hold it. He will lose one town to save the province. People who can keep up may leave with his column. Those who stay, Tacitus says, because they are women, or old, or fond of the place, are killed. London burns. Verulamium, near today's St Albans, is destroyed after it.",
+      "visibleLayers": [
+        "london"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.14,
+          "y": 0.02,
+          "scale": 1.04
+        },
+        "x": -0.12,
+        "y": 0.06,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [
+        "smoke",
+        "embers"
+      ],
+      "sources": [
+        {
+          "label": "Tacitus, Annals 14.33 — Suetonius gives up London, Verulamium falls, and the claim of about seventy thousand dead. Tacitus had family ties to a man who served under this governor.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+        },
+        {
+          "label": "Warwick Classics Network, the Boudican revolt — burnt layers, the dispute over AD 60 or 61, and cautions about ancient figures. A teaching resource, not an excavation report.",
+          "url": "https://warwick.ac.uk/fac/arts/classics/warwickclassicsnetwork/romancoventry/resources/boudica/revolt"
+        },
+        {
+          "label": "Reading the scene: the river and trees are from an 1864 painting of France, and the waterfront is drawn. It is not a reconstruction of Roman London. Burnt layers are clearer at Colchester and London than at Verulamium."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.36
+      }
+    },
+    {
+      "id": "the-narrow-ground",
+      "year": "AD 60–61",
+      "sortYear": 60,
+      "headline": "The narrow ground",
+      "body": "Suetonius picks his ground: a narrow approach with woods behind him, so that he can only be attacked from the front. He has about ten thousand men. The Britons come in far greater numbers, so sure of the result that their families watch from wagons at the edge of the field. The Romans hold, throw their javelins and push forward in a wedge. The Britons turn, and their own wagons block the way out. Tacitus reports nearly eighty thousand British dead and four hundred Roman. No one has found the battlefield, and historians doubt the count.",
+      "visibleLayers": [
+        "narrow-ground"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.1,
+          "y": 0.12,
+          "scale": 1.12
+        },
+        "x": 0.1,
+        "y": 0.06,
+        "scale": 1.03,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "brace",
+          "x": -260,
+          "y": 120,
+          "scale": 0.13,
+          "depth": 0.62,
+          "flip": false,
+          "phase": 0,
+          "count": 20,
+          "formation": {
+            "columns": 5,
+            "spacing": [
+              170,
+              100
+            ],
+            "jitter": 0.08
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "brace",
+          "x": -235,
+          "y": 190,
+          "scale": 0.17,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 600,
+          "count": 10,
+          "formation": {
+            "columns": 5,
+            "spacing": [
+              165,
+              90
+            ],
+            "jitter": 0.08
+          }
+        },
+        {
+          "rig": "gaul_warrior",
+          "clip": "march",
+          "x": 230,
+          "y": 118,
+          "scale": 0.12,
+          "depth": 0.62,
+          "flip": true,
+          "phase": 300,
+          "count": 20,
+          "formation": {
+            "columns": 10,
+            "spacing": [
+              170,
+              100
+            ],
+            "jitter": 0.3
+          }
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "march",
+          "x": 260,
+          "y": 175,
+          "scale": 0.15,
+          "depth": 0.68,
+          "flip": true,
+          "phase": 1100,
+          "count": 14,
+          "formation": {
+            "columns": 7,
+            "spacing": [
+              180,
+              100
+            ],
+            "jitter": 0.3
+          }
+        },
+        {
+          "rig": "britannia_boudica",
+          "clip": "idle",
+          "x": 90,
+          "y": 215,
+          "scale": 0.27,
+          "depth": 0.8,
+          "flip": false,
+          "phase": 0
+        }
+      ],
+      "fx": [
+        "dust"
+      ],
+      "sources": [
+        {
+          "label": "Tacitus, Annals 14.34–37 — the ground, the wagons, the battle and Boudica's poison. The Loeb editor calls the casualty figures for both sides equally incredible.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+        },
+        {
+          "label": "Cassius Dio, Roman History 62.8–12 — a larger British army, a longer fight and a death from sickness. His account does not match that of Tacitus.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html"
+        },
+        {
+          "label": "Reading the scene: the number of figures is composition, not an army count. The woods and field are assembled from two French landscapes because the site is unknown. The Loeb editor's doubt about the figures is quoted from the page cited above."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.42,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "what-the-war-cost",
+      "year": "AD 60–61",
+      "sortYear": 60,
+      "headline": "What the war cost",
+      "body": "Boudica dies soon after: by poison, says Tacitus; of sickness, says Dio. Fresh troops arrive from Germany and Suetonius lays waste to every people that had rebelled or wavered. Hunger does more. The Britons had left their fields unsown. A new procurator, Julius Classicianus, writes to Rome that the fighting will not end while this governor stays. Nero sends a freedman to look into it, and in time Suetonius is told to hand over his army. The next governor picks no quarrels. Tacitus calls that laziness and says he named it peace.",
+      "visibleLayers": [
+        "burned-land"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": 0.06,
+          "scale": 1.04
+        },
+        "x": -0.1,
+        "y": 0.1,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -190,
+          "y": 170,
+          "scale": 0.16,
+          "depth": 0.66,
+          "flip": false,
+          "phase": 0,
+          "count": 8,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              190,
+              110
+            ],
+            "jitter": 0.15
+          }
+        }
+      ],
+      "fx": [
+        "smoke"
+      ],
+      "sources": [
+        {
+          "label": "Tacitus, Annals 14.38–39 — reprisals, famine, the quarrel with Classicianus and the change of governor. Tacitus is hostile to Classicianus and to the quieter governor who followed.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html"
+        },
+        {
+          "label": "Cassius Dio, Roman History 62.8–12 — a larger British army, a longer fight and a death from sickness. His account does not match that of Tacitus.",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/62*.html"
+        },
+        {
+          "label": "Encyclopaedia Romana, Julius Classicianus — his office, his wife's family in Gaul and his tomb in London. A modern summary with references.",
+          "url": "https://penelope.uchicago.edu/encyclopaedia_romana/britannia/boudica/classicianus.html"
+        },
+        {
+          "label": "Reading the scene: the burnt farm stands for the reprisals in general, not a known site. Classicianus was buried in London, where his tomb was set up by his wife."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.24,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}

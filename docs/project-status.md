@@ -55,10 +55,10 @@ The owner reported that the rest was good and identified Ariminum's infantry/civ
 
 ## Launch workstream — 2026-12-27
 
-The owner asked for the project to be carried on to completion while they were away, so M11 is no longer deferred. Work is on branch `claude/project-thread-u6zivo`.
+The owner asked for the project to be carried on to completion while they were away, so M11 is no longer deferred. The owner has since authorized merging to `main` through pull requests.
 
 - **CI passes for the first time.** All 32 earlier runs failed because `tsc` ran before Next.js had generated its route types. The lockfile also pointed at a registry mirror.
 - **Delivered:** M11-L1, L2, L3, L5 and L6, plus error, not-found and privacy pages, security headers, a real README and `.env.example`. ADRs 021 and 022 record the decisions.
 - **Evidence:** 360 unit tests in 49 files. The full 130-test browser suite ran once on the development server: 128 passed. The two failures were a wind loop that kept playing on the atlas after a fast exit, now fixed, and a usage test that did not allow for development double effects. Both specs were rerun and passed (8/8), as did the audio and narration specs after the fix (9/9). The full suite was not run again. Atlas scripts are under the 180KB budget. Lighthouse and accessibility figures are in [the M11 checklist](m11-launch-scope.md).
 - **New migration:** `0003_usage_event.sql` adds one table. It has been applied only to a disposable local database.
-- **Waiting on the owner:** acceptance of Italia, accounts and domain for [the launch runbook](launch-runbook.md), real-device checks, an outside history reader, and a decision on [the Britannia proposal](regions/britannia-boudica-proposal.md). Ten of the PRD's twelve launch regions are still unwritten.
+- **Waiting on the owner:** acceptance of Italia, accounts and domain for [the launch runbook](launch-runbook.md), real-device checks, an outside history reader, and a review of [Britannia](regions/britannia-status.md), which is playable without narration. Nine of the PRD's twelve launch regions are still unwritten.

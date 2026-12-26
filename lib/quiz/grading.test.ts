@@ -11,10 +11,10 @@ const bank = readdirSync("content/questions").filter(file => file.endsWith(".jso
 
 describe("campaign quiz content and grading boundary", () => {
   it("has five questions per campaign grounded in the final scenes and citations", () => {
-    expect(bank).toHaveLength(10);
-    const regions = ["gallia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
+    expect(bank).toHaveLength(15);
+    const regions = ["britannia", "gallia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
     expect(validateQuizReferences(bank, regions)).toEqual([]);
-    expect(validateQuizReferences(bank.slice(1), regions)).toContain("gallia: a quiz requires exactly five questions");
+    expect(validateQuizReferences(bank.slice(1), regions)).toContain("britannia: a quiz requires exactly five questions");
   });
   it("allowlists public fields instead of subtracting a single key", () => {
     for (const question of bank) {
@@ -25,7 +25,7 @@ describe("campaign quiz content and grading boundary", () => {
       expect(JSON.stringify(result)).not.toContain("feedbackByOptionId");
     }
   });
-  it("grades all twenty options and returns feedback for the selected ID, including correct answers", () => {
+  it("grades every option and returns feedback for the selected ID, including correct answers", () => {
     for (const question of bank) for (const option of question.options) {
       const result = grade(question, option.id);
       expect(result.correct).toBe(option.id === question.correctOptionId);
@@ -49,5 +49,13 @@ describe("campaign quiz content and grading boundary", () => {
       expect(correct.text).not.toMatch(/10 January|11 January|Fiumicino|Pisciatello|eyewitness transcript/i);
     }
     expect(italia[0].prompt).toContain("In Caesar's account");
+  });
+  it("keeps disputed Britannia numbers, dates and the manner of death out of the answer key", () => {
+    const britannia = bank.filter(question => question.regionId === "britannia");
+    expect(eligibleCredits(britannia.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
+    for (const question of britannia) {
+      const correct = question.options.find(option => option.id === question.correctOptionId)!;
+      expect(`${question.prompt} ${correct.text}`).not.toMatch(/\d|poison|sickness|thousand/i);
+    }
   });
 });
