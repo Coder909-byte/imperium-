@@ -6,6 +6,7 @@ const stories = [
   { id: "britannia", entry: "Britannia AD 60–61 · 6 beats · Preview artwork" },
   { id: "aegyptus", entry: "Aegyptus 30 BC · 6 beats · Preview artwork" },
   { id: "dacia", entry: "Dacia AD 101 · 6 beats · Preview artwork" },
+  { id: "graecia", entry: "Achaea 147 BC · 6 beats · Preview artwork" },
 ];
 
 for (const story of stories) {
