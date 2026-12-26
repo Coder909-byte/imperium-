@@ -1,0 +1,42 @@
+{
+  "id": "asia-05",
+  "regionId": "asia",
+  "beatIds": [
+    "everybody-goes-home"
+  ],
+  "era": "Mid-50s AD",
+  "difficulty": 3,
+  "prompt": "Which part of the story is supported by an inscription from Ephesus?",
+  "options": [
+    {
+      "id": "asia-05-a",
+      "text": "The two hours of shouting"
+    },
+    {
+      "id": "asia-05-b",
+      "text": "Alexander's speech"
+    },
+    {
+      "id": "asia-05-c",
+      "text": "The city had a silversmiths' association"
+    },
+    {
+      "id": "asia-05-d",
+      "text": "Paul's farewell"
+    }
+  ],
+  "correctOptionId": "asia-05-c",
+  "explanation": "An inscription from Ephesus mentions the association of silversmiths. Only Acts describes the riot.",
+  "feedbackByOptionId": {
+    "asia-05-a": "No one carved that. What survives is the silversmiths' own association.",
+    "asia-05-b": "He never got to make one, so there was nothing to carve.",
+    "asia-05-c": "It does not prove there was a riot. It does show who would have been at the meeting.",
+    "asia-05-d": "That is only in Acts. The inscription concerns the silversmiths."
+  },
+  "sources": [
+    {
+      "label": "Riot in Ephesus, an overview of modern views — the date in the mid-50s AD, the size of the theatre, the silversmiths' inscription and the doubts about the story.",
+      "url": "https://en.wikipedia.org/wiki/Riot_in_Ephesus"
+    }
+  ]
+}

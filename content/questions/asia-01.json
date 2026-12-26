@@ -1,0 +1,42 @@
+{
+  "id": "asia-01",
+  "regionId": "asia",
+  "beatIds": [
+    "a-meeting-about-business"
+  ],
+  "era": "Mid-50s AD",
+  "difficulty": 1,
+  "prompt": "What did Demetrius make for a living?",
+  "options": [
+    {
+      "id": "asia-01-a",
+      "text": "Bronze helmets"
+    },
+    {
+      "id": "asia-01-b",
+      "text": "Silver shrines of Artemis"
+    },
+    {
+      "id": "asia-01-c",
+      "text": "Theatre masks"
+    },
+    {
+      "id": "asia-01-d",
+      "text": "Sacred stones"
+    }
+  ],
+  "correctOptionId": "asia-01-b",
+  "explanation": "Acts calls him a silversmith who made silver shrines of Artemis and brought plenty of work to the craftsmen.",
+  "feedbackByOptionId": {
+    "asia-01-a": "Helmets had no pilgrims queuing for them. He made silver shrines.",
+    "asia-01-b": "He had a sincere concern for the goddess and an order book to go with it.",
+    "asia-01-c": "The theatre comes into it later. He was a silversmith.",
+    "asia-01-d": "The stone was said to have fallen from the sky, which is hard to compete with. He worked in silver."
+  },
+  "sources": [
+    {
+      "label": "Acts of the Apostles 19:23–28 — Demetrius, the silver shrines and his speech to the craftsmen. The author was a Christian and tells the story from Paul's side.",
+      "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+    }
+  ]
+}

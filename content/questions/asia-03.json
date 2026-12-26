@@ -1,0 +1,42 @@
+{
+  "id": "asia-03",
+  "regionId": "asia",
+  "beatIds": [
+    "two-hours"
+  ],
+  "era": "Mid-50s AD",
+  "difficulty": 1,
+  "prompt": "According to Acts, what did most of the crowd not know?",
+  "options": [
+    {
+      "id": "asia-03-a",
+      "text": "Why they were there"
+    },
+    {
+      "id": "asia-03-b",
+      "text": "The name of the goddess"
+    },
+    {
+      "id": "asia-03-c",
+      "text": "Where the theatre was"
+    },
+    {
+      "id": "asia-03-d",
+      "text": "How to speak Greek"
+    }
+  ],
+  "correctOptionId": "asia-03-a",
+  "explanation": "Acts says the meeting was in confusion and most people did not know why they had come together.",
+  "feedbackByOptionId": {
+    "asia-03-a": "It did not stop them from shouting for two hours. It may have helped.",
+    "asia-03-b": "They knew that one very well. They shouted it for two hours.",
+    "asia-03-c": "They all found it at a run. The reason for going was less clear.",
+    "asia-03-d": "The chant was going well enough. What they lacked was a reason."
+  },
+  "sources": [
+    {
+      "label": "Acts of the Apostles 19:29–34 — the rush to the theatre, the friends who stopped Paul, and the two hours of shouting.",
+      "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+    }
+  ]
+}

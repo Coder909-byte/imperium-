@@ -1,0 +1,347 @@
+{
+  "id": "asia",
+  "name": "Asia",
+  "latinName": "Asia",
+  "episode": "The riot of the silversmiths",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    28.2,
+    38.4
+  ],
+  "heldFrom": -133,
+  "heldTo": null,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "great-temple",
+        "asset": "asia/great-temple.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "silver-workshop",
+        "asset": "asia/silver-workshop.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "rush-to-the-theatre",
+        "asset": "asia/rush-to-the-theatre.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "two-hours-of-shouting",
+        "asset": "asia/two-hours-of-shouting.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "the-clerk-speaks",
+        "asset": "asia/the-clerk-speaks.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "the-empty-theatre",
+        "asset": "asia/the-empty-theatre.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "the-goddess-pays-the-rent",
+      "year": "Mid-50s AD",
+      "sortYear": 55,
+      "headline": "The goddess pays the rent",
+      "body": "Ephesus is one of the largest cities in Roman Asia, and it belongs to Artemis. Her temple is famous all over the Greek world. People come to pray, to see it, and to spend money. The city is proud of its title, keeper of her temple. It also keeps a sacred stone that is said to have fallen from the sky. A great many people here earn their living from the goddess, and one trade does especially well. The silversmiths make small silver shrines of Artemis, and visitors buy them.",
+      "visibleLayers": [
+        "great-temple"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.12,
+          "y": 0.05,
+          "scale": 1.02
+        },
+        "x": 0.1,
+        "y": -0.06,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Acts of the Apostles 19:23–28 — Demetrius, the silver shrines and his speech to the craftsmen. The author was a Christian and tells the story from Paul's side.",
+          "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+        },
+        {
+          "label": "Acts of the Apostles 19:35–41 — the town clerk's speech and the end of the meeting.",
+          "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+        },
+        {
+          "label": "Riot in Ephesus, an overview of modern views — the date in the mid-50s AD, the size of the theatre, the silversmiths' inscription and the doubts about the story.",
+          "url": "https://en.wikipedia.org/wiki/Riot_in_Ephesus"
+        },
+        {
+          "label": "Reading the scene: the temple is drawn with eight columns across and is much simplified. The stalls and visitors are imagined."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.18,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "a-meeting-about-business",
+      "year": "Mid-50s AD",
+      "sortYear": 55,
+      "headline": "A meeting about business",
+      "body": "A silversmith called Demetrius calls the trade together. He starts with money. You know, he says, that this work is where our wealth comes from. Then he tells them about Paul, a travelling preacher who has been in the city for some time. Paul says that gods made by hand are not gods. People are believing him, here and nearly everywhere in Asia. Demetrius says the trade will get a bad name. Then he remembers the goddess, and says that her temple may be despised too. The men are furious.",
+      "visibleLayers": [
+        "silver-workshop"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": -0.08,
+        "y": -0.06,
+        "scale": 1.15,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Acts of the Apostles 19:23–28 — Demetrius, the silver shrines and his speech to the craftsmen. The author was a Christian and tells the story from Paul's side.",
+          "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+        },
+        {
+          "label": "Riot in Ephesus, an overview of modern views — the date in the mid-50s AD, the size of the theatre, the silversmiths' inscription and the doubts about the story.",
+          "url": "https://en.wikipedia.org/wiki/Riot_in_Ephesus"
+        },
+        {
+          "label": "Reading the scene: the shrines follow the words of Acts. No silver one has been found, though small clay ones have. An inscription does show that Ephesus had an association of silversmiths."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.24,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "everyone-runs-the-same-way",
+      "year": "Mid-50s AD",
+      "sortYear": 55,
+      "headline": "Everyone runs the same way",
+      "body": "They go into the street shouting, “Great is Artemis of the Ephesians!” The noise spreads, and soon the whole town is running for the theatre, which is where the citizens hold their meetings. On the way the crowd grabs two of Paul's companions, Gaius and Aristarchus, and drags them along. Paul wants to go in and speak. His friends will not let him. Some important officials of the province, who like him, send a message as well. They beg him to stay out of the theatre.",
+      "visibleLayers": [
+        "rush-to-the-theatre"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.08,
+          "y": 0.05,
+          "scale": 1.02
+        },
+        "x": 0.06,
+        "y": -0.08,
+        "scale": 1.16,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Acts of the Apostles 19:29–34 — the rush to the theatre, the friends who stopped Paul, and the two hours of shouting.",
+          "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+        },
+        {
+          "label": "Riot in Ephesus, an overview of modern views — the date in the mid-50s AD, the size of the theatre, the silversmiths' inscription and the doubts about the story.",
+          "url": "https://en.wikipedia.org/wiki/Riot_in_Ephesus"
+        },
+        {
+          "label": "Reading the scene: the street, theatre and crowd are drawn. The street is made wider and straighter than any in the city, so that the theatre can be seen."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.4,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "two-hours",
+      "year": "Mid-50s AD",
+      "sortYear": 55,
+      "headline": "Two hours",
+      "body": "The theatre can hold at least 24,000 people. Some of them are shouting one thing and some another. Acts says that most of them had no idea why they were there. A man named Alexander is pushed to the front by the city's Jews. He raises his hand for quiet and wants to explain something. Nobody finds out what. The crowd sees that he is Jewish and starts up again, all together this time: “Great is Artemis of the Ephesians!” They keep it up for about two hours.",
+      "visibleLayers": [
+        "two-hours-of-shouting"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.05,
+          "scale": 1.03
+        },
+        "x": -0.08,
+        "y": -0.08,
+        "scale": 1.17,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Acts of the Apostles 19:29–34 — the rush to the theatre, the friends who stopped Paul, and the two hours of shouting.",
+          "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+        },
+        {
+          "label": "Riot in Ephesus, an overview of modern views — the date in the mid-50s AD, the size of the theatre, the silversmiths' inscription and the doubts about the story.",
+          "url": "https://en.wikipedia.org/wiki/Riot_in_Ephesus"
+        },
+        {
+          "label": "Reading the scene: the seats are drawn full, though Acts gives no number for the crowd. The capacity is a modern estimate for the building."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.5,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-man-who-knew-the-rules",
+      "year": "Mid-50s AD",
+      "sortYear": 55,
+      "headline": "The man who knew the rules",
+      "body": "At last the town clerk gets them to be quiet. He agrees with them, which helps. Everyone knows about Artemis, he says, so why are you shouting? These two men have robbed no temple and insulted no goddess. If Demetrius has a complaint, there are courts and there are governors. Use them. Then he mentions Rome. The city could be charged with rioting over today, and there is no reason he could give for it. That is a frightening thing to say in a Roman province. He tells them the meeting is over.",
+      "visibleLayers": [
+        "the-clerk-speaks"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.08,
+          "y": 0.05,
+          "scale": 1.03
+        },
+        "x": 0.06,
+        "y": -0.04,
+        "scale": 1.18,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Acts of the Apostles 19:35–41 — the town clerk's speech and the end of the meeting.",
+          "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+        },
+        {
+          "label": "Riot in Ephesus, an overview of modern views — the date in the mid-50s AD, the size of the theatre, the silversmiths' inscription and the doubts about the story.",
+          "url": "https://en.wikipedia.org/wiki/Riot_in_Ephesus"
+        },
+        {
+          "label": "Reading the scene: the clerk's face and clothes are imagined, and Acts does not name him. Some scholars think the author of Acts wrote the speech."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.26,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "everybody-goes-home",
+      "year": "Mid-50s AD",
+      "sortYear": 55,
+      "headline": "Everybody goes home",
+      "body": "And they go. In Acts, nobody is killed and nobody is put on trial. Paul says goodbye soon afterwards and leaves for Macedonia. Whether it all happened quite like this is argued over. Acts is the only account, and it was written by someone on Paul's side. But the author knew the city. The theatre, the clerk, the silversmiths and the title of temple keeper are all known from other evidence. We do not know what became of Demetrius. The shrines were still small enough to carry home.",
+      "visibleLayers": [
+        "the-empty-theatre"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": -0.06,
+        "y": -0.1,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Acts of the Apostles 19:35–41 — the town clerk's speech and the end of the meeting.",
+          "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+        },
+        {
+          "label": "Riot in Ephesus, an overview of modern views — the date in the mid-50s AD, the size of the theatre, the silversmiths' inscription and the doubts about the story.",
+          "url": "https://en.wikipedia.org/wiki/Riot_in_Ephesus"
+        },
+        {
+          "label": "Acts of the Apostles 20:1 — Paul says goodbye and leaves for Macedonia.",
+          "url": "https://www.esv.org/Acts+19:23–41;Acts+20:1–2/"
+        },
+        {
+          "label": "Reading the scene: the lost cloaks, sandals and small shrine are imagined. They stand for a crowd that has gone."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.12,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "asia-02",
+  "regionId": "asia",
+  "beatIds": [
+    "everyone-runs-the-same-way"
+  ],
+  "era": "Mid-50s AD",
+  "difficulty": 2,
+  "prompt": "Who persuaded Paul to stay away from the theatre?",
+  "options": [
+    {
+      "id": "asia-02-a",
+      "text": "Demetrius"
+    },
+    {
+      "id": "asia-02-b",
+      "text": "The town clerk"
+    },
+    {
+      "id": "asia-02-c",
+      "text": "A Roman judge"
+    },
+    {
+      "id": "asia-02-d",
+      "text": "His followers and some officials"
+    }
+  ],
+  "correctOptionId": "asia-02-d",
+  "explanation": "Acts says the disciples would not let him go in, and some friendly provincial officials sent word too.",
+  "feedbackByOptionId": {
+    "asia-02-a": "Demetrius would probably have been glad to see him there.",
+    "asia-02-b": "The clerk dealt with the crowd. The warnings came from Paul's friends and some officials.",
+    "asia-02-c": "No judge appears. The clerk had to remind everybody that judges existed.",
+    "asia-02-d": "When officials ask you not to speak at a public meeting, they usually have a view of the audience."
+  },
+  "sources": [
+    {
+      "label": "Acts of the Apostles 19:29–34 — the rush to the theatre, the friends who stopped Paul, and the two hours of shouting.",
+      "url": "https://www.esv.org/verses/Acts%2019%3A23%E2%80%9341/"
+    }
+  ]
+}
