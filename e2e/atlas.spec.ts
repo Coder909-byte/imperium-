@@ -145,7 +145,7 @@ test.describe("atlas — border morphing", () => {
     // Settles on the *last* click's target, not a queued or blended state.
     await expect(page.getByText("486 AD", { exact: true }).first()).toBeVisible();
     await expect(page.locator('path[role="button"][data-region-id]')).toHaveCount(9);
-    await expect(page.locator('path[aria-label="Syria — coming soon"]')).toBeVisible();
+    await expect(page.locator('path[aria-label="Cyprus — coming soon"]')).toBeVisible();
     const map = page.getByRole("group", { name: "Roman Empire, 486 AD", exact: true });
     await expect(map.locator('text[aria-hidden="true"]').filter({ hasText: /^Gallia$/ })).toHaveCSS("opacity", "0");
     await expect.poll(() => map.locator('text[aria-hidden="false"]').evaluateAll(labels => labels.every(label => getComputedStyle(label).opacity === "1"))).toBe(true);

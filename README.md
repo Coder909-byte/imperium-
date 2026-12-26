@@ -16,8 +16,9 @@ Rome comes first. The rendering engine takes content as arguments, so another ci
 | Graecia | The fall of Corinth, 146 BC | Six scenes and a quiz; narration not yet recorded |
 | Hispania | The siege of Numantia, 134–133 BC | Six scenes and a quiz; narration not yet recorded |
 | Judaea | Masada, AD 73 or 74 | Six scenes and a quiz; narration not yet recorded |
+| Syria | Zenobia of Palmyra, AD 272 | Six scenes and a quiz; narration not yet recorded |
 
-The other 16 provinces are on the map and marked as coming soon. No account is needed for the atlas, the scenes or the quizzes. Signing in saves XP, rank, streak and history.
+The other 15 provinces are on the map and marked as coming soon. No account is needed for the atlas, the scenes or the quizzes. Signing in saves XP, rank, streak and history.
 
 ## Run it locally
 

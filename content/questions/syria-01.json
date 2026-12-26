@@ -1,0 +1,42 @@
+{
+  "id": "syria-01",
+  "regionId": "syria",
+  "beatIds": [
+    "the-wrong-emperor"
+  ],
+  "era": "AD 272",
+  "difficulty": 1,
+  "prompt": "How did Zabdas keep Antioch quiet after losing the battle?",
+  "options": [
+    {
+      "id": "syria-01-a",
+      "text": "He paid the citizens in silver"
+    },
+    {
+      "id": "syria-01-b",
+      "text": "He paraded a fake captive emperor"
+    },
+    {
+      "id": "syria-01-c",
+      "text": "He burned the bridges"
+    },
+    {
+      "id": "syria-01-d",
+      "text": "He told them the truth"
+    }
+  ],
+  "correctOptionId": "syria-01-b",
+  "explanation": "Zosimus says Zabdas found a man who looked something like Aurelian and led him through Antioch as a prisoner.",
+  "feedbackByOptionId": {
+    "syria-01-a": "No money is mentioned. He bought one evening with a man in a costume.",
+    "syria-01-b": "A lookalike in good clothes held a whole city for one night. Then his general left before anyone looked closely.",
+    "syria-01-c": "Zosimus has no bridges in it. The trick was a man who resembled Aurelian.",
+    "syria-01-d": "The truth was the one thing he avoided. He showed them a false Aurelian."
+  },
+  "sources": [
+    {
+      "label": "Zosimus, New History 1.51 — Zabdas, the false captive at Antioch and the night march to Emesa.",
+      "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.51"
+    }
+  ]
+}

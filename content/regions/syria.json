@@ -1,0 +1,355 @@
+{
+  "id": "syria",
+  "name": "Syria",
+  "latinName": "Syria",
+  "episode": "Zenobia of Palmyra",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    37.4,
+    34.8
+  ],
+  "heldFrom": -64,
+  "heldTo": null,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "caravan-city",
+        "asset": "syria/caravan-city.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "false-emperor",
+        "asset": "syria/false-emperor.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "clubs-at-emesa",
+        "asset": "syria/clubs-at-emesa.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "insult-on-the-wall",
+        "asset": "syria/insult-on-the-wall.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "camel-at-the-river",
+        "asset": "syria/camel-at-the-river.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "fallen-columns",
+        "asset": "syria/fallen-columns.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "a-city-that-kept-going",
+      "year": "AD 272",
+      "sortYear": 272,
+      "headline": "A city that kept going",
+      "body": "Palmyra is a city of merchants at an oasis in the Syrian desert. Caravans stop here between the Euphrates and the Mediterranean. Rome has had a bad few decades, with plague, invasions and one emperor after another. Palmyra did some of Rome's fighting in the east, and then stopped handing things back. Queen Zenobia rules with her young son Vaballathus. Zosimus says her people hold Egypt, and Asia Minor as far as Ancyra. A new emperor, Aurelian, wants it all returned.",
+      "visibleLayers": [
+        "caravan-city"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.14,
+          "y": 0.04,
+          "scale": 1.02
+        },
+        "x": 0.12,
+        "y": -0.08,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Zosimus, New History 1.50 — Palmyra's reach from Egypt to Ancyra, and the armoured cavalry tired out near the Orontes. Zosimus wrote more than two centuries later.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.50"
+        },
+        {
+          "label": "Zosimus, New History 1.59 — the report that Zenobia died on the road to Europe.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.59"
+        },
+        {
+          "label": "Reading the scene: the columns, palms and bales are drawn and stand for a trading city. This is not a plan of Palmyra, and the bales' colours are chosen for the scene."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.18,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-wrong-emperor",
+      "year": "AD 272",
+      "sortYear": 272,
+      "headline": "The wrong emperor",
+      "body": "The armies meet near the river Orontes. Palmyra's cavalry wear heavy armour, on man and horse. Aurelian tells his lighter riders to run away, and to keep running until the heavy horses are worn out. Then they turn round. Zenobia's general, Zabdas, reaches Antioch before the news does. He is afraid the city will turn on him. So he finds a man who looks something like Aurelian, dresses him up, and parades him through the streets as a prisoner. It works for one evening. That night Zabdas and the queen leave quietly for Emesa.",
+      "visibleLayers": [
+        "false-emperor"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.05,
+          "scale": 1.03
+        },
+        "x": -0.04,
+        "y": -0.12,
+        "scale": 1.18,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Zosimus, New History 1.50 — Palmyra's reach from Egypt to Ancyra, and the armoured cavalry tired out near the Orontes. Zosimus wrote more than two centuries later.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.50"
+        },
+        {
+          "label": "Zosimus, New History 1.51 — Zabdas, the false captive at Antioch and the night march to Emesa.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.51"
+        },
+        {
+          "label": "Reading the scene: an empty purple cloak on a cart stands for the double. Zosimus does not describe the parade in detail, and the street is imagined."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.26,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "clubs-against-iron",
+      "year": "AD 272",
+      "sortYear": 272,
+      "headline": "Clubs against iron",
+      "body": "At Emesa the two sides fight again. This time the Roman cavalry give way, and the Palmyrene riders break their own line chasing them. The Roman infantry turn on the scattered horsemen. Among Aurelian's troops are men from Palestine who have brought clubs. An iron coat stops a blade well enough. It is less help when somebody hits it with a heavy piece of wood. Zosimus says the clubs surprised everyone and did a good deal of the work. Zenobia falls back across the desert to Palmyra.",
+      "visibleLayers": [
+        "clubs-at-emesa"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.12,
+          "y": 0.02,
+          "scale": 1.03
+        },
+        "x": 0.08,
+        "y": -0.12,
+        "scale": 1.15,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 250,
+          "y": 128,
+          "scale": 0.27,
+          "depth": 0.72,
+          "flip": true,
+          "phase": 400,
+          "count": 6,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              330,
+              120
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Zosimus, New History 1.53 — the battle at Emesa and the clubs of the Palestinians.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.53"
+        },
+        {
+          "label": "Reading the scene: a coat of scale armour for a horse lies beside plain clubs. The soldiers wear the project's earlier Roman equipment, which is provisional for this century."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.4,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "an-insult-from-the-wall",
+      "year": "AD 272",
+      "sortYear": 272,
+      "headline": "An insult from the wall",
+      "body": "Aurelian surrounds Palmyra. The people inside think an army in the desert will run out of food before they do, and they make jokes about him from the wall. One man is especially rude to the emperor in person. A Persian soldier in the Roman army asks Aurelian whether he would like that man dead. He puts some others in front of him as cover, bends his bow and waits until the man leans out. The arrow brings him down off the wall, in front of the emperor and both armies.",
+      "visibleLayers": [
+        "insult-on-the-wall"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": -0.05,
+          "scale": 1.03
+        },
+        "x": -0.04,
+        "y": 0.06,
+        "scale": 1.18,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Zosimus, New History 1.54 — the siege of Palmyra and the man on the wall.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.54"
+        },
+        {
+          "label": "Reading the scene: the wall and the columns behind it are simplified, and the arrow is drawn far too large so that it can be seen. The archer and the man are not shown."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.32,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "the-fastest-camel",
+      "year": "AD 272",
+      "sortYear": 272,
+      "headline": "The fastest camel",
+      "body": "It is Palmyra that runs out of food. Zenobia decides to ask the Persians for help. She gets out of the city on a female camel, a kind Zosimus says is faster than a horse, and rides for the Euphrates. Aurelian sends riders after her. She reaches the river and has already stepped into a boat when they catch her. Zosimus says the emperor was delighted, and then uneasy. He suspected that people in later times would not think much of him for beating a woman.",
+      "visibleLayers": [
+        "camel-at-the-river"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.22,
+          "y": 0.02,
+          "scale": 1.08
+        },
+        "x": -0.02,
+        "y": -0.06,
+        "scale": 1.15,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Zosimus, New History 1.55 — hunger in the city, the camel, the river and the capture.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.55"
+        },
+        {
+          "label": "Reading the scene: the camel, its cloth and the river bank are drawn. Zosimus gives no time of day, and night was chosen for the scene."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.24,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "two-endings-for-a-queen",
+      "year": "AD 272–273",
+      "sortYear": 273,
+      "headline": "Two endings for a queen",
+      "body": "Palmyra opens its gates. At her trial Zenobia blames her advisers. One of them, the scholar Longinus, is put to death, and Zosimus says he comforted the people who were crying for him. The city rebels again and Aurelian comes back and destroys it. As for the queen, Zosimus repeats a report that she died on the way to Europe, of illness or because she stopped eating. Another ancient book has her walk through Rome in gold chains, and then live quietly in a country house. That book is famous for making things up.",
+      "visibleLayers": [
+        "fallen-columns"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": 0.03,
+          "scale": 1.03
+        },
+        "x": -0.1,
+        "y": -0.08,
+        "scale": 1.13,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Zosimus, New History 1.56 — the surrender, the trial at Emesa and the death of Longinus.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.56"
+        },
+        {
+          "label": "Zosimus, New History 1.59 — the report that Zenobia died on the road to Europe.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.59"
+        },
+        {
+          "label": "Zosimus, New History 1.61 — the second capture of Palmyra and the Temple of the Sun in Rome.",
+          "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.61"
+        },
+        {
+          "label": "Historia Augusta, Life of Aurelian — Zenobia in gold chains in the triumph and living on near Rome. This work invents freely and is weak evidence.",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/vopiscus-aurelian1.asp"
+        },
+        {
+          "label": "Reading the scene: broken columns stand for the second capture. They are drawn by hand, and are not a picture of the ruins that can be seen today."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.14,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}

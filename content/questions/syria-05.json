@@ -1,0 +1,46 @@
+{
+  "id": "syria-05",
+  "regionId": "syria",
+  "beatIds": [
+    "two-endings-for-a-queen"
+  ],
+  "era": "AD 272",
+  "difficulty": 3,
+  "prompt": "How do ancient writers say Zenobia's life ended?",
+  "options": [
+    {
+      "id": "syria-05-a",
+      "text": "They disagree with one another"
+    },
+    {
+      "id": "syria-05-b",
+      "text": "They all say she died in battle"
+    },
+    {
+      "id": "syria-05-c",
+      "text": "They all say she was executed at Emesa"
+    },
+    {
+      "id": "syria-05-d",
+      "text": "They all say she escaped to Persia"
+    }
+  ],
+  "correctOptionId": "syria-05-a",
+  "explanation": "Zosimus reports that she died on the journey. The unreliable Historia Augusta has her live on near Rome.",
+  "feedbackByOptionId": {
+    "syria-05-a": "One has her die on the road and another gives her a house in the country. She managed two endings.",
+    "syria-05-b": "Neither account does. She was captured alive, and after that they part ways.",
+    "syria-05-c": "Longinus was executed after the trial. The queen was taken west.",
+    "syria-05-d": "She was stopped at the river. What happened afterwards is what they dispute."
+  },
+  "sources": [
+    {
+      "label": "Zosimus, New History 1.59 — the report that Zenobia died on the road to Europe.",
+      "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.59"
+    },
+    {
+      "label": "Historia Augusta, Life of Aurelian — Zenobia in gold chains in the triumph and living on near Rome. This work invents freely and is weak evidence.",
+      "url": "https://sourcebooks.web.fordham.edu/ancient/vopiscus-aurelian1.asp"
+    }
+  ]
+}

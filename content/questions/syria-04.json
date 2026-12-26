@@ -1,0 +1,42 @@
+{
+  "id": "syria-04",
+  "regionId": "syria",
+  "beatIds": [
+    "the-fastest-camel"
+  ],
+  "era": "AD 272",
+  "difficulty": 2,
+  "prompt": "Where was Zenobia caught?",
+  "options": [
+    {
+      "id": "syria-04-a",
+      "text": "In a tent outside Palmyra"
+    },
+    {
+      "id": "syria-04-b",
+      "text": "On the wall during the siege"
+    },
+    {
+      "id": "syria-04-c",
+      "text": "Stepping into a boat on the Euphrates"
+    },
+    {
+      "id": "syria-04-d",
+      "text": "At the Persian court"
+    }
+  ],
+  "correctOptionId": "syria-04-c",
+  "explanation": "Zosimus says Aurelian's riders caught her after she had entered a boat to cross the Euphrates.",
+  "feedbackByOptionId": {
+    "syria-04-a": "She got much further than that. They reached her in a boat on the Euphrates.",
+    "syria-04-b": "The wall belongs to the man with the insults. She had already gone.",
+    "syria-04-c": "The camel did its part. The river crossing needed a few more minutes.",
+    "syria-04-d": "She was on her way to ask Persia for help and never arrived."
+  },
+  "sources": [
+    {
+      "label": "Zosimus, New History 1.55 — hunger in the city, the camel, the river and the capture.",
+      "url": "https://www.livius.org/sources/content/zosimus/zosimus-new-history?level=1.55"
+    }
+  ]
+}

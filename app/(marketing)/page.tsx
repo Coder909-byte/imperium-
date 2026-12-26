@@ -17,6 +17,7 @@ const paintedStories = [
   { id: "graecia", title: "Achaea · The fall of Corinth, 146 BC" },
   { id: "hispania", title: "Hispania · The siege of Numantia, 134–133 BC" },
   { id: "judaea", title: "Judaea · Masada, AD 73 or 74" },
+  { id: "syria", title: "Syria · Zenobia of Palmyra, AD 272" },
 ];
 
 export default function Home() {
