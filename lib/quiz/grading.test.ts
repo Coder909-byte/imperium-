@@ -11,8 +11,8 @@ const bank = readdirSync("content/questions").filter(file => file.endsWith(".jso
 
 describe("campaign quiz content and grading boundary", () => {
   it("has five questions per campaign grounded in the final scenes and citations", () => {
-    expect(bank).toHaveLength(20);
-    const regions = ["aegyptus", "britannia", "gallia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
+    expect(bank).toHaveLength(25);
+    const regions = ["aegyptus", "britannia", "dacia", "gallia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
     expect(validateQuizReferences(bank, regions)).toEqual([]);
     expect(validateQuizReferences(bank.slice(1), regions)).toContain("aegyptus: a quiz requires exactly five questions");
   });
@@ -57,6 +57,11 @@ describe("campaign quiz content and grading boundary", () => {
       const correct = question.options.find(option => option.id === question.correctOptionId)!;
       expect(`${question.prompt} ${correct.text}`).not.toMatch(/\d|poison|sickness|thousand/i);
     }
+  });
+  it("treats the capture of Decebalus as a claim and leaves the doubtful treasure out of the Dacia answers", () => {
+    const dacia = bank.filter(question => question.regionId === "dacia");
+    expect(eligibleCredits(dacia.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
+    for (const question of dacia) expect(question.options.find(option => option.id === question.correctOptionId)!.text).not.toMatch(/gold|treasure|captured/i);
   });
   it("lets the Aegyptus quiz reward doubt about Cleopatra's death instead of naming a cause", () => {
     const aegyptus = bank.filter(question => question.regionId === "aegyptus");
