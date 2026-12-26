@@ -1,0 +1,42 @@
+{
+  "id": "graecia-01",
+  "regionId": "graecia",
+  "beatIds": [
+    "an-order-in-corinth"
+  ],
+  "era": "147–146 BC",
+  "difficulty": 1,
+  "prompt": "How did the crowd in Corinth decide who was a Spartan?",
+  "options": [
+    {
+      "id": "graecia-01-a",
+      "text": "By their clothes, shoes and names"
+    },
+    {
+      "id": "graecia-01-b",
+      "text": "By a list the Romans gave them"
+    },
+    {
+      "id": "graecia-01-c",
+      "text": "By a vote of the League"
+    },
+    {
+      "id": "graecia-01-d",
+      "text": "By asking the Spartan envoys"
+    }
+  ],
+  "correctOptionId": "graecia-01-a",
+  "explanation": "Pausanias says people were seized as Spartans because of their names, clothing or shoes, and some were later released as foreigners.",
+  "feedbackByOptionId": {
+    "graecia-01-a": "A shoe is poor evidence of citizenship. It was enough to be arrested on.",
+    "graecia-01-b": "The Romans brought an order, not a list. The crowd judged by appearance.",
+    "graecia-01-c": "Nobody waited for a vote. The leaders ran out before the order was fully read.",
+    "graecia-01-d": "The crowd did not stop to ask. Names, clothes and shoes were enough."
+  },
+  "sources": [
+    {
+      "label": "Pausanias, Description of Greece 7.14–15 — the Roman order, the meeting at Corinth, Critolaus and Diaeus. A Greek traveller writing about 300 years later, who blames the Achaean leaders.",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/7.14.1-7.15.7"
+    }
+  ]
+}

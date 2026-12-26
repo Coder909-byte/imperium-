@@ -11,8 +11,8 @@ const bank = readdirSync("content/questions").filter(file => file.endsWith(".jso
 
 describe("campaign quiz content and grading boundary", () => {
   it("has five questions per campaign grounded in the final scenes and citations", () => {
-    expect(bank).toHaveLength(25);
-    const regions = ["aegyptus", "britannia", "dacia", "gallia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
+    expect(bank).toHaveLength(30);
+    const regions = ["aegyptus", "britannia", "dacia", "gallia", "graecia", "italia"].map(id => Region.parse(JSON.parse(readFileSync(`content/regions/${id}.json`, "utf8"))));
     expect(validateQuizReferences(bank, regions)).toEqual([]);
     expect(validateQuizReferences(bank.slice(1), regions)).toContain("aegyptus: a quiz requires exactly five questions");
   });
@@ -62,6 +62,11 @@ describe("campaign quiz content and grading boundary", () => {
     const dacia = bank.filter(question => question.regionId === "dacia");
     expect(eligibleCredits(dacia.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(90);
     for (const question of dacia) expect(question.options.find(option => option.id === question.correctOptionId)!.text).not.toMatch(/gold|treasure|captured/i);
+  });
+  it("keeps the unknown fate of Critolaus out of the Graecia answers", () => {
+    const graecia = bank.filter(question => question.regionId === "graecia");
+    expect(eligibleCredits(graecia.map(question => ({ questionId: question.id, difficulty: question.difficulty })), new Set()).reduce((sum, credit) => sum + credit.xp, 0)).toBe(80);
+    for (const question of graecia) expect(question.options.find(option => option.id === question.correctOptionId)!.text).not.toMatch(/Critolaus|drowned|poison/i);
   });
   it("lets the Aegyptus quiz reward doubt about Cleopatra's death instead of naming a cause", () => {
     const aegyptus = bank.filter(question => question.regionId === "aegyptus");

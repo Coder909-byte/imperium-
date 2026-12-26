@@ -1,0 +1,42 @@
+{
+  "id": "graecia-02",
+  "regionId": "graecia",
+  "beatIds": [
+    "nobody-pays"
+  ],
+  "era": "147–146 BC",
+  "difficulty": 2,
+  "prompt": "What did Critolaus tell magistrates to do before the war?",
+  "options": [
+    {
+      "id": "graecia-02-a",
+      "text": "Double the taxes on the rich"
+    },
+    {
+      "id": "graecia-02-b",
+      "text": "Free the slaves"
+    },
+    {
+      "id": "graecia-02-c",
+      "text": "Stop collecting debts"
+    },
+    {
+      "id": "graecia-02-d",
+      "text": "Give Corinth to the Romans"
+    }
+  ],
+  "correctOptionId": "graecia-02-c",
+  "explanation": "Polybius says he told magistrates not to collect from debtors or hold people arrested for debt.",
+  "feedbackByOptionId": {
+    "graecia-02-a": "The heavy payments came later, under Diaeus. Critolaus went for the popular half first.",
+    "graecia-02-b": "That order came from Diaeus, after Critolaus had vanished.",
+    "graecia-02-c": "War is easier to vote for when it cancels the rent. Polybius noticed.",
+    "graecia-02-d": "He wanted a war with Rome. Giving it cities was not the plan."
+  },
+  "sources": [
+    {
+      "label": "Polybius, Histories 38–39, in extracts — the riot, the debts, the quotas and the dice. Polybius was an Achaean, a former hostage in Rome and a friend of powerful Romans, and he despised Critolaus and Diaeus.",
+      "url": "https://sourcebooks.web.fordham.edu/ancient/polybius-corinth146.asp"
+    }
+  ]
+}

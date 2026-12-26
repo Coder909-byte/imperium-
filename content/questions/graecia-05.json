@@ -1,0 +1,42 @@
+{
+  "id": "graecia-05",
+  "regionId": "graecia",
+  "beatIds": [
+    "dice-on-a-painting"
+  ],
+  "era": "147–146 BC",
+  "difficulty": 1,
+  "prompt": "What does Polybius say he saw soldiers doing in Corinth?",
+  "options": [
+    {
+      "id": "graecia-05-a",
+      "text": "Playing dice on famous paintings"
+    },
+    {
+      "id": "graecia-05-b",
+      "text": "Rebuilding the walls"
+    },
+    {
+      "id": "graecia-05-c",
+      "text": "Selling paintings in the market"
+    },
+    {
+      "id": "graecia-05-d",
+      "text": "Copying the statues"
+    }
+  ],
+  "correctOptionId": "graecia-05-a",
+  "explanation": "Polybius says he saw pictures thrown on the ground with soldiers playing dice on them, including a Dionysus by Aristeides.",
+  "feedbackByOptionId": {
+    "graecia-05-a": "He says he saw it himself. Few art critics have had a worse day.",
+    "graecia-05-b": "Walls were coming down across Greece. The soldiers were busy with dice.",
+    "graecia-05-c": "The best pieces were shipped off. The ones he noticed were being used as a table.",
+    "graecia-05-d": "Copying Greek art became a Roman industry later. That day they gambled on it."
+  },
+  "sources": [
+    {
+      "label": "Polybius, Histories 38–39, in extracts — the riot, the debts, the quotas and the dice. Polybius was an Achaean, a former hostage in Rome and a friend of powerful Romans, and he despised Critolaus and Diaeus.",
+      "url": "https://sourcebooks.web.fordham.edu/ancient/polybius-corinth146.asp"
+    }
+  ]
+}
