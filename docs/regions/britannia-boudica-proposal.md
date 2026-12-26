@@ -1,6 +1,6 @@
 # Region three proposal — Britannia: the revolt of Boudica
 
-**Status: proposal, awaiting the owner's decision, 2026-12-27.** Nothing here is approved or installed. Region ID `britannia`, episode **The revolt of Boudica**, **AD 60–61**. Following the [region checklist](../region-completion-checklist.md), the outline needs approval before any full prose, artwork or narration is made.
+**Status: built on 2026-12-27 after the owner said to continue without asking.** [Britannia status](britannia-status.md) records what was made. The text below is the original proposal. Region ID `britannia`, episode **The revolt of Boudica**, **AD 60–61**. Following the [region checklist](../region-completion-checklist.md), the outline needs approval before any full prose, artwork or narration is made.
 
 ## Why this next
 
