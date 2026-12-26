@@ -26,6 +26,7 @@ describe("multiple campaign integration", () => {
       { id: "dacia", name: "Dacia Traiana", episode: "Trajan and the last king of Dacia", beatCount: 6, year: "AD 101", quizAvailable: true },
       { id: "gallia", name: "Gallia", episode: "The siege of Alesia", beatCount: 6, year: "52 BC", quizAvailable: true },
       { id: "graecia", name: "Achaea et Macedonia", episode: "The fall of Corinth", beatCount: 6, year: "147 BC", quizAvailable: true },
+      { id: "hispania", name: "Hispaniae", episode: "The siege of Numantia", beatCount: 6, year: "136 BC", quizAvailable: true },
       { id: "italia", name: "Italia", episode: "The Rubicon crisis", beatCount: 6, year: "January 49 BC", quizAvailable: true },
     ]);
     expect(JSON.stringify(catalog)).not.toMatch(/correctOptionId|feedbackByOptionId|explanation/);
@@ -71,6 +72,17 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/graecia/"))).toBe(true);
+    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
+    expect(region.beats[4].actors).toEqual([]);
+  });
+
+  it("gives every Hispania beat its own approved backdrop and leaves what was done at Lutia out of the picture", () => {
+    const region = loadRegionContent("hispania");
+    if (!region) throw new Error("Hispania missing");
+    const scene = buildSceneProps(region, loadRigs(), loadManifest());
+    expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
+    expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/hispania/"))).toBe(true);
     expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
     expect(region.beats[4].actors).toEqual([]);
