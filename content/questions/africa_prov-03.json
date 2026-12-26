@@ -1,0 +1,42 @@
+{
+  "id": "africa_prov-03",
+  "regionId": "africa_prov",
+  "beatIds": [
+    "suspicious-fish"
+  ],
+  "era": "c. AD 158",
+  "difficulty": 2,
+  "prompt": "What did Apuleius say he was doing with the fish?",
+  "options": [
+    {
+      "id": "africa_prov-03-a",
+      "text": "Making a love potion"
+    },
+    {
+      "id": "africa_prov-03-b",
+      "text": "Selling them in Oea"
+    },
+    {
+      "id": "africa_prov-03-c",
+      "text": "Cutting them up to see how they were made"
+    },
+    {
+      "id": "africa_prov-03-d",
+      "text": "Feeding the town's poor"
+    }
+  ],
+  "correctOptionId": "africa_prov-03-c",
+  "explanation": "He said he studied and dissected fish as philosophers before him had done.",
+  "feedbackByOptionId": {
+    "africa_prov-03-a": "That was the prosecution's theory. He said he was studying them.",
+    "africa_prov-03-b": "He bought them. The point of the purchase was what was inside.",
+    "africa_prov-03-c": "He had an audience for it, which is unusual in a secret rite.",
+    "africa_prov-03-d": "He makes no such claim. He was dissecting them, as Aristotle had."
+  },
+  "sources": [
+    {
+      "label": "Apuleius, Apologia 27–45, translated by H. E. Butler — the fish, the shells and pebbles, and the fits of the boy Thallus.",
+      "url": "https://gutenberg.org/files/26294/26294-h/26294-h.htm"
+    }
+  ]
+}

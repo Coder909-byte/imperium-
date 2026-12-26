@@ -1,0 +1,42 @@
+{
+  "id": "africa_prov-05",
+  "regionId": "africa_prov",
+  "beatIds": [
+    "follow-the-money"
+  ],
+  "era": "c. AD 158",
+  "difficulty": 2,
+  "prompt": "Whom did Pudentilla's will name as heir?",
+  "options": [
+    {
+      "id": "africa_prov-05-a",
+      "text": "Apuleius"
+    },
+    {
+      "id": "africa_prov-05-b",
+      "text": "Her son Pudens"
+    },
+    {
+      "id": "africa_prov-05-c",
+      "text": "The city of Oea"
+    },
+    {
+      "id": "africa_prov-05-d",
+      "text": "Claudius Maximus"
+    }
+  ],
+  "correctOptionId": "africa_prov-05-b",
+  "explanation": "The will named her younger son Pudens. Apuleius says he had pressed her not to disinherit him.",
+  "feedbackByOptionId": {
+    "africa_prov-05-a": "The accusers expected that. He was left a small gift.",
+    "africa_prov-05-b": "The case was brought in his name. He was suing the man who had protected his inheritance.",
+    "africa_prov-05-c": "The city had received gifts from her before. The will named her younger son.",
+    "africa_prov-05-d": "He was the judge, and only had to listen to it."
+  },
+  "sources": [
+    {
+      "label": "Apuleius, Apologia 92–103 — the dowry, the will and the closing words. The speech records no verdict.",
+      "url": "https://faculty.georgetown.edu/jod/apuleius/text.trans8.html"
+    }
+  ]
+}
