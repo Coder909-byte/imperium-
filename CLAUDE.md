@@ -94,7 +94,7 @@ Enforced. Do not merge work that breaks these.
 ```bash
 npm run dev            # dev server
 npm run build          # production build
-npm run typecheck      # tsc --noEmit
+npm run typecheck      # next typegen, then tsc --noEmit
 npm run lint           # eslint
 npm run test           # vitest
 npm run test:e2e       # playwright

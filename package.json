@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "validate": "tsx scripts/validate-content.ts",
     "unproject": "tsx tools/unproject.cli.ts",
     "forge": "tsx tools/forge/cli.ts",
