@@ -60,7 +60,7 @@ for (const story of stories) {
       await expect(page.getByRole("region", { name: "Answer feedback" })).toContainText(question.feedbackByOptionId[option.id]);
       await page.getByRole("button", { name: index === 4 ? "View results" : "Next question", exact: true }).click();
     }
-    await expect(page.getByText(`${region.name} · The record`)).toBeVisible();
+    await expect(page.getByText(`${region.latinName} · The record`)).toBeVisible();
     expect(early.length).toBeGreaterThan(0);
     for (const body of early) expect(body).not.toMatch(/correctOptionId|feedbackByOptionId|explanation/);
   });
