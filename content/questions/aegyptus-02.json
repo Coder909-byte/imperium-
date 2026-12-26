@@ -1,0 +1,42 @@
+{
+  "id": "aegyptus-02",
+  "regionId": "aegyptus",
+  "beatIds": [
+    "the-oars-go-up"
+  ],
+  "era": "30 BC",
+  "difficulty": 1,
+  "prompt": "What did Antony's fleet do when it met Octavian's?",
+  "options": [
+    {
+      "id": "aegyptus-02-a",
+      "text": "It sank half the enemy ships"
+    },
+    {
+      "id": "aegyptus-02-b",
+      "text": "It fled to Greece"
+    },
+    {
+      "id": "aegyptus-02-c",
+      "text": "It burned its own ships"
+    },
+    {
+      "id": "aegyptus-02-d",
+      "text": "It saluted and joined him"
+    }
+  ],
+  "correctOptionId": "aegyptus-02-d",
+  "explanation": "Plutarch says the crews saluted with their oars, were saluted in return, and joined Octavian's ships to sail on the city.",
+  "feedbackByOptionId": {
+    "aegyptus-02-a": "No ships were lost to fighting. The crews raised their oars in salute and changed sides.",
+    "aegyptus-02-b": "It went nowhere so far. The crews saluted Octavian's ships and joined them.",
+    "aegyptus-02-c": "The burning was a threat about treasure in a tomb. The ships changed owners intact.",
+    "aegyptus-02-d": "The shortest naval battle is the one where both sides agree on the winner."
+  },
+  "sources": [
+    {
+      "label": "Plutarch, Life of Antony 76 — the ships that changed sides, the false message, Eros and Antony's wound.",
+      "url": "https://lexundria.com/plut_ant/76/prr"
+    }
+  ]
+}

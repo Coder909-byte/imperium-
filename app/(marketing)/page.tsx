@@ -41,6 +41,7 @@ export default function Home() {
           </div>
           <p className="shell-width pb-5 text-sm leading-relaxed">Italia · The Rubicon crisis, January 49 BC. <Link href="/scene/italia" prefetch={false} className="shell-text-link">Enter the story →</Link> Six narrated beats and a five-question quiz.</p>
           <p className="shell-width pb-5 text-sm leading-relaxed">Britannia · The revolt of Boudica, AD 60–61. <Link href="/scene/britannia" prefetch={false} className="shell-text-link">Enter the story →</Link> Six painted scenes and a five-question quiz. Narration is still to come.</p>
+          <p className="shell-width pb-5 text-sm leading-relaxed">Aegyptus · The last queen of Egypt, 30 BC. <Link href="/scene/aegyptus" prefetch={false} className="shell-text-link">Enter the story →</Link> Six painted scenes and a five-question quiz. Narration is still to come.</p>
         </section>
         <section className="shell-width journey-section" aria-labelledby="journey-title">
           <div className="journey-heading flex items-start justify-between gap-8">
@@ -48,7 +49,7 @@ export default function Home() {
             <Compass className="journey-compass h-24 w-24 shrink-0" />
           </div>
           <ol className="journey-steps mt-10 grid gap-8 md:grid-cols-3">
-            <li><span className="step-number">I</span><h3>Find a place.</h3><p>Move through four eras on the atlas. Explore Gallia, Italia or Britannia, or find a province marked coming soon.</p><span className="feature-status">Atlas available</span></li>
+            <li><span className="step-number">I</span><h3>Find a place.</h3><p>Move through four eras on the atlas. Explore Gallia, Italia, Britannia or Aegyptus, or find a province marked coming soon.</p><span className="feature-status">Atlas available</span></li>
             <li><span className="step-number">II</span><h3>Follow the story.</h3><p>Watch Alesia unfold in six painted scenes. Listen to the narration, read at your own pace and open the sources.</p><span className="feature-status">Gallia available</span></li>
             <li><span className="step-number">III</span><h3>Test what stays.</h3><p>Five questions bring you back to the details that matter. Gallia’s quiz is available, with explanations, XP and saved account progress.</p><span className="feature-status">Gallia quiz available</span></li>
           </ol>

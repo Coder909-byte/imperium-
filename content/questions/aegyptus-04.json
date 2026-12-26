@@ -1,0 +1,42 @@
+{
+  "id": "aegyptus-04",
+  "regionId": "aegyptus",
+  "beatIds": [
+    "one-caesar-too-many"
+  ],
+  "era": "30 BC",
+  "difficulty": 2,
+  "prompt": "Which danger did Areius see in Caesarion?",
+  "options": [
+    {
+      "id": "aegyptus-04-a",
+      "text": "He commanded the Egyptian fleet"
+    },
+    {
+      "id": "aegyptus-04-b",
+      "text": "He had stolen Alexander's body"
+    },
+    {
+      "id": "aegyptus-04-c",
+      "text": "He was a second man who could claim to be Caesar's heir"
+    },
+    {
+      "id": "aegyptus-04-d",
+      "text": "He had poisoned Antony"
+    }
+  ],
+  "correctOptionId": "aegyptus-04-c",
+  "explanation": "Areius said it was not good to have too many Caesars. Caesarion was said to be Julius Caesar's son, and Octavian was Caesar's adopted heir.",
+  "feedbackByOptionId": {
+    "aegyptus-04-a": "The fleet had already gone over to Octavian. Caesarion's danger lay in his name.",
+    "aegyptus-04-b": "Octavian went to see Alexander's body, and it was where it should be. The trouble was Caesarion's claimed father.",
+    "aegyptus-04-c": "Octavian's career rested on being Caesar's heir. There was one post, and it was filled.",
+    "aegyptus-04-d": "Antony died of his own sword. Caesarion's offence was to be called Caesar's son."
+  },
+  "sources": [
+    {
+      "label": "Plutarch, Life of Antony 80–81 — the pardon in the gymnasium, Areius, and the deaths of Antyllus and Caesarion. The link opens chapter 80; chapter 81 follows it.",
+      "url": "https://lexundria.com/plut_ant/80/prr"
+    }
+  ]
+}

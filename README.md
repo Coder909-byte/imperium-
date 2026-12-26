@@ -11,8 +11,9 @@ Rome comes first. The rendering engine takes content as arguments, so another ci
 | Gallia | The siege of Alesia, 52 BC | Six narrated scenes and a quiz |
 | Italia | The Rubicon crisis, January 49 BC | Six narrated scenes and a quiz |
 | Britannia | The revolt of Boudica, AD 60–61 | Six scenes and a quiz; narration not yet recorded |
+| Aegyptus | The last queen of Egypt, 30 BC | Six scenes and a quiz; narration not yet recorded |
 
-The other 21 provinces are on the map and marked as coming soon. No account is needed for the atlas, the scenes or the quizzes. Signing in saves XP, rank, streak and history.
+The other 20 provinces are on the map and marked as coming soon. No account is needed for the atlas, the scenes or the quizzes. Signing in saves XP, rank, streak and history.
 
 ## Run it locally
 

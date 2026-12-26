@@ -1,0 +1,42 @@
+{
+  "id": "aegyptus-01",
+  "regionId": "aegyptus",
+  "beatIds": [
+    "a-tomb-full-of-treasure"
+  ],
+  "era": "30 BC",
+  "difficulty": 1,
+  "prompt": "Why did Cleopatra pack torch-wood around her treasure?",
+  "options": [
+    {
+      "id": "aegyptus-01-a",
+      "text": "To light the harbour for returning ships"
+    },
+    {
+      "id": "aegyptus-01-b",
+      "text": "To threaten to burn what Octavian wanted"
+    },
+    {
+      "id": "aegyptus-01-c",
+      "text": "To honour the goddess Isis"
+    },
+    {
+      "id": "aegyptus-01-d",
+      "text": "To keep the tomb warm in winter"
+    }
+  ],
+  "correctOptionId": "aegyptus-01-b",
+  "explanation": "Plutarch says she stored torch-wood and tow with the treasure, and that Octavian kept sending her hopeful messages for fear she would burn it.",
+  "feedbackByOptionId": {
+    "aegyptus-01-a": "The wood sat in a tomb with the treasure. It was a threat, and Octavian read it as one.",
+    "aegyptus-01-b": "A fortune is a poor weapon until someone wants it. Octavian did, so the letters stayed polite.",
+    "aegyptus-01-c": "The tomb stood beside the temple of Isis, but the wood was there to burn the treasure if she was pressed.",
+    "aegyptus-01-d": "The fuel was meant for the treasure. Heating was not the concern."
+  },
+  "sources": [
+    {
+      "label": "Plutarch, Life of Antony 74 — the treasure in the tomb, the offers and Antony's cavalry success. A Greek biography written more than a century later, interested in character above all.",
+      "url": "https://lexundria.com/plut_ant/74/prr"
+    }
+  ]
+}
