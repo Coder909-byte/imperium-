@@ -1,0 +1,42 @@
+{
+  "id": "hispania-02",
+  "regionId": "hispania",
+  "beatIds": [
+    "one-cup-each"
+  ],
+  "era": "136–133 BC",
+  "difficulty": 1,
+  "prompt": "What could each soldier keep to cook and drink with?",
+  "options": [
+    {
+      "id": "hispania-02-a",
+      "text": "Nothing at all"
+    },
+    {
+      "id": "hispania-02-b",
+      "text": "A spit, a kettle and one cup"
+    },
+    {
+      "id": "hispania-02-c",
+      "text": "Silver plates, if he could carry them"
+    },
+    {
+      "id": "hispania-02-d",
+      "text": "Whatever his servant could cook with"
+    }
+  ],
+  "correctOptionId": "hispania-02-b",
+  "explanation": "Appian says Scipio allowed only a spit, a brass kettle and one cup.",
+  "feedbackByOptionId": {
+    "hispania-02-a": "Scipio was strict, not absurd. A spit, a kettle and a cup survived the purge.",
+    "hispania-02-b": "The fortune-tellers had to go, and none of them seems to have warned anyone.",
+    "hispania-02-c": "The wagons went too. The list was a spit, a brass kettle and a cup.",
+    "hispania-02-d": "Scipio mocked men who leaned on servants. The kit was a spit, a kettle and a cup."
+  },
+  "sources": [
+    {
+      "label": "Appian, Wars in Spain 85–89 — what Scipio threw out of the camp and how he drilled the army.",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/14.85-15.93"
+    }
+  ]
+}

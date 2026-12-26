@@ -187,6 +187,27 @@ def tent(image, rng, x, y, size, tone=1.0):
     fill_strokes(image, rng, [(x - size * 0.13, y), (x, y - size * 0.56), (x + size * 0.13, y)], [bgr("#1d150e")], (0, 1), 4, size * 0.2)
 
 
+def masonry(image, rng, polygon, colours, course=36, block=80, joint="#5e4a35"):
+    """A block wall: strokes for the stone, then joints kept inside the shape."""
+    before = image.copy()
+    fill_strokes(image, rng, polygon, colours, (1, 0), 7, 66, 6)
+    x, y, w, h = cv2.boundingRect(np.asarray(polygon, np.float32))
+    lined = image.copy()
+    for row, line in enumerate(np.arange(y + course, y + h, course)):
+        brush(lined, rng, (x, line), (x + w, line), bgr(joint), 2.4, 0.55)
+        for step in np.arange(x + block * (0.4 + 0.5 * (row % 2)), x + w, block):
+            brush(lined, rng, (step, line - course), (step, line), bgr(joint), 2, 0.45)
+    mask = np.abs(image - before).max(axis=2, keepdims=True) > 1e-6
+    image[:] = np.where(mask, lined, image)
+
+
+def lamp(image, x, y, size, strength=0.9):
+    glow = np.zeros((H, W), np.float32)
+    cv2.circle(glow, (int(x), int(y)), max(1, int(size)), 1.0, -1, cv2.LINE_AA)
+    halo = cv2.GaussianBlur(glow, (0, 0), size * 3.2)[..., None] * 5
+    image[:] = np.clip(image + halo * bgr("#ff9a3c") * 0.5 * strength + cv2.GaussianBlur(glow, (0, 0), size * 0.5)[..., None] * bgr("#ffe2a0") * strength, 0, 1)
+
+
 def render(planes, seed):
     """Paint every plane, or only those named after the output directory."""
     output = Path(sys.argv[1])

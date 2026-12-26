@@ -9,18 +9,11 @@ couch and all night lighting are drawn by this script.
 """
 import cv2
 import numpy as np
-from scene_paint import H, W, bgr, brush, crop, fill_strokes, grade, load, noise, render, shadow, smoke
+from scene_paint import H, W, bgr, brush, crop, fill_strokes, grade, lamp, load, noise, render, shadow, smoke
 
 
 def vertical(top, bottom):
     return np.linspace(top, bottom, H, dtype=np.float32)[:, None, None]
-
-
-def lamp(image, x, y, size, strength=0.9):
-    glow = np.zeros((H, W), np.float32)
-    cv2.circle(glow, (int(x), int(y)), max(1, int(size)), 1.0, -1, cv2.LINE_AA)
-    halo = cv2.GaussianBlur(glow, (0, 0), size * 3.2)[..., None] * 5
-    image[:] = np.clip(image + halo * bgr("#ff9a3c") * 0.5 * strength + cv2.GaussianBlur(glow, (0, 0), size * 0.5)[..., None] * bgr("#ffe2a0") * strength, 0, 1)
 
 
 def harbour(rng):

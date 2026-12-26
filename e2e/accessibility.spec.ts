@@ -22,6 +22,7 @@ const PAGES = [
   { path: "/scene/dacia", ready: '[data-engine-ready="true"]' },
   { path: "/scene/italia", ready: '[data-engine-ready="true"]' },
   { path: "/scene/graecia", ready: '[data-engine-ready="true"]' },
+  { path: "/scene/hispania", ready: '[data-engine-ready="true"]' },
   { path: "/quiz/gallia", ready: "h1" },
 ];
 

@@ -1,0 +1,380 @@
+{
+  "id": "hispania",
+  "name": "Hispania",
+  "latinName": "Hispaniae",
+  "episode": "The siege of Numantia",
+  "civilisation": "Rome",
+  "mapCentroid": [
+    -3.5,
+    40.6
+  ],
+  "heldFrom": -206,
+  "heldTo": 472,
+  "scene": {
+    "lut": "cold_overcast",
+    "ambientBed": "wind_plains",
+    "audioPlaceholder": false,
+    "narrationPending": true,
+    "audioAssets": {
+      "wind_plains": "italia/audio/wind-plains.mp3",
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+    },
+    "planes": [
+      {
+        "id": "refused-general",
+        "asset": "hispania/refused-general.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "one-cup",
+        "asset": "hispania/one-cup.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "ring-wall",
+        "asset": "hispania/ring-wall.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "bladed-river",
+        "asset": "hispania/bladed-river.webp",
+        "essential": true,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "night-crossing",
+        "asset": "hispania/night-crossing.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      },
+      {
+        "id": "bare-hill",
+        "asset": "hispania/bare-hill.webp",
+        "essential": false,
+        "depth": 0.14,
+        "tint": "#ffffff",
+        "role": "structure",
+        "draft": true
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "nobody-wants-the-general",
+      "year": "136 BC",
+      "sortYear": -136,
+      "headline": "Nobody wants the general",
+      "body": "Numantia is a small hill town in Spain, and Rome keeps losing to it. A Roman commander named Mancinus gets his army out by signing a treaty of equals. The senate is ashamed of it. Instead of keeping the treaty, Rome decides to give the Numantines the man who signed it. Another commander takes Mancinus back to Spain and hands him over naked. The Numantines will not take him. They wanted the peace, and they have been offered a general.",
+      "visibleLayers": [
+        "refused-general"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.12,
+          "y": 0.04,
+          "scale": 1.02
+        },
+        "x": 0.04,
+        "y": -0.18,
+        "scale": 1.16,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Appian, Wars in Spain 83 — the rejected treaty and the general sent back. Appian wrote in Greek nearly 300 years later, from older accounts now lost.",
+          "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-17/"
+        },
+        {
+          "label": "The years follow the usual modern dating, with the siege in 134–133 BC. Appian does not number them this way."
+        },
+        {
+          "label": "Reading the scene: the town, gate and stake are drawn, and the cut ropes stand for the man nobody wanted. The place where he was handed over is not described."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.2,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "one-cup-each",
+      "year": "134 BC",
+      "sortYear": -134,
+      "headline": "One cup each",
+      "body": "Rome sends its best soldier, Scipio, who destroyed Carthage. He looks at the army first. Out go the traders, the prostitutes and the fortune-tellers. Each man may keep a spit, a brass kettle and one cup. No beds: Scipio sleeps on straw himself. No riding on mules. He makes the men build camps and pull them down, dig ditches and fill them in, all day, against the clock. He will not lead them near the enemy until they can do it without complaint.",
+      "visibleLayers": [
+        "one-cup"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": -0.1,
+        "y": -0.16,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Appian, Wars in Spain 85–89 — what Scipio threw out of the camp and how he drilled the army.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/14.85-15.93"
+        },
+        {
+          "label": "The years follow the usual modern dating, with the siege in 134–133 BC. Appian does not number them this way."
+        },
+        {
+          "label": "Reading the scene: the spit, kettle and cup are drawn from Appian's list. The tents and hills are general."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.24,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "a-wall-around-a-town",
+      "year": "134 BC",
+      "sortYear": -134,
+      "headline": "A wall around a town",
+      "body": "The Numantines come out and offer battle. Scipio will not fight. He builds instead. Appian describes a ditch, then a wall eight feet wide and ten feet high, with a tower every hundred feet, running about nine kilometres around the town. He gives Scipio 60,000 men. Numantia had 8,000 fighters before the war began. A red flag means an attack by day, and a fire means one at night. It is a great deal of digging for one small town.",
+      "visibleLayers": [
+        "ring-wall"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.14,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": 0.12,
+        "y": -0.1,
+        "scale": 1.12,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -420,
+          "y": 240,
+          "scale": 0.2,
+          "depth": 0.75,
+          "flip": false,
+          "phase": 0,
+          "count": 6,
+          "formation": {
+            "columns": 6,
+            "spacing": [
+              190,
+              90
+            ],
+            "jitter": 0.12
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 210,
+          "y": 245,
+          "scale": 0.2,
+          "depth": 0.75,
+          "flip": false,
+          "phase": 700,
+          "count": 8,
+          "formation": {
+            "columns": 8,
+            "spacing": [
+              190,
+              90
+            ],
+            "jitter": 0.12
+          }
+        }
+      ],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Appian, Wars in Spain 90–92 — the forts, the wall, the river barrier, the signals and the army's numbers.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/14.85-15.93"
+        },
+        {
+          "label": "Appian, Wars in Spain 96–98 — the hunger, the surrender, the triumph and the end of the town.",
+          "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-20/"
+        },
+        {
+          "label": "The years follow the usual modern dating, with the siege in 134–133 BC. Appian does not number them this way."
+        },
+        {
+          "label": "Reading the scene: the wall and towers follow Appian's description in outline. The distances are shortened so that the town can be seen. The soldiers' equipment was made for Gallia and is provisional."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.36,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "knives-in-the-river",
+      "year": "134 BC",
+      "sortYear": -134,
+      "headline": "Knives in the river",
+      "body": "One gap is left. The river Durius runs past the town, and swimmers and small boats use it to bring in food and news. It is too wide and fast to bridge. Scipio builds a tower on each bank and ties long timbers between them with ropes. The timbers are studded with knives and spearheads. The current never lets them rest, so they turn and roll day and night. Nobody can swim past, dive under or row through. Now the town knows nothing about the world outside.",
+      "visibleLayers": [
+        "bladed-river"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.12,
+          "y": 0.05,
+          "scale": 1.03
+        },
+        "x": -0.1,
+        "y": -0.14,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Appian, Wars in Spain 90–92 — the forts, the wall, the river barrier, the signals and the army's numbers.",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/14.85-15.93"
+        },
+        {
+          "label": "The years follow the usual modern dating, with the siege in 134–133 BC. Appian does not number them this way."
+        },
+        {
+          "label": "Reading the scene: the towers, ropes and bladed timbers are drawn from Appian's words. The blades are shown larger than life."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.3,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "a-bridge-in-pieces",
+      "year": "133 BC",
+      "sortYear": -133,
+      "headline": "A bridge in pieces",
+      "body": "On a cloudy night a man named Rhetogenes gets out with five friends, their servants and their horses. They carry a bridge made in sections. They lay it over the Roman wall, kill the guards and lead the horses across. Then they ride from town to town asking their relatives for help. Most are too frightened to listen. The young men of Lutia want to come. Their own elders report them. Scipio surrounds Lutia, demands 400 of them, and cuts off their hands.",
+      "visibleLayers": [
+        "night-crossing"
+      ],
+      "camera": {
+        "from": {
+          "x": -0.1,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": 0.08,
+        "y": -0.16,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Appian, Wars in Spain 93–95 — Rhetogenes, the bridge in sections, Lutia, and the killing of Avarus.",
+          "url": "https://fgh.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/15.90-15.95"
+        },
+        {
+          "label": "The years follow the usual modern dating, with the siege in 134–133 BC. Appian does not number them this way."
+        },
+        {
+          "label": "Reading the scene: the bridge is drawn as one ramp, because Appian says only that it was made in sections. What was done at Lutia is told and not pictured."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.34,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    },
+    {
+      "id": "fifty-for-the-parade",
+      "year": "133 BC",
+      "sortYear": -133,
+      "headline": "Fifty for the parade",
+      "body": "The town sends Avarus to ask for fair terms. Scipio wants everything. The Numantines kill Avarus for bringing the answer. They eat hides, and Appian says that at the end they eat the dead. When they surrender, they ask for one more day, and many use it to kill themselves. Scipio keeps fifty people for his parade in Rome, sells the rest and pulls the town down. Appian cannot say exactly why. Nobody had ordered him to. He took the name Numantinus.",
+      "visibleLayers": [
+        "bare-hill"
+      ],
+      "camera": {
+        "from": {
+          "x": 0.1,
+          "y": 0.04,
+          "scale": 1.03
+        },
+        "x": -0.06,
+        "y": -0.18,
+        "scale": 1.14,
+        "durationMode": "dwell",
+        "durationMs": 24000,
+        "ease": "none"
+      },
+      "actors": [],
+      "fx": [],
+      "sources": [
+        {
+          "label": "Appian, Wars in Spain 93–95 — Rhetogenes, the bridge in sections, Lutia, and the killing of Avarus.",
+          "url": "https://fgh.perseids.org/read/greekLit/tlg0551/tlg007/perseus-eng2/15.90-15.95"
+        },
+        {
+          "label": "Appian, Wars in Spain 96–98 — the hunger, the surrender, the triumph and the end of the town.",
+          "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-20/"
+        },
+        {
+          "label": "The years follow the usual modern dating, with the siege in 134–133 BC. Appian does not number them this way."
+        },
+        {
+          "label": "Reading the scene: the bare hill and broken walls are drawn. The surrendered weapons stand for the people, who are not shown."
+        }
+      ],
+      "audio": {
+        "bedIntensity": 0.24,
+        "cue": "cloth_movement",
+        "cueVolume": 0.2
+      }
+    }
+  ]
+}
