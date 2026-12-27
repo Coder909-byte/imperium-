@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_a_palace_for_a_frightened_king": "judaea/audio/narration-a-palace-for-a-frightened-king.mp3",
+      "narration_carrying_water_to_an_army": "judaea/audio/narration-carrying-water-to-an-army.mp3",
+      "narration_building_a_road_uphill": "judaea/audio/narration-building-a-road-uphill.mp3",
+      "narration_the_wind_turns": "judaea/audio/narration-the-wind-turns.mp3",
+      "narration_ten_lots": "judaea/audio/narration-ten-lots.mp3",
+      "narration_two_women_and_five_children": "judaea/audio/narration-two-women-and-five-children.mp3"
     },
     "planes": [
       {
@@ -116,6 +122,11 @@
       ],
       "audio": {
         "bedIntensity": 0.2,
+        "narration": {
+          "asset": "narration_a_palace_for_a_frightened_king",
+          "durationMs": 37625,
+          "transcriptSha256": "29dc93a79da40b32ed246e1d6627b564c60413df90f3c5cf423b20f063586923"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -198,6 +209,11 @@
       ],
       "audio": {
         "bedIntensity": 0.26,
+        "narration": {
+          "asset": "narration_carrying_water_to_an_army",
+          "durationMs": 34375,
+          "transcriptSha256": "782541233a74a697fa2fc5caf239c4564db0aeffb6b947394f2f960353b8147e"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -241,6 +257,11 @@
       ],
       "audio": {
         "bedIntensity": 0.34,
+        "narration": {
+          "asset": "narration_building_a_road_uphill",
+          "durationMs": 35425,
+          "transcriptSha256": "a5b3000de092c024c09cb14ecf9f4dafb282fb628bf77e4d71a5be324f92f6ab"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -284,6 +305,11 @@
       ],
       "audio": {
         "bedIntensity": 0.42,
+        "narration": {
+          "asset": "narration_the_wind_turns",
+          "durationMs": 40950,
+          "transcriptSha256": "f44820217808ac1ec98898bd385c698ad2b1db969ebf02142ffc0e7ea70b3dbb"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -327,6 +353,11 @@
       ],
       "audio": {
         "bedIntensity": 0.12,
+        "narration": {
+          "asset": "narration_ten_lots",
+          "durationMs": 39025,
+          "transcriptSha256": "0d396d3d58783c45fd6a5dca86c31eaf2a1e0d7441d8688ee280d0d6c7098ed5"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -370,6 +401,11 @@
       ],
       "audio": {
         "bedIntensity": 0.16,
+        "narration": {
+          "asset": "narration_two_women_and_five_children",
+          "durationMs": 39625,
+          "transcriptSha256": "f68e78e8b4f26e383f9564a30da4e6c1dd18c9874e95caca18f9a3eff35832b9"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

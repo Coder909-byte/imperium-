@@ -22,7 +22,7 @@ Era columns describe whether the province can be selected on that historical map
 | graecia | Achaea / Achaea et Macedonia | — | — | yes | yes | `/scene/graecia` | Six-beat 147–146 BC episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | hispania | Hispania / Hispaniae | — | yes | yes | — | `/scene/hispania` | Six-beat 136–133 BC episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | italia | Italia / Italia | — | yes | yes | — | `/scene/italia` | Six-beat January 49 BC episode: editorially approved prose/citations, painted river/town/courtyard art, provisional commander/civic figures, six George recordings and five questions. Locally reviewable; final experience acceptance pending. |
-| judaea | Judaea / Iudaea | — | — | yes | yes | `/scene/judaea` | Six-beat AD 73–74 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| judaea | Judaea / Iudaea | — | — | yes | yes | `/scene/judaea` | Six-beat AD 73–74 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | latium | Latium / Ager Romanus | yes | — | — | — | `/scene/latium` | Unauthored; Coming soon |
 | mauretania | Mauretania / Mauretania | — | — | yes | — | `/scene/mauretania` | Unauthored; Coming soon |
 | mesopotamia | Mesopotamia / Mesopotamia | — | — | yes | — | `/scene/mesopotamia` | Unauthored; Coming soon |

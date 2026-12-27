@@ -4463,5 +4463,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4386542194287826. SHA-256 f9746eb55c8d55ecbd8fa820817f571c1f099b9476226c3d37e85a9e4fd666f0. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-a-palace-for-a-frightened-king.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Masada is a flat rock above the Dead Sea with cliffs on every side. A century earlier King Herod built a palace on it, with baths, storerooms and tanks cut in the stone for rain. Josephus says Herod was afraid of two things: his own people, and Cleopatra. Now Rome has crushed the great Jewish revolt and burned Jerusalem. A group called the Sicarii, led by Eleazar, holds the rock with their families. They are living on food that Herod is said to have stored.",
+      "transcriptSha256": "29dc93a79da40b32ed246e1d6627b564c60413df90f3c5cf423b20f063586923",
+      "durationMs": 37625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4593311373080295. SHA-256 c22b20e17f861ced28552627d5fbb130d5fff9b537cd887f45ba4daf5ebc2e64. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-carrying-water-to-an-army.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Roman governor, Silva, arrives with an army and builds a wall right around the foot of the rock. Its purpose is to keep people in. He puts his main camp where the rock almost touches the next hill. There is no spring nearby. Every jar of water and every sack of food has to come across the desert, and Josephus says who carries it: Jews, under orders, and suffering badly. Up on the rock, the people inside have full tanks.",
+      "transcriptSha256": "782541233a74a697fa2fc5caf239c4564db0aeffb6b947394f2f960353b8147e",
+      "durationMs": 34375
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4514139184856123. SHA-256 a9912566117bcad4e36aa521ea791a170e695becb4b4106dec50a48a34d29b62. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-building-a-road-uphill.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Two paths lead up, and neither is any use to an army. On the west side a spur of pale rock reaches part of the way. Silva has his men pile earth and stone on top of it until there is a ramp. Josephus says it stood 200 cubits high, with a stone platform above that. They drag up a tower covered in iron, 60 cubits tall. From the top they shoot at anyone who shows a face on the wall. Then they bring up the ram.",
+      "transcriptSha256": "a5b3000de092c024c09cb14ecf9f4dafb282fb628bf77e4d71a5be324f92f6ab",
+      "durationMs": 35425
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.444568809130482. SHA-256 7b72c7f45c3cfe05d3e65ca6c2c9b0d9f6b81e21bef5d1a71581d01e018c9f10. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-the-wind-turns.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The ram breaks the stone wall. Behind it the defenders have already built another, of timber and packed earth, and it is cleverer. Each blow only packs the earth tighter. So Silva orders his men to throw torches at it. The wood burns well, but a north wind blows the flames back at the Romans, and they fear for their machines. Then the wind turns to the south. Josephus calls it the hand of God. By evening the wall has burned through. The Romans will come in the morning.",
+      "transcriptSha256": "f44820217808ac1ec98898bd385c698ad2b1db969ebf02142ffc0e7ea70b3dbb",
+      "durationMs": 40950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4599097509778343. SHA-256 82e4623c4e9d7c348b942fbd7c02614a91ca17ef76089a5b98044ae56aa986b3. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-ten-lots.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "What follows is Josephus's account of the night. Eleazar tells his people that they should die free. They burn what they own. The men kill their own families. Ten men are chosen by lot to kill the others, and one of the ten to kill the rest and then himself. Josephus counts 960 dead, with the women and children. He was not there. He gives Eleazar long and beautiful speeches, and no one who could have written them down was alive in the morning.",
+      "transcriptSha256": "0d396d3d58783c45fd6a5dca86c31eaf2a1e0d7441d8688ee280d0d6c7098ed5",
+      "durationMs": 39025
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4592580844689451. SHA-256 dd0b8b4502221c62224562f255959431561374121f7315d23993ef91c0f00864. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-two-women-and-five-children.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "In the morning the Romans lay planks across and come in ready to fight. Nobody meets them. There is a fire burning, and silence. They shout. Two women and five children climb out of an underground water channel, and one of the women tells them what happened. Josephus says the Romans did not cheer. Many scholars doubt parts of this story, and the bones found on the rock have not settled it. The survivors are the only witnesses Josephus mentions, and he does not give their names.",
+      "transcriptSha256": "f68e78e8b4f26e383f9564a30da4e6c1dd18c9874e95caca18f9a3eff35832b9",
+      "durationMs": 39625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4518914427548062. SHA-256 5d0dd2a4a280805f79c0dc773bb4f51b161bb351d368ee99fce09b22df4ab6b2. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
   }
 ]
