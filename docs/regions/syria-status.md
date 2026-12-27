@@ -1,6 +1,6 @@
 # Syria — Zenobia of Palmyra, AD 272
 
-**2026-12-27: playable, without narration. The owner has not reviewed it yet.** The owner told Claude to keep building and merging without asking, and to check the work in the morning. Nothing here is accepted for looks, prose or history.
+**2026-12-27: playable, with narration. The owner has not reviewed it yet.** The owner told Claude to keep building and merging without asking, and to check the work in the morning. Nothing here is accepted for looks, prose or history.
 
 ## What is in place
 
@@ -10,7 +10,7 @@
 | Scenery | Six different backdrops at 1600×686, marked as drafts. |
 | Figures | The Gallia infantry, unchanged, in beat three only. |
 | Sound | Italia's wind and the existing cloth cue, unchanged. |
-| Narration | **Not made.** The scene says "Narration pending" and autoplay uses reading time. |
+| Narration | Six recordings in the existing stock voice, 1,243,608 bytes. **Nobody has listened to them yet.** Names may be mispronounced. |
 | Quiz | Five questions, 90 XP. |
 
 ## Sources
@@ -41,6 +41,6 @@ The WebP files are exported at quality 80. Each has a manifest row with its sour
 
 ## Still to do
 
-1. Six narration recordings in the existing voice.
+1. Someone to listen to the six recordings. If the prose changes, that beat must be recorded again.
 2. The owner's verdict on the story, pictures and quiz.
 3. An outside history reader, shared with the other regions under [M11](../m11-launch-scope.md).

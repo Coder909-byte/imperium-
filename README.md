@@ -16,7 +16,7 @@ Rome comes first. The rendering engine takes content as arguments, so another ci
 | Graecia | The fall of Corinth, 146 BC | Six narrated scenes and a quiz |
 | Hispania | The siege of Numantia, 134–133 BC | Six narrated scenes and a quiz |
 | Judaea | Masada, AD 73 or 74 | Six narrated scenes and a quiz |
-| Syria | Zenobia of Palmyra, AD 272 | Six scenes and a quiz; narration not yet recorded |
+| Syria | Zenobia of Palmyra, AD 272 | Six narrated scenes and a quiz |
 | Africa | The trial of Apuleius for magic, c. AD 158 | Six scenes and a quiz; narration not yet recorded |
 | Asia | The riot of the silversmiths at Ephesus, mid-50s AD | Six scenes and a quiz; narration not yet recorded |
 | Germania | Varus and the three legions, AD 9 | Six scenes and a quiz; narration not yet recorded |

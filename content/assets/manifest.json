@@ -4709,5 +4709,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4518914427548062. SHA-256 5d0dd2a4a280805f79c0dc773bb4f51b161bb351d368ee99fce09b22df4ab6b2. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-a-city-that-kept-going.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Palmyra is a city of merchants at an oasis in the Syrian desert. Caravans stop here between the Euphrates and the Mediterranean. Rome has had a bad few decades, with plague, invasions and one emperor after another. Palmyra did some of Rome's fighting in the east, and then stopped handing things back. Queen Zenobia rules with her young son Vaballathus. Zosimus says her people hold Egypt, and Asia Minor as far as Ancyra. A new emperor, Aurelian, wants it all returned.",
+      "transcriptSha256": "5380fbac1c7b7ece0dcc4c9c6cafe3a20d8463aed3c1a5df5d94644175fe0834",
+      "durationMs": 40550
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.460732063353201. SHA-256 57495693c55cf770627879b261da9e3e69ec37852641907600518d7b1bf6436f. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-the-wrong-emperor.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The armies meet near the river Orontes. Palmyra's cavalry wear heavy armour, on man and horse. Aurelian tells his lighter riders to run away, and to keep running until the heavy horses are worn out. Then they turn round. Zenobia's general, Zabdas, reaches Antioch before the news does. He is afraid the city will turn on him. So he finds a man who looks something like Aurelian, dresses him up, and parades him through the streets as a prisoner. It works for one evening. That night Zabdas and the queen leave quietly for Emesa.",
+      "transcriptSha256": "4698cc12416414df6ae59027e4f7fba7a63b1974eaabf54594953cdab7d47795",
+      "durationMs": 44350
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4642779155720789. SHA-256 afa7874b6ce651296f97ac7938be3fae2c532f7b1512aab778d0b1f409188d64. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-clubs-against-iron.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "At Emesa the two sides fight again. This time the Roman cavalry give way, and the Palmyrene riders break their own line chasing them. The Roman infantry turn on the scattered horsemen. Among Aurelian's troops are men from Palestine who have brought clubs. An iron coat stops a blade well enough. It is less help when somebody hits it with a heavy piece of wood. Zosimus says the clubs surprised everyone and did a good deal of the work. Zenobia falls back across the desert to Palmyra.",
+      "transcriptSha256": "c51e449b58573c6f21112bba07a828074d862504afb24441de16fa82c31ed0d9",
+      "durationMs": 40500
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4640599859732062. SHA-256 38e4e33e021d845fc02669a96e60227c732889b3bff6c6f37900c43c95c94ffc. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-an-insult-from-the-wall.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Aurelian surrounds Palmyra. The people inside think an army in the desert will run out of food before they do, and they make jokes about him from the wall. One man is especially rude to the emperor in person. A Persian soldier in the Roman army asks Aurelian whether he would like that man dead. He puts some others in front of him as cover, bends his bow and waits until the man leans out. The arrow brings him down off the wall, in front of the emperor and both armies.",
+      "transcriptSha256": "e7ffb97848d46fd6a81b7f6990ff3d751847efd69008824e42aca509e7332f8c",
+      "durationMs": 37100
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4687880783087444. SHA-256 a79f669b08b38b21a2b1d3fa6038d0b04cd9e8a9b6acc3f7986826f6915e0b6d. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-the-fastest-camel.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "It is Palmyra that runs out of food. Zenobia decides to ask the Persians for help. She gets out of the city on a female camel, a kind Zosimus says is faster than a horse, and rides for the Euphrates. Aurelian sends riders after her. She reaches the river and has already stepped into a boat when they catch her. Zosimus says the emperor was delighted, and then uneasy. He suspected that people in later times would not think much of him for beating a woman.",
+      "transcriptSha256": "4e617933bdc4e9dc045ea9634de5e07df120604b80558b6de84b606b175e5da4",
+      "durationMs": 38000
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.462717116405708. SHA-256 7b51947339027cc1684f844241c71f8e72c17277e275b6015d6c2cde98e62604. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-two-endings-for-a-queen.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Palmyra opens its gates. At her trial Zenobia blames her advisers. One of them, the scholar Longinus, is put to death, and Zosimus says he comforted the people who were crying for him. The city rebels again and Aurelian comes back and destroys it. As for the queen, Zosimus repeats a report that she died on the way to Europe, of illness or because she stopped eating. Another ancient book has her walk through Rome in gold chains, and then live quietly in a country house. That book is famous for making things up.",
+      "transcriptSha256": "e504f127d8fc5a3bb0c0c911163e3c57fb60fd788546177a045b67ffb63e7fa9",
+      "durationMs": 41950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4569542737715635. SHA-256 f69dbbd54d6f12f34eff2161dd6d9d501c56942493176ee64d2bc418909bd604. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
   }
 ]

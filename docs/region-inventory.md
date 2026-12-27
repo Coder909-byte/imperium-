@@ -30,7 +30,7 @@ Era columns describe whether the province can be selected on that historical map
 | raetia | Raetia & Pannonia / Prov. Danuvianae | — | — | yes | — | `/scene/raetia` | Unauthored; Coming soon |
 | sardinia | Sardinia / Sardinia et Corsica | — | yes | yes | — | `/scene/sardinia` | Unauthored; Coming soon |
 | sicilia | Sicilia / Provincia Siciliae | — | yes | yes | — | `/scene/sicilia` | Unauthored; Coming soon |
-| syria | Syria / Provincia Syriae | — | — | yes | yes | `/scene/syria` | Six-beat AD 272 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| syria | Syria / Provincia Syriae | — | — | yes | yes | `/scene/syria` | Six-beat AD 272 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 
 `content/regions/placeholder.json` has five engine-test beats at `/scene/placeholder`; `actor-stress.json` has one performance-test beat at `/scene/actor-stress`. Both have civilisation `Test`, procedural art and no province polygon, so neither appears in the campaign catalog. The existing `?dev=1` placeholder link is still explicitly marked as development access. Germania had no province until 2026-12-27; its outline is a hand-simplified strip along the Rhine for the two provinces made there about AD 85.
 
