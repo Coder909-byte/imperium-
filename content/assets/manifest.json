@@ -5201,5 +5201,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4396499187895415. SHA-256 7d674cd5975e1f1dd64b6d852ac2bfb071dc8c5728a1a2863865e284f01dbe41. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-the-goddess-pays-the-rent.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Ephesus is one of the largest cities in Roman Asia, and it belongs to Artemis. Her temple is famous all over the Greek world. People come to pray, to see it, and to spend money. The city is proud of its title, keeper of her temple. It also keeps a sacred stone that is said to have fallen from the sky. A great many people here earn their living from the goddess, and one trade does especially well. The silversmiths make small silver shrines of Artemis, and visitors buy them.",
+      "transcriptSha256": "c1465b6ee8b5943c516cffb1ebbdcb72fd37fc51275448096e08ed77d195fd75",
+      "durationMs": 39275
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4655223883514434. SHA-256 3bd4b49f8f8a7c4c8cc7fd4f38f81a6f414386a81d1f286488b43e017a3788dc. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-a-meeting-about-business.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "A silversmith called Demetrius calls the trade together. He starts with money. You know, he says, that this work is where our wealth comes from. Then he tells them about Paul, a travelling preacher who has been in the city for some time. Paul says that gods made by hand are not gods. People are believing him, here and nearly everywhere in Asia. Demetrius says the trade will get a bad name. Then he remembers the goddess, and says that her temple may be despised too. The men are furious.",
+      "transcriptSha256": "d048534e6cdca2a5ff5c8bfdf6dad992e31e6d0f59664f1288742ceb0b5a6fc2",
+      "durationMs": 40950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4445960369390691. SHA-256 9ab38f6c4740a0a82bd2fa1904575b2e3009ed252d9680e7095d83016d59c831. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-everyone-runs-the-same-way.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "They go into the street shouting, “Great is Artemis of the Ephesians!” The noise spreads, and soon the whole town is running for the theatre, which is where the citizens hold their meetings. On the way the crowd grabs two of Paul's companions, Gaius and Aristarchus, and drags them along. Paul wants to go in and speak. His friends will not let him. Some important officials of the province, who like him, send a message as well. They beg him to stay out of the theatre.",
+      "transcriptSha256": "70530cab0f9771aa7f8c512c74bb09b610c05b9e93fd83f736047601f89d033e",
+      "durationMs": 36675
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.457462650134296. SHA-256 6cd9a039fa6ffdc7b89959655f68ea3eae7fcefe34e1a10dc2dcfb248e666d6b. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-two-hours.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The theatre can hold at least 24,000 people. Some of them are shouting one thing and some another. Acts says that most of them had no idea why they were there. A man named Alexander is pushed to the front by the city's Jews. He raises his hand for quiet and wants to explain something. Nobody finds out what. The crowd sees that he is Jewish and starts up again, all together this time: “Great is Artemis of the Ephesians!” They keep it up for about two hours.",
+      "transcriptSha256": "ae0fd1b2a12a4748731d367ccd69fec79ea2be9e52e6c069dcf1e6dac9f4f1d0",
+      "durationMs": 38225
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.442632301059427. SHA-256 be71e19310aa56524016b9fc151aecb92b77658801f2ff0e6afe6939d95180fd. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-the-man-who-knew-the-rules.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "At last the town clerk gets them to be quiet. He agrees with them, which helps. Everyone knows about Artemis, he says, so why are you shouting? These two men have robbed no temple and insulted no goddess. If Demetrius has a complaint, there are courts and there are governors. Use them. Then he mentions Rome. The city could be charged with rioting over today, and there is no reason he could give for it. That is a frightening thing to say in a Roman province. He tells them the meeting is over.",
+      "transcriptSha256": "b6a75a85b138055449c7f197e8160918f1ede789bc5200bd152c11f9a555f5bf",
+      "durationMs": 43250
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4514956916857. SHA-256 9d8e28177d1dff90714ced546269a4074f4a246de585314abe7fe3c76a345313. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-everybody-goes-home.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "And they go. In Acts, nobody is killed and nobody is put on trial. Paul says goodbye soon afterwards and leaves for Macedonia. Whether it all happened quite like this is argued over. Acts is the only account, and it was written by someone on Paul's side. But the author knew the city. The theatre, the clerk, the silversmiths and the title of temple keeper are all known from other evidence. We do not know what became of Demetrius. The shrines were still small enough to carry home.",
+      "transcriptSha256": "c3824cd61a2ea760e6fdbd20ae98ab610d4e73559eead2224bc469e6ea6c2a52",
+      "durationMs": 41400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4517747923473656. SHA-256 dc381f5272d9682349b1a57afe2653bc886be319dfd92e6d757f5107d1038184. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
   }
 ]

@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_the_goddess_pays_the_rent": "asia/audio/narration-the-goddess-pays-the-rent.mp3",
+      "narration_a_meeting_about_business": "asia/audio/narration-a-meeting-about-business.mp3",
+      "narration_everyone_runs_the_same_way": "asia/audio/narration-everyone-runs-the-same-way.mp3",
+      "narration_two_hours": "asia/audio/narration-two-hours.mp3",
+      "narration_the_man_who_knew_the_rules": "asia/audio/narration-the-man-who-knew-the-rules.mp3",
+      "narration_everybody_goes_home": "asia/audio/narration-everybody-goes-home.mp3"
     },
     "planes": [
       {
@@ -120,6 +126,11 @@
       ],
       "audio": {
         "bedIntensity": 0.18,
+        "narration": {
+          "asset": "narration_the_goddess_pays_the_rent",
+          "durationMs": 39275,
+          "transcriptSha256": "c1465b6ee8b5943c516cffb1ebbdcb72fd37fc51275448096e08ed77d195fd75"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -163,6 +174,11 @@
       ],
       "audio": {
         "bedIntensity": 0.24,
+        "narration": {
+          "asset": "narration_a_meeting_about_business",
+          "durationMs": 40950,
+          "transcriptSha256": "d048534e6cdca2a5ff5c8bfdf6dad992e31e6d0f59664f1288742ceb0b5a6fc2"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -206,6 +222,11 @@
       ],
       "audio": {
         "bedIntensity": 0.4,
+        "narration": {
+          "asset": "narration_everyone_runs_the_same_way",
+          "durationMs": 36675,
+          "transcriptSha256": "70530cab0f9771aa7f8c512c74bb09b610c05b9e93fd83f736047601f89d033e"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -249,6 +270,11 @@
       ],
       "audio": {
         "bedIntensity": 0.5,
+        "narration": {
+          "asset": "narration_two_hours",
+          "durationMs": 38225,
+          "transcriptSha256": "ae0fd1b2a12a4748731d367ccd69fec79ea2be9e52e6c069dcf1e6dac9f4f1d0"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -292,6 +318,11 @@
       ],
       "audio": {
         "bedIntensity": 0.26,
+        "narration": {
+          "asset": "narration_the_man_who_knew_the_rules",
+          "durationMs": 43250,
+          "transcriptSha256": "b6a75a85b138055449c7f197e8160918f1ede789bc5200bd152c11f9a555f5bf"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -339,6 +370,11 @@
       ],
       "audio": {
         "bedIntensity": 0.12,
+        "narration": {
+          "asset": "narration_everybody_goes_home",
+          "durationMs": 41400,
+          "transcriptSha256": "c3824cd61a2ea760e6fdbd20ae98ab610d4e73559eead2224bc469e6ea6c2a52"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

@@ -1,0 +1,257 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "the-goddess-pays-the-rent",
+      "transcript": "Ephesus is one of the largest cities in Roman Asia, and it belongs to Artemis. Her temple is famous all over the Greek world. People come to pray, to see it, and to spend money. The city is proud of its title, keeper of her temple. It also keeps a sacred stone that is said to have fallen from the sky. A great many people here earn their living from the goddess, and one trade does especially well. The silversmiths make small silver shrines of Artemis, and visitors buy them.",
+      "transcriptSha256": "c1465b6ee8b5943c516cffb1ebbdcb72fd37fc51275448096e08ed77d195fd75",
+      "durationMs": 39275,
+      "chunks": [
+        {
+          "text": "Ephesus is one of the largest cities in Roman Asia, and it belongs to Artemis.",
+          "tokens": 86
+        },
+        {
+          "text": "Her temple is famous all over the Greek world.",
+          "tokens": 53
+        },
+        {
+          "text": "People come to pray, to see it, and to spend money.",
+          "tokens": 57
+        },
+        {
+          "text": "The city is proud of its title, keeper of her temple.",
+          "tokens": 60
+        },
+        {
+          "text": "It also keeps a sacred stone that is said to have fallen from the sky.",
+          "tokens": 78
+        },
+        {
+          "text": "A great many people here earn their living from the goddess, and one trade does especially well.",
+          "tokens": 98
+        },
+        {
+          "text": "The silversmiths make small silver shrines of Artemis, and visitors buy them.",
+          "tokens": 83
+        }
+      ],
+      "wavSha256": "7b2442796cbf9f3f6dc5b43d634dfb4a7fd0955e95fc4960ac408aff7551ea70"
+    },
+    {
+      "id": "a-meeting-about-business",
+      "transcript": "A silversmith called Demetrius calls the trade together. He starts with money. You know, he says, that this work is where our wealth comes from. Then he tells them about Paul, a travelling preacher who has been in the city for some time. Paul says that gods made by hand are not gods. People are believing him, here and nearly everywhere in Asia. Demetrius says the trade will get a bad name. Then he remembers the goddess, and says that her temple may be despised too. The men are furious.",
+      "transcriptSha256": "d048534e6cdca2a5ff5c8bfdf6dad992e31e6d0f59664f1288742ceb0b5a6fc2",
+      "durationMs": 40950,
+      "chunks": [
+        {
+          "text": "A silversmith called Demetrius calls the trade together.",
+          "tokens": 59
+        },
+        {
+          "text": "He starts with money.",
+          "tokens": 24
+        },
+        {
+          "text": "You know, he says, that this work is where our wealth comes from.",
+          "tokens": 67
+        },
+        {
+          "text": "Then he tells them about Paul, a travelling preacher who has been in the city for some time.",
+          "tokens": 97
+        },
+        {
+          "text": "Paul says that gods made by hand are not gods.",
+          "tokens": 53
+        },
+        {
+          "text": "People are believing him, here and nearly everywhere in Asia.",
+          "tokens": 66
+        },
+        {
+          "text": "Demetrius says the trade will get a bad name.",
+          "tokens": 49
+        },
+        {
+          "text": "Then he remembers the goddess, and says that her temple may be despised too.",
+          "tokens": 81
+        },
+        {
+          "text": "The men are furious.",
+          "tokens": 23
+        }
+      ],
+      "wavSha256": "221d2be9c711e5d23531232d43362b764b89a360509f3e04e436f146889a95d3"
+    },
+    {
+      "id": "everyone-runs-the-same-way",
+      "transcript": "They go into the street shouting, “Great is Artemis of the Ephesians!” The noise spreads, and soon the whole town is running for the theatre, which is where the citizens hold their meetings. On the way the crowd grabs two of Paul's companions, Gaius and Aristarchus, and drags them along. Paul wants to go in and speak. His friends will not let him. Some important officials of the province, who like him, send a message as well. They beg him to stay out of the theatre.",
+      "transcriptSha256": "70530cab0f9771aa7f8c512c74bb09b610c05b9e93fd83f736047601f89d033e",
+      "durationMs": 36675,
+      "chunks": [
+        {
+          "text": "They go into the street shouting, “Great is Artemis of the Ephesians!” The noise spreads, and soon the whole town is running for the theatre, which is where the citizens hold their meetings.",
+          "tokens": 189
+        },
+        {
+          "text": "On the way the crowd grabs two of Paul's companions, Gaius and Aristarchus, and drags them along.",
+          "tokens": 105
+        },
+        {
+          "text": "Paul wants to go in and speak.",
+          "tokens": 37
+        },
+        {
+          "text": "His friends will not let him.",
+          "tokens": 33
+        },
+        {
+          "text": "Some important officials of the province, who like him, send a message as well.",
+          "tokens": 83
+        },
+        {
+          "text": "They beg him to stay out of the theatre.",
+          "tokens": 42
+        }
+      ],
+      "wavSha256": "0c63c607913f1658240fc1d62e7aabf5672a6dababe6634f7c81f070382b4f52"
+    },
+    {
+      "id": "two-hours",
+      "transcript": "The theatre can hold at least 24,000 people. Some of them are shouting one thing and some another. Acts says that most of them had no idea why they were there. A man named Alexander is pushed to the front by the city's Jews. He raises his hand for quiet and wants to explain something. Nobody finds out what. The crowd sees that he is Jewish and starts up again, all together this time: “Great is Artemis of the Ephesians!” They keep it up for about two hours.",
+      "transcriptSha256": "ae0fd1b2a12a4748731d367ccd69fec79ea2be9e52e6c069dcf1e6dac9f4f1d0",
+      "durationMs": 38225,
+      "chunks": [
+        {
+          "text": "The theatre can hold at least 24,000 people.",
+          "tokens": 63
+        },
+        {
+          "text": "Some of them are shouting one thing and some another.",
+          "tokens": 52
+        },
+        {
+          "text": "Acts says that most of them had no idea why they were there.",
+          "tokens": 66
+        },
+        {
+          "text": "A man named Alexander is pushed to the front by the city's Jews.",
+          "tokens": 72
+        },
+        {
+          "text": "He raises his hand for quiet and wants to explain something.",
+          "tokens": 68
+        },
+        {
+          "text": "Nobody finds out what.",
+          "tokens": 29
+        },
+        {
+          "text": "The crowd sees that he is Jewish and starts up again, all together this time: “Great is Artemis of the Ephesians!” They keep it up for about two hours.",
+          "tokens": 163
+        }
+      ],
+      "wavSha256": "743ae648397566b997b5f34cd26212a655cd25c7499472c2afbc00b5a91d4c0d"
+    },
+    {
+      "id": "the-man-who-knew-the-rules",
+      "transcript": "At last the town clerk gets them to be quiet. He agrees with them, which helps. Everyone knows about Artemis, he says, so why are you shouting? These two men have robbed no temple and insulted no goddess. If Demetrius has a complaint, there are courts and there are governors. Use them. Then he mentions Rome. The city could be charged with rioting over today, and there is no reason he could give for it. That is a frightening thing to say in a Roman province. He tells them the meeting is over.",
+      "transcriptSha256": "b6a75a85b138055449c7f197e8160918f1ede789bc5200bd152c11f9a555f5bf",
+      "durationMs": 43250,
+      "chunks": [
+        {
+          "text": "At last the town clerk gets them to be quiet.",
+          "tokens": 51
+        },
+        {
+          "text": "He agrees with them, which helps.",
+          "tokens": 37
+        },
+        {
+          "text": "Everyone knows about Artemis, he says, so why are you shouting?",
+          "tokens": 71
+        },
+        {
+          "text": "These two men have robbed no temple and insulted no goddess.",
+          "tokens": 66
+        },
+        {
+          "text": "If Demetrius has a complaint, there are courts and there are governors.",
+          "tokens": 70
+        },
+        {
+          "text": "Use them.",
+          "tokens": 13
+        },
+        {
+          "text": "Then he mentions Rome.",
+          "tokens": 26
+        },
+        {
+          "text": "The city could be charged with rioting over today, and there is no reason he could give for it.",
+          "tokens": 101
+        },
+        {
+          "text": "That is a frightening thing to say in a Roman province.",
+          "tokens": 57
+        },
+        {
+          "text": "He tells them the meeting is over.",
+          "tokens": 37
+        }
+      ],
+      "wavSha256": "dc510d1f67902cc5df0654ee1022e3aca4b3787942004cd7926c172eba8f8137"
+    },
+    {
+      "id": "everybody-goes-home",
+      "transcript": "And they go. In Acts, nobody is killed and nobody is put on trial. Paul says goodbye soon afterwards and leaves for Macedonia. Whether it all happened quite like this is argued over. Acts is the only account, and it was written by someone on Paul's side. But the author knew the city. The theatre, the clerk, the silversmiths and the title of temple keeper are all known from other evidence. We do not know what became of Demetrius. The shrines were still small enough to carry home.",
+      "transcriptSha256": "c3824cd61a2ea760e6fdbd20ae98ab610d4e73559eead2224bc469e6ea6c2a52",
+      "durationMs": 41400,
+      "chunks": [
+        {
+          "text": "And they go.",
+          "tokens": 15
+        },
+        {
+          "text": "In Acts, nobody is killed and nobody is put on trial.",
+          "tokens": 63
+        },
+        {
+          "text": "Paul says goodbye soon afterwards and leaves for Macedonia.",
+          "tokens": 65
+        },
+        {
+          "text": "Whether it all happened quite like this is argued over.",
+          "tokens": 60
+        },
+        {
+          "text": "Acts is the only account, and it was written by someone on Paul's side.",
+          "tokens": 77
+        },
+        {
+          "text": "But the author knew the city.",
+          "tokens": 31
+        },
+        {
+          "text": "The theatre, the clerk, the silversmiths and the title of temple keeper are all known from other evidence.",
+          "tokens": 109
+        },
+        {
+          "text": "We do not know what became of Demetrius.",
+          "tokens": 45
+        },
+        {
+          "text": "The shrines were still small enough to carry home.",
+          "tokens": 51
+        }
+      ],
+      "wavSha256": "812a5ca51f33f71b110a53a51ec36f4897405fc685e63816469fb84384903196"
+    }
+  ]
+}
