@@ -8,18 +8,18 @@ Rome comes first. The rendering engine takes content as arguments, so another ci
 
 | Region | Episode | Contents |
 |---|---|---|
-| Gallia | The siege of Alesia, 52 BC | Six narrated scenes and a quiz |
-| Italia | The Rubicon crisis, January 49 BC | Six narrated scenes and a quiz |
-| Britannia | The revolt of Boudica, AD 60–61 | Six narrated scenes and a quiz |
-| Aegyptus | The last queen of Egypt, 30 BC | Six narrated scenes and a quiz |
-| Dacia | Trajan and the last king of Dacia, AD 101–106 | Six narrated scenes and a quiz |
-| Graecia | The fall of Corinth, 146 BC | Six narrated scenes and a quiz |
-| Hispania | The siege of Numantia, 134–133 BC | Six narrated scenes and a quiz |
-| Judaea | Masada, AD 73 or 74 | Six narrated scenes and a quiz |
-| Syria | Zenobia of Palmyra, AD 272 | Six narrated scenes and a quiz |
-| Africa | The trial of Apuleius for magic, c. AD 158 | Six narrated scenes and a quiz |
-| Asia | The riot of the silversmiths at Ephesus, mid-50s AD | Six narrated scenes and a quiz |
-| Germania | Varus and the three legions, AD 9 | Six narrated scenes and a quiz |
+| Gallia | The siege of Alesia, 52 BC | Six narrated, moving scenes to explore, and a quiz |
+| Italia | The Rubicon crisis, January 49 BC | Six narrated, moving scenes to explore, and a quiz |
+| Britannia | The revolt of Boudica, AD 60–61 | Six narrated, moving scenes to explore, and a quiz |
+| Aegyptus | The last queen of Egypt, 30 BC | Six narrated, moving scenes to explore, and a quiz |
+| Dacia | Trajan and the last king of Dacia, AD 101–106 | Six narrated, moving scenes to explore, and a quiz |
+| Graecia | The fall of Corinth, 146 BC | Six narrated, moving scenes to explore, and a quiz |
+| Hispania | The siege of Numantia, 134–133 BC | Six narrated, moving scenes to explore, and a quiz |
+| Judaea | Masada, AD 73 or 74 | Six narrated, moving scenes to explore, and a quiz |
+| Syria | Zenobia of Palmyra, AD 272 | Six narrated, moving scenes to explore, and a quiz |
+| Africa | The trial of Apuleius for magic, c. AD 158 | Six narrated, moving scenes to explore, and a quiz |
+| Asia | The riot of the silversmiths at Ephesus, mid-50s AD | Six narrated, moving scenes to explore, and a quiz |
+| Germania | Varus and the three legions, AD 9 | Six narrated, moving scenes to explore, and a quiz |
 
 The other 13 provinces are on the map and marked as coming soon. No account is needed for the atlas, the scenes or the quizzes. Signing in saves XP, rank, streak and history.
 

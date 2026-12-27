@@ -46,3 +46,7 @@ Use the existing [M9 testing guide](../m9-testing.md), `assertIsolatedTestDataba
 Before this production approval, the prose/layout stage recorded **334 tests / 46 files**, typecheck/lint/40-file validation/build, 23 scoped development checks and a final four-check production Italia rerun. It inspected 25 temporary-layout captures in four modes, measured 144,602 atlas gzip bytes and scanned 51 browser chunks. Those results are preserved in [stage-one checks](../reviews/italia-stage-one-checks.json), [earlier browser run](../reviews/italia-production-browser-tests.json) and [draft rendering](../reviews/italia-draft-rendering.json). They were not final-art/audio/quiz acceptance and are not added to fresh production counts.
 
 No commit, push, deploy, shared database mutation, Gallia cosmetic work or M11 launch work performed. The owner’s subsequent review described the rest as good and requested specific Ariminum overlap, cloned Rome figures and repeated-setting corrections. Those are addressed in [the visual revision](italia-visual-revision.md); new replacement artwork awaits the owner’s review, while external checks remain open.
+
+## Movement and interaction — 2026-12-27
+
+The owner asked for better animation and more interaction in every region. The scenes now have moving pictures and figures, 12 points to look closer at, and an unscored question in beat three ([ADR 023](../adr/023-living-scenes.md)). The approved prose, citations, quiz and recordings are unchanged. The new parts are drafts and the owner has not reviewed them.

@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 
 // All POSTs below are intercepted; this suite never creates shared DB data.
 test("landing has honest availability, public CTAs and no scene runtime", async ({ page }) => {

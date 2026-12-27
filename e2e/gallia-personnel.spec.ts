@@ -1,4 +1,9 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
+import { loadRegionContent } from "../app/scene/[regionId]/loadContent";
+
+// One prepared sheet per soldier and movement, however many beats use it.
+const sheets = new Set((loadRegionContent("gallia")?.beats ?? []).flatMap(beat => beat.actors)
+  .filter(actor => actor.count > 1 && !actor.rig.startsWith("townsman")).map(actor => `${actor.rig}:${actor.clip}`));
 
 declare global {
   interface Window { __paintedCrowds: { sources: string[]; colours: number }[] }
@@ -37,7 +42,7 @@ test("both armies use coloured rig-derived instanced crowds without repeating te
   await expect(player).toHaveAttribute("data-active-actors", /gaul_warrior:march:20/);
   await expect.poll(() => loaded.size).toBe(18);
   const probes = await page.evaluate(() => window.__paintedCrowds);
-  expect(probes).toHaveLength(4); // Roman march + brace, two Gallic marches.
+  expect(probes).toHaveLength(sheets.size);
   for (const probe of probes) {
     expect(probe.sources).toHaveLength(24); // Six painted parts × four poses.
     expect(probe.colours).toBeGreaterThan(100);

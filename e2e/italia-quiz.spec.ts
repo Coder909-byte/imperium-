@@ -1,4 +1,4 @@
-import { expect, test, type APIRequestContext } from "@playwright/test";
+import { expect, test, type APIRequestContext } from "./direct-visit";
 import { readQuestionBank } from "../lib/quiz/bank";
 import { LocalProgress, QuizView } from "../lib/quiz/contracts";
 import { headers, signup, startQuiz as startGallia, complete as completeGallia } from "./quiz-helpers";

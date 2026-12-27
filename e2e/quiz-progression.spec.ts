@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./direct-visit";
 import postgres from "postgres";
 import { assertIsolatedTestDatabase } from "../lib/testDatabase";
 import { loadRegionContent } from "../app/scene/[regionId]/loadContent";

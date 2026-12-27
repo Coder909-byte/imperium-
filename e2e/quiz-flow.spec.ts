@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./direct-visit";
 import { bank, headers, startQuiz, answer } from "./quiz-helpers";
 
 test("Gallia scene → keyboard-friendly quiz → explanations, results and retry", async ({ page }) => {

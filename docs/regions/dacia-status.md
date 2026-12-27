@@ -8,8 +8,9 @@
 |---|---|
 | Story | Six beats, 428–470 characters each, with linked sources and a "Reading the scene" note on every beat. |
 | Scenery | Six different backdrops at 1600×686, marked as drafts. |
-| Figures | The Gallia infantry, unchanged, in beats two and three. Decebalus and Trajan are not shown. |
-| Sound | Italia's wind and the existing cloth cue, unchanged. |
+| Figures | Decebalus and Trajan are not shown. The Gallia infantry walks in beats one, two, three, five and six. Townspeople drawn for the project appear in beats one, three, four and six. |
+| Movement and things to do | 2026-12-27, not reviewed by the owner: moving pictures and figures, 12 points to look closer at, and an unscored question in beat four ([ADR 023](../adr/023-living-scenes.md)). |
+| Sound | Italia's wind and the existing cloth cue, unchanged. Calculated background loops: march, fire, night, river. |
 | Narration | Six recordings in the existing stock voice, 1,214,880 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. |
 

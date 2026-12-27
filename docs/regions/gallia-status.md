@@ -35,3 +35,7 @@ These are honestly recorded limitations of the accepted composition, not a new r
 - **Local implementation:** [M8 handoff](../m8-gallia-handoff.md), [visual](../m8-visual-review.md), [personnel](../m8-personnel-review.md), [performance](../m8-performance-review.md), [narration](../m8-narration-review.md), [M9 quiz](../m9-quiz-review.md) and [M10 audit](../m10-audio-review.md), with their dated raw reports.
 - **Owner acceptance:** current Gallia visuals and narration, working quiz, redesigned shell and realistic relief atlas UI. Do not keep asking for approval of these same current experiences.
 - **Cross-cutting unverified launch evidence:** actual Android/Pixel-class and Safari/iOS unlock/playback/foreground/background behavior, mobile networking/GPU timing, launch-wide accessibility/Lighthouse and real-provider/approved-environment verification live in [M11](../m11-launch-scope.md). Successful local playback does not independently transcribe the recording or certify historical pronunciation; no such check is claimed. Owner narration acceptance is recorded, not left pending as a taste gate.
+
+## Movement and interaction — 2026-12-27
+
+The owner asked for better animation and more interaction in every region. The scenes now have moving pictures and figures, 10 points to look closer at, and an unscored question in beat three ([ADR 023](../adr/023-living-scenes.md)). The approved prose, citations, quiz and recordings are unchanged. The new parts are drafts and the owner has not reviewed them.

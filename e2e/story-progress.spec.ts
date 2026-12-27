@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page } from "./direct-visit";
 
 const player = (page: Page) => page.getByTestId("scene-player");
 const next = (page: Page) => page.getByRole("button", { name: "Next beat" });

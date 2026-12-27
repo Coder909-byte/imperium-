@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 
 // M4 — scene engine core. content/regions/placeholder.json (5 beats,
 // varying camera moves/visibleLayers/body lengths) exercises the
@@ -49,8 +49,8 @@ test.describe("scene player — beat playback", () => {
     // real end-to-end wiring to fire once, so the timeout is that beat's
     // real dwell plus a generous margin, not a tight bound.
     await page.getByRole("tab", { name: /Go to beat 4:/ }).click();
-    await page.getByRole("button", { name: "▶ Autoplay" }).click();
-    await expect(page.getByRole("button", { name: "⏸ Autoplay" })).toBeVisible();
+    await page.getByRole("button", { name: "▶ Play", exact: true }).click();
+    await expect(page.getByRole("button", { name: "❚❚ Pause", exact: true })).toBeVisible();
 
     await expect(page.getByText("Day 5", { exact: true })).toBeVisible({ timeout: 17000 });
   });

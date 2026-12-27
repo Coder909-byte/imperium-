@@ -8,8 +8,9 @@
 |---|---|
 | Story | Six beats, 443–517 characters each, with linked sources. Every beat has a "Reading the scene" note. |
 | Scenery | Six different backdrops at 1600×686, marked as drafts. |
-| Figures | The unnamed civic pair made for Italia and the Gallia infantry, unchanged, in beat five only. |
-| Sound | Italia's wind and the existing cloth cue, unchanged. |
+| Figures | The unnamed civic pair made for Italia, in beat five. The Gallia infantry walks in beat five. Townspeople drawn for the project appear in beats four and five. |
+| Movement and things to do | 2026-12-27, not reviewed by the owner: moving pictures and figures, 12 points to look closer at, and an unscored question in beat five ([ADR 023](../adr/023-living-scenes.md)). |
+| Sound | Italia's wind and the existing cloth cue, unchanged. Calculated background loops: sea, night, crowd. |
 | Narration | Six recordings in the existing stock voice, 1,263,936 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. |
 | Size | 0.60 MB of the 2.5 MiB limit. |
