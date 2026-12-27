@@ -10,7 +10,7 @@
 | Scenery | Six different backdrops at 1600×686, marked as drafts so the "Artwork in progress" badge stays visible. |
 | Figures | A new Boudica seen from behind, after Dio 62.2. Roman and British soldiers reuse the Gallia figures. |
 | Sound | Italia's wind and the existing cloth cue, unchanged. |
-| Narration | Six recordings in the existing stock voice, 1,312,296 bytes. **Nobody has listened to them yet.** Names may be mispronounced. |
+| Narration | Six recordings in the existing stock voice, 1,312,296 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. See [Aegyptus](aegyptus-status.md) for the current campaign total. |
 | Size | 0.75 MB of the 2.5 MiB limit, which leaves room for six recordings. |
 

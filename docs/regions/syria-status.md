@@ -10,7 +10,7 @@
 | Scenery | Six different backdrops at 1600×686, marked as drafts. |
 | Figures | The Gallia infantry, unchanged, in beat three only. |
 | Sound | Italia's wind and the existing cloth cue, unchanged. |
-| Narration | Six recordings in the existing stock voice, 1,243,608 bytes. **Nobody has listened to them yet.** Names may be mispronounced. |
+| Narration | Six recordings in the existing stock voice, 1,243,608 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. |
 
 ## Sources

@@ -10,7 +10,7 @@
 | Scenery | Six different backdrops at 1600×686, marked as drafts. |
 | Figures | No rigs. The crowds and the clerk are painted into the pictures and do not move. |
 | Sound | Italia's wind and the existing cloth cue, unchanged. |
-| Narration | Six recordings in the existing stock voice, 1,220,592 bytes. **Nobody has listened to them yet.** Names may be mispronounced. |
+| Narration | Six recordings in the existing stock voice, 1,220,592 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. |
 
 ## Sources
