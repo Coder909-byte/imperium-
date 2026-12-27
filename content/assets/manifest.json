@@ -3479,5 +3479,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4558215473763463. SHA-256 f24b54165ce3cd90f72510968b5f4555271fac52256692bad2a3c2a9cfe68bff. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-a-tomb-full-of-treasure.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The sea battle at Actium is lost, and the war has followed Antony and Cleopatra home to Alexandria. Octavian, whom Plutarch calls Caesar, is marching on the city from the east. Cleopatra has built herself a tomb beside the temple of Isis. She moves her treasure into it and packs the space around it with torch-wood and tow. The meaning is plain: press me, and it burns. So Octavian keeps writing to her kindly. Dio says he wants the money, and he wants the queen alive to walk in his triumph.",
+      "transcriptSha256": "c17114128cf14422c5a03f5ebffc51d736f747bbc56b1f3bf99915e4a3f88f10",
+      "durationMs": 40500
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4439563374844768. SHA-256 0e234a96eaa984fcf0cba69dc7197027a714f42f7c29b43b59093fe98c5fb22b. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-one-good-day-one-bad-night.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Antony rides out and beats Octavian's cavalry near the hippodrome. He comes back to the palace still in his armour, kisses Cleopatra and presents his bravest soldier to her. She rewards the man. That night he deserts to Octavian. At supper Antony tells the slaves to pour generously, since tomorrow they may be serving someone else. Around midnight, Plutarch writes, people hear music and shouting pass through the city and out by the gate that faces the enemy. Some say it is Antony's own god, Dionysus, leaving him.",
+      "transcriptSha256": "a79efd03c18ddd0763bd21521da1a12159a327da3a73b5aad28b59e0609ad65d",
+      "durationMs": 41775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4584128188188965. SHA-256 9ef0583d085d189604aa346c557242a19889f22a3a0c9330cfc359d2c78f0553. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-the-oars-go-up.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "At daybreak Antony stands on high ground and watches his ships row out to meet the enemy. They come close. Then his crews lift their oars in salute. Octavian's crews salute them back, and the two fleets become one and turn towards the city. His cavalry deserts as he watches. His infantry fights and loses. Antony goes back into Alexandria shouting that Cleopatra has betrayed him. Dio says she had. Plutarch only says that Antony believed it.",
+      "transcriptSha256": "50a283c44bc65bb8e873275e8f9eb74dc60ad290562f506ea206a835612ed248",
+      "durationMs": 40550
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4522431513846383. SHA-256 46b75ead09fad6747d4de02a0cc9b9aae3b0ed1c0daa13fa9e69261383a27619. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-the-high-window.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Cleopatra shuts herself in the tomb and sends word that she is dead. Antony believes the message. He asks his slave Eros to kill him, as Eros once promised. Eros draws the sword, turns away and kills himself. Antony stabs himself in the belly and does it badly. Then a second message comes: she is alive. The tomb doors are sealed, so he is tied to ropes, and Cleopatra and two women haul him up to a window while people watch from below. He dies inside, with her.",
+      "transcriptSha256": "a7382735069aced23077dca60cdc9b70a50772ce07db62a1175da7d0bd8dc41c",
+      "durationMs": 40100
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4494579321188417. SHA-256 02118829ac06f12a657b289ef9bd459df7fa562c2074ba80fdf0f825b73d2248. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-one-caesar-too-many.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Octavian walks into Alexandria talking with Areius, a philosopher. In the gymnasium the people throw themselves down in front of him. He tells them, in Greek, that the city is forgiven: for Alexander who founded it, for its beauty, and to please his friend Areius. He goes to see Alexander's body. Then there is Caesarion, Cleopatra's son, said to be Julius Caesar's. Areius remarks that it is not good to have too many Caesars. The boy is lured back from the road to India and killed.",
+      "transcriptSha256": "beefe4e80d335c2a9d98933282daf1c9efaf21e9d468485c225f9818bc020208",
+      "durationMs": 40400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4536804950449969. SHA-256 9d68c6613789b021c933e5771f7e2da8f9d9c2d8ecb50592ed27e0c5f6508946. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-the-truth-no-one-knows.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Cleopatra visits Antony's grave, bathes and dines. A countryman brings a basket of figs, and the guards let him in. She sends Octavian a sealed letter asking to be buried beside Antony. By the time his men break in she is dead on a golden couch, with her women Iras and Charmion dying beside her. A snake in the figs, people said, or poison in a hollow comb. Plutarch says no one knows. Octavian grants the burial. Egypt becomes a Roman possession, closed to senators without his permission.",
+      "transcriptSha256": "48954cb5bd602bdf33ac2d1ad0b96fdf3cb15b26fcc59db97c7707bd109e700c",
+      "durationMs": 42675
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4653338751354619. SHA-256 8da502c05cb0876c0fd4b07afed1b92b60ee5fa441525309eb06af075a0c32a6. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
   }
 ]

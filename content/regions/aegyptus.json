@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_a_tomb_full_of_treasure": "aegyptus/audio/narration-a-tomb-full-of-treasure.mp3",
+      "narration_one_good_day_one_bad_night": "aegyptus/audio/narration-one-good-day-one-bad-night.mp3",
+      "narration_the_oars_go_up": "aegyptus/audio/narration-the-oars-go-up.mp3",
+      "narration_the_high_window": "aegyptus/audio/narration-the-high-window.mp3",
+      "narration_one_caesar_too_many": "aegyptus/audio/narration-one-caesar-too-many.mp3",
+      "narration_the_truth_no_one_knows": "aegyptus/audio/narration-the-truth-no-one-knows.mp3"
     },
     "planes": [
       {
@@ -116,6 +122,11 @@
       ],
       "audio": {
         "bedIntensity": 0.2,
+        "narration": {
+          "asset": "narration_a_tomb_full_of_treasure",
+          "durationMs": 40500,
+          "transcriptSha256": "c17114128cf14422c5a03f5ebffc51d736f747bbc56b1f3bf99915e4a3f88f10"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -159,6 +170,11 @@
       ],
       "audio": {
         "bedIntensity": 0.3,
+        "narration": {
+          "asset": "narration_one_good_day_one_bad_night",
+          "durationMs": 41775,
+          "transcriptSha256": "a79efd03c18ddd0763bd21521da1a12159a327da3a73b5aad28b59e0609ad65d"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -202,6 +218,11 @@
       ],
       "audio": {
         "bedIntensity": 0.42,
+        "narration": {
+          "asset": "narration_the_oars_go_up",
+          "durationMs": 40550,
+          "transcriptSha256": "50a283c44bc65bb8e873275e8f9eb74dc60ad290562f506ea206a835612ed248"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -249,6 +270,11 @@
       ],
       "audio": {
         "bedIntensity": 0.24,
+        "narration": {
+          "asset": "narration_the_high_window",
+          "durationMs": 40100,
+          "transcriptSha256": "a7382735069aced23077dca60cdc9b70a50772ce07db62a1175da7d0bd8dc41c"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -341,6 +367,11 @@
       ],
       "audio": {
         "bedIntensity": 0.22,
+        "narration": {
+          "asset": "narration_one_caesar_too_many",
+          "durationMs": 40400,
+          "transcriptSha256": "beefe4e80d335c2a9d98933282daf1c9efaf21e9d468485c225f9818bc020208"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -392,6 +423,11 @@
       ],
       "audio": {
         "bedIntensity": 0.18,
+        "narration": {
+          "asset": "narration_the_truth_no_one_knows",
+          "durationMs": 42675,
+          "transcriptSha256": "48954cb5bd602bdf33ac2d1ad0b96fdf3cb15b26fcc59db97c7707bd109e700c"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

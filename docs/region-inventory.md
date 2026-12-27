@@ -6,7 +6,7 @@ Era columns describe whether the province can be selected on that historical map
 
 | Region ID | Province / Latin label | 350 BC | 200 BC | 117 AD | 486 AD | Route | Authored content / asset readiness |
 |---|---|---|---|---|---|---|---|
-| aegyptus | Aegyptus / Aegyptus | — | — | yes | yes | `/scene/aegyptus` | Six-beat 30 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| aegyptus | Aegyptus / Aegyptus | — | — | yes | yes | `/scene/aegyptus` | Six-beat 30 BC episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | africa_prov | Africa / Africa Proconsularis | — | — | yes | — | `/scene/africa_prov` | Six-beat c. AD 158 episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | anatolia | Cappadocia & Pontus / Cappadocia et Pontus | — | — | yes | yes | `/scene/anatolia` | Unauthored; Coming soon |
 | armenia | Armenia / Armenia | — | — | yes | — | `/scene/armenia` | Unauthored; Coming soon |
