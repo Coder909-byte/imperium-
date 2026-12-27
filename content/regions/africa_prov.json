@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_the_lodger": "africa_prov/audio/narration-the-lodger.mp3",
+      "narration_charged_with_toothpaste": "africa_prov/audio/narration-charged-with-toothpaste.mp3",
+      "narration_suspicious_fish": "africa_prov/audio/narration-suspicious-fish.mp3",
+      "narration_the_skeleton": "africa_prov/audio/narration-the-skeleton.mp3",
+      "narration_one_line_of_a_letter": "africa_prov/audio/narration-one-line-of-a-letter.mp3",
+      "narration_follow_the_money": "africa_prov/audio/narration-follow-the-money.mp3"
     },
     "planes": [
       {
@@ -116,6 +122,11 @@
       ],
       "audio": {
         "bedIntensity": 0.16,
+        "narration": {
+          "asset": "narration_the_lodger",
+          "durationMs": 41300,
+          "transcriptSha256": "5e95de98400e6558313285771e4c60a852a0ba7a836e25892db6d6850481ede9"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -159,6 +170,11 @@
       ],
       "audio": {
         "bedIntensity": 0.24,
+        "narration": {
+          "asset": "narration_charged_with_toothpaste",
+          "durationMs": 46925,
+          "transcriptSha256": "0d865da616e132d2cef5176e707abe97497c6f0dc8666c78dd914e7225b2fec5"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -198,6 +214,11 @@
       ],
       "audio": {
         "bedIntensity": 0.2,
+        "narration": {
+          "asset": "narration_suspicious_fish",
+          "durationMs": 36875,
+          "transcriptSha256": "fd2ad8140fe864e68f8c951189c60f662b618b446ab91d7a74340d1c87eed126"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -237,6 +258,11 @@
       ],
       "audio": {
         "bedIntensity": 0.22,
+        "narration": {
+          "asset": "narration_the_skeleton",
+          "durationMs": 44175,
+          "transcriptSha256": "d4a9c0843ea83efe7782aab46a5c186cf919c9692d87c511f18d59e0c46399e3"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -276,6 +302,11 @@
       ],
       "audio": {
         "bedIntensity": 0.28,
+        "narration": {
+          "asset": "narration_one_line_of_a_letter",
+          "durationMs": 43175,
+          "transcriptSha256": "bb7122c99ea7aa4ce8fde5e4f9296d0d3c2a93cb1efb69173706f4372551e32d"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -319,6 +350,11 @@
       ],
       "audio": {
         "bedIntensity": 0.16,
+        "narration": {
+          "asset": "narration_follow_the_money",
+          "durationMs": 45050,
+          "transcriptSha256": "ee3cb5a7d8c45408d7f48242ebc4c762c69d919f9a58130d897f91103d50a64a"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

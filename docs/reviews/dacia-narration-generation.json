@@ -1,0 +1,253 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "a-message-on-a-mushroom",
+      "transcript": "Rome has been paying the Dacians every year, and the emperor Trajan does not like the bill. He marches north of the Danube against their king, Decebalus. Near a place called Tapae, Dio says, someone brings him a very large mushroom. There is writing on it, in Latin letters. The Buri and other allies advise him to turn back and keep the peace. It may be the strangest diplomatic note in Roman history. Trajan reads it and keeps going.",
+      "transcriptSha256": "0eab98171a6049ecc56c12ceb5896b104b36ca9ff403f3a359b178aef411fd12",
+      "durationMs": 36475,
+      "chunks": [
+        {
+          "text": "Rome has been paying the Dacians every year, and the emperor Trajan does not like the bill.",
+          "tokens": 94
+        },
+        {
+          "text": "He marches north of the Danube against their king, Decebalus.",
+          "tokens": 64
+        },
+        {
+          "text": "Near a place called Tapae, Dio says, someone brings him a very large mushroom.",
+          "tokens": 89
+        },
+        {
+          "text": "There is writing on it, in Latin letters.",
+          "tokens": 43
+        },
+        {
+          "text": "The Buri and other allies advise him to turn back and keep the peace.",
+          "tokens": 74
+        },
+        {
+          "text": "It may be the strangest diplomatic note in Roman history.",
+          "tokens": 69
+        },
+        {
+          "text": "Trajan reads it and keeps going.",
+          "tokens": 39
+        }
+      ],
+      "wavSha256": "8fbd8a73ff9eda94e046db3372e5f370e619da2c0dfec38840f8fa8132d6e711"
+    },
+    {
+      "id": "the-emperors-clothes",
+      "transcript": "The two armies meet near Tapae. Trajan's side kills many of the enemy, and a great many of his own men are carried back wounded. The bandages run out. Dio says the emperor does not spare his own clothing. He has it cut into strips. For the soldiers who died he orders an altar, and funeral rites every year. Dio admired Trajan, and this is the kind of story told about emperors people admire. It may still be true. Somebody had to find the cloth.",
+      "transcriptSha256": "8585b25f0ce345d9dfa59ddbba98b6bca35cac8ac95ede8e25e404a5dbf9323b",
+      "durationMs": 40400,
+      "chunks": [
+        {
+          "text": "The two armies meet near Tapae.",
+          "tokens": 35
+        },
+        {
+          "text": "Trajan's side kills many of the enemy, and a great many of his own men are carried back wounded.",
+          "tokens": 102
+        },
+        {
+          "text": "The bandages run out.",
+          "tokens": 26
+        },
+        {
+          "text": "Dio says the emperor does not spare his own clothing.",
+          "tokens": 57
+        },
+        {
+          "text": "He has it cut into strips.",
+          "tokens": 32
+        },
+        {
+          "text": "For the soldiers who died he orders an altar, and funeral rites every year.",
+          "tokens": 82
+        },
+        {
+          "text": "Dio admired Trajan, and this is the kind of story told about emperors people admire.",
+          "tokens": 99
+        },
+        {
+          "text": "It may still be true.",
+          "tokens": 26
+        },
+        {
+          "text": "Somebody had to find the cloth.",
+          "tokens": 33
+        }
+      ],
+      "wavSha256": "a5e3ff49ee38b3cadada145e95f1e0d92ec4fa50092fec717f21f2d2a31e0030"
+    },
+    {
+      "id": "the-king-on-the-ground",
+      "transcript": "Trajan takes one fortified mountain after another. In them he finds weapons, siege engines and a Roman standard lost in an earlier defeat. His officer Maximus captures the king's sister. Decebalus comes to Trajan, drops to the ground and throws his weapons away. He must give up his arms, his engines and the men who build them, hand back deserters and pull down his forts. The senate gives him peace. Dio says he agreed only to catch his breath.",
+      "transcriptSha256": "706b8b8de00094b409ff27917b98cfe949ed55b3274fd3af32d27eb09d7fcef3",
+      "durationMs": 38075,
+      "chunks": [
+        {
+          "text": "Trajan takes one fortified mountain after another.",
+          "tokens": 58
+        },
+        {
+          "text": "In them he finds weapons, siege engines and a Roman standard lost in an earlier defeat.",
+          "tokens": 97
+        },
+        {
+          "text": "His officer Maximus captures the king's sister.",
+          "tokens": 48
+        },
+        {
+          "text": "Decebalus comes to Trajan, drops to the ground and throws his weapons away.",
+          "tokens": 82
+        },
+        {
+          "text": "He must give up his arms, his engines and the men who build them, hand back deserters and pull down his forts.",
+          "tokens": 121
+        },
+        {
+          "text": "The senate gives him peace.",
+          "tokens": 29
+        },
+        {
+          "text": "Dio says he agreed only to catch his breath.",
+          "tokens": 52
+        }
+      ],
+      "wavSha256": "33b6acef4b7499ba344243381ac93ab192aab112a961a015a9d6907e3a0915a6"
+    },
+    {
+      "id": "the-guest-who-would-not-talk",
+      "transcript": "Decebalus collects weapons again, takes in deserters and rebuilds his forts. Rome declares war. He sends deserters to kill Trajan, and one is caught and talks. Then he invites a Roman commander, Longinus, to a meeting and seizes him. Longinus tells him nothing. The king offers to trade him for land and money. Longinus gets poison through his freedman, sends the freedman safely to Trajan with a letter, and drinks it that night. There is nobody left to trade.",
+      "transcriptSha256": "81f45354eed8921bf3d1cff0c3ef75c2a1cb04c2df5c543d05c22151aa6a9950",
+      "durationMs": 39625,
+      "chunks": [
+        {
+          "text": "Decebalus collects weapons again, takes in deserters and rebuilds his forts.",
+          "tokens": 81
+        },
+        {
+          "text": "Rome declares war.",
+          "tokens": 22
+        },
+        {
+          "text": "He sends deserters to kill Trajan, and one is caught and talks.",
+          "tokens": 70
+        },
+        {
+          "text": "Then he invites a Roman commander, Longinus, to a meeting and seizes him.",
+          "tokens": 81
+        },
+        {
+          "text": "Longinus tells him nothing.",
+          "tokens": 30
+        },
+        {
+          "text": "The king offers to trade him for land and money.",
+          "tokens": 51
+        },
+        {
+          "text": "Longinus gets poison through his freedman, sends the freedman safely to Trajan with a letter, and drinks it that night.",
+          "tokens": 124
+        },
+        {
+          "text": "There is nobody left to trade.",
+          "tokens": 35
+        }
+      ],
+      "wavSha256": "9d9ca21d1ee5126b8f4cf7517a1db40bb1137a801370ffa27419cf2f5a6329b4"
+    },
+    {
+      "id": "twenty-piers",
+      "transcript": "Trajan wants an army that can cross the Danube in any season. So he has the river bridged. Dio counts twenty stone piers, each 150 feet high and 60 wide, standing 170 feet apart in fast, deep water. He says he cannot admire it enough. By his own day only the piers are left. Hadrian, the next emperor, feared that enemies could use it to cross the other way, and he took off the top. A bridge does not care who is walking on it.",
+      "transcriptSha256": "552308c89215297cf56d51f3eaa7772fb9337494733efe65b1304ccc48aff71e",
+      "durationMs": 38950,
+      "chunks": [
+        {
+          "text": "Trajan wants an army that can cross the Danube in any season.",
+          "tokens": 69
+        },
+        {
+          "text": "So he has the river bridged.",
+          "tokens": 32
+        },
+        {
+          "text": "Dio counts twenty stone piers, each 150 feet high and 60 wide, standing 170 feet apart in fast, deep water.",
+          "tokens": 168
+        },
+        {
+          "text": "He says he cannot admire it enough.",
+          "tokens": 40
+        },
+        {
+          "text": "By his own day only the piers are left.",
+          "tokens": 45
+        },
+        {
+          "text": "Hadrian, the next emperor, feared that enemies could use it to cross the other way, and he took off the top.",
+          "tokens": 111
+        },
+        {
+          "text": "A bridge does not care who is walking on it.",
+          "tokens": 47
+        }
+      ],
+      "wavSha256": "d8ab192597d5d0bf962473dbfd5ad40a56240c5986d8940194a73792e657b62c"
+    },
+    {
+      "id": "gold-under-the-river",
+      "transcript": "Trajan takes the king's capital. Decebalus kills himself before he can be caught, and his head goes to Rome. A cavalryman named Maximus has it carved on his gravestone that he captured the king. Dio adds a last secret. Decebalus had turned a river aside, buried his gold in its bed and let the water back. Then he killed the prisoners who dug. A companion, Bicilis, gave the place away. Historians doubt it. The games in Rome last 123 days, and Dacia becomes a province.",
+      "transcriptSha256": "1d1d2c4235dd7b0ae3c80030a5cfbb753f5e49a3ee115de06f8826435492a37a",
+      "durationMs": 43450,
+      "chunks": [
+        {
+          "text": "Trajan takes the king's capital.",
+          "tokens": 36
+        },
+        {
+          "text": "Decebalus kills himself before he can be caught, and his head goes to Rome.",
+          "tokens": 81
+        },
+        {
+          "text": "A cavalryman named Maximus has it carved on his gravestone that he captured the king.",
+          "tokens": 93
+        },
+        {
+          "text": "Dio adds a last secret.",
+          "tokens": 31
+        },
+        {
+          "text": "Decebalus had turned a river aside, buried his gold in its bed and let the water back.",
+          "tokens": 95
+        },
+        {
+          "text": "Then he killed the prisoners who dug.",
+          "tokens": 40
+        },
+        {
+          "text": "A companion, Bicilis, gave the place away.",
+          "tokens": 49
+        },
+        {
+          "text": "Historians doubt it.",
+          "tokens": 24
+        },
+        {
+          "text": "The games in Rome last 123 days, and Dacia becomes a province.",
+          "tokens": 93
+        }
+      ],
+      "wavSha256": "72fa05438e32d1c34225061a05854ee16afaf9a8105a521aa1c76cc9f1f5b16e"
+    }
+  ]
+}

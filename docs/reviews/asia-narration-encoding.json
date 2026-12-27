@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "the-goddess-pays-the-rent",
+      "bytes": 202728,
+      "sha256": "3bd4b49f8f8a7c4c8cc7fd4f38f81a6f414386a81d1f286488b43e017a3788dc",
+      "durationMs": 39275,
+      "gain": 1.4655223883514434,
+      "sourcePeak": 0.64208984375,
+      "sourceRms": 0.08188206536713998
+    },
+    {
+      "id": "a-meeting-about-business",
+      "bytes": 203280,
+      "sha256": "9ab38f6c4740a0a82bd2fa1904575b2e3009ed252d9680e7095d83016d59c831",
+      "durationMs": 40950,
+      "gain": 1.4445960369390691,
+      "sourcePeak": 0.657623291015625,
+      "sourceRms": 0.08283238336445935
+    },
+    {
+      "id": "everyone-runs-the-same-way",
+      "bytes": 192576,
+      "sha256": "6cd9a039fa6ffdc7b89959655f68ea3eae7fcefe34e1a10dc2dcfb248e666d6b",
+      "durationMs": 36675,
+      "gain": 1.457462650134296,
+      "sourcePeak": 0.531646728515625,
+      "sourceRms": 0.08233487148980645
+    },
+    {
+      "id": "two-hours",
+      "bytes": 197928,
+      "sha256": "be71e19310aa56524016b9fc151aecb92b77658801f2ff0e6afe6939d95180fd",
+      "durationMs": 38225,
+      "gain": 1.442632301059427,
+      "sourcePeak": 0.62042236328125,
+      "sourceRms": 0.08318127904932913
+    },
+    {
+      "id": "the-man-who-knew-the-rules",
+      "bytes": 215328,
+      "sha256": "9d8e28177d1dff90714ced546269a4074f4a246de585314abe7fe3c76a345313",
+      "durationMs": 43250,
+      "gain": 1.4514956916857,
+      "sourcePeak": 0.553375244140625,
+      "sourceRms": 0.08267334218583697
+    },
+    {
+      "id": "everybody-goes-home",
+      "bytes": 208752,
+      "sha256": "dc381f5272d9682349b1a57afe2653bc886be319dfd92e6d757f5107d1038184",
+      "durationMs": 41400,
+      "gain": 1.4517747923473656,
+      "sourcePeak": 0.560791015625,
+      "sourceRms": 0.08265744840904198
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "a-city-that-kept-going",
+      "transcript": "Palmyra is a city of merchants at an oasis in the Syrian desert. Caravans stop here between the Euphrates and the Mediterranean. Rome has had a bad few decades, with plague, invasions and one emperor after another. Palmyra did some of Rome's fighting in the east, and then stopped handing things back. Queen Zenobia rules with her young son Vaballathus. Zosimus says her people hold Egypt, and Asia Minor as far as Ancyra. A new emperor, Aurelian, wants it all returned.",
+      "transcriptSha256": "5380fbac1c7b7ece0dcc4c9c6cafe3a20d8463aed3c1a5df5d94644175fe0834",
+      "durationMs": 40550,
+      "chunks": [
+        {
+          "text": "Palmyra is a city of merchants at an oasis in the Syrian desert.",
+          "tokens": 73
+        },
+        {
+          "text": "Caravans stop here between the Euphrates and the Mediterranean.",
+          "tokens": 72
+        },
+        {
+          "text": "Rome has had a bad few decades, with plague, invasions and one emperor after another.",
+          "tokens": 94
+        },
+        {
+          "text": "Palmyra did some of Rome's fighting in the east, and then stopped handing things back.",
+          "tokens": 87
+        },
+        {
+          "text": "Queen Zenobia rules with her young son Vaballathus.",
+          "tokens": 56
+        },
+        {
+          "text": "Zosimus says her people hold Egypt, and Asia Minor as far as Ancyra.",
+          "tokens": 84
+        },
+        {
+          "text": "A new emperor, Aurelian, wants it all returned.",
+          "tokens": 56
+        }
+      ],
+      "wavSha256": "17cd63f9f2fa318ee0ad5c97b735fecfc8a9cbca8ad060741bf3cf7288e77a0b"
+    },
+    {
+      "id": "the-wrong-emperor",
+      "transcript": "The armies meet near the river Orontes. Palmyra's cavalry wear heavy armour, on man and horse. Aurelian tells his lighter riders to run away, and to keep running until the heavy horses are worn out. Then they turn round. Zenobia's general, Zabdas, reaches Antioch before the news does. He is afraid the city will turn on him. So he finds a man who looks something like Aurelian, dresses him up, and parades him through the streets as a prisoner. It works for one evening. That night Zabdas and the queen leave quietly for Emesa.",
+      "transcriptSha256": "4698cc12416414df6ae59027e4f7fba7a63b1974eaabf54594953cdab7d47795",
+      "durationMs": 44350,
+      "chunks": [
+        {
+          "text": "The armies meet near the river Orontes.",
+          "tokens": 42
+        },
+        {
+          "text": "Palmyra's cavalry wear heavy armour, on man and horse.",
+          "tokens": 59
+        },
+        {
+          "text": "Aurelian tells his lighter riders to run away, and to keep running until the heavy horses are worn out.",
+          "tokens": 112
+        },
+        {
+          "text": "Then they turn round.",
+          "tokens": 24
+        },
+        {
+          "text": "Zenobia's general, Zabdas, reaches Antioch before the news does.",
+          "tokens": 74
+        },
+        {
+          "text": "He is afraid the city will turn on him.",
+          "tokens": 45
+        },
+        {
+          "text": "So he finds a man who looks something like Aurelian, dresses him up, and parades him through the streets as a prisoner.",
+          "tokens": 131
+        },
+        {
+          "text": "It works for one evening.",
+          "tokens": 29
+        },
+        {
+          "text": "That night Zabdas and the queen leave quietly for Emesa.",
+          "tokens": 62
+        }
+      ],
+      "wavSha256": "2ac6625310d89809b30dd1e54d39701686c32557750c150505b4a63ae86600ae"
+    },
+    {
+      "id": "clubs-against-iron",
+      "transcript": "At Emesa the two sides fight again. This time the Roman cavalry give way, and the Palmyrene riders break their own line chasing them. The Roman infantry turn on the scattered horsemen. Among Aurelian's troops are men from Palestine who have brought clubs. An iron coat stops a blade well enough. It is less help when somebody hits it with a heavy piece of wood. Zosimus says the clubs surprised everyone and did a good deal of the work. Zenobia falls back across the desert to Palmyra.",
+      "transcriptSha256": "c51e449b58573c6f21112bba07a828074d862504afb24441de16fa82c31ed0d9",
+      "durationMs": 40500,
+      "chunks": [
+        {
+          "text": "At Emesa the two sides fight again.",
+          "tokens": 39
+        },
+        {
+          "text": "This time the Roman cavalry give way, and the Palmyrene riders break their own line chasing them.",
+          "tokens": 106
+        },
+        {
+          "text": "The Roman infantry turn on the scattered horsemen.",
+          "tokens": 51
+        },
+        {
+          "text": "Among Aurelian's troops are men from Palestine who have brought clubs.",
+          "tokens": 77
+        },
+        {
+          "text": "An iron coat stops a blade well enough.",
+          "tokens": 44
+        },
+        {
+          "text": "It is less help when somebody hits it with a heavy piece of wood.",
+          "tokens": 67
+        },
+        {
+          "text": "Zosimus says the clubs surprised everyone and did a good deal of the work.",
+          "tokens": 79
+        },
+        {
+          "text": "Zenobia falls back across the desert to Palmyra.",
+          "tokens": 54
+        }
+      ],
+      "wavSha256": "f961a542abe24077811a55551df59a4e06ca87f7fce74f124a1dc575bab414bc"
+    },
+    {
+      "id": "an-insult-from-the-wall",
+      "transcript": "Aurelian surrounds Palmyra. The people inside think an army in the desert will run out of food before they do, and they make jokes about him from the wall. One man is especially rude to the emperor in person. A Persian soldier in the Roman army asks Aurelian whether he would like that man dead. He puts some others in front of him as cover, bends his bow and waits until the man leans out. The arrow brings him down off the wall, in front of the emperor and both armies.",
+      "transcriptSha256": "e7ffb97848d46fd6a81b7f6990ff3d751847efd69008824e42aca509e7332f8c",
+      "durationMs": 37100,
+      "chunks": [
+        {
+          "text": "Aurelian surrounds Palmyra.",
+          "tokens": 34
+        },
+        {
+          "text": "The people inside think an army in the desert will run out of food before they do, and they make jokes about him from the wall.",
+          "tokens": 134
+        },
+        {
+          "text": "One man is especially rude to the emperor in person.",
+          "tokens": 57
+        },
+        {
+          "text": "A Persian soldier in the Roman army asks Aurelian whether he would like that man dead.",
+          "tokens": 93
+        },
+        {
+          "text": "He puts some others in front of him as cover, bends his bow and waits until the man leans out.",
+          "tokens": 105
+        },
+        {
+          "text": "The arrow brings him down off the wall, in front of the emperor and both armies.",
+          "tokens": 83
+        }
+      ],
+      "wavSha256": "3d13f9a0a9166b9167b6dd4a8324ce5c84b8dfba4b0d443aeb6641de8d47b7e5"
+    },
+    {
+      "id": "the-fastest-camel",
+      "transcript": "It is Palmyra that runs out of food. Zenobia decides to ask the Persians for help. She gets out of the city on a female camel, a kind Zosimus says is faster than a horse, and rides for the Euphrates. Aurelian sends riders after her. She reaches the river and has already stepped into a boat when they catch her. Zosimus says the emperor was delighted, and then uneasy. He suspected that people in later times would not think much of him for beating a woman.",
+      "transcriptSha256": "4e617933bdc4e9dc045ea9634de5e07df120604b80558b6de84b606b175e5da4",
+      "durationMs": 38000,
+      "chunks": [
+        {
+          "text": "It is Palmyra that runs out of food.",
+          "tokens": 41
+        },
+        {
+          "text": "Zenobia decides to ask the Persians for help.",
+          "tokens": 51
+        },
+        {
+          "text": "She gets out of the city on a female camel, a kind Zosimus says is faster than a horse, and rides for the Euphrates.",
+          "tokens": 126
+        },
+        {
+          "text": "Aurelian sends riders after her.",
+          "tokens": 39
+        },
+        {
+          "text": "She reaches the river and has already stepped into a boat when they catch her.",
+          "tokens": 80
+        },
+        {
+          "text": "Zosimus says the emperor was delighted, and then uneasy.",
+          "tokens": 59
+        },
+        {
+          "text": "He suspected that people in later times would not think much of him for beating a woman.",
+          "tokens": 96
+        }
+      ],
+      "wavSha256": "ceb01e6869763883c23066d356f4da959642a7867a381beac9e5933f235fda09"
+    },
+    {
+      "id": "two-endings-for-a-queen",
+      "transcript": "Palmyra opens its gates. At her trial Zenobia blames her advisers. One of them, the scholar Longinus, is put to death, and Zosimus says he comforted the people who were crying for him. The city rebels again and Aurelian comes back and destroys it. As for the queen, Zosimus repeats a report that she died on the way to Europe, of illness or because she stopped eating. Another ancient book has her walk through Rome in gold chains, and then live quietly in a country house. That book is famous for making things up.",
+      "transcriptSha256": "e504f127d8fc5a3bb0c0c911163e3c57fb60fd788546177a045b67ffb63e7fa9",
+      "durationMs": 41950,
+      "chunks": [
+        {
+          "text": "Palmyra opens its gates.",
+          "tokens": 32
+        },
+        {
+          "text": "At her trial Zenobia blames her advisers.",
+          "tokens": 50
+        },
+        {
+          "text": "One of them, the scholar Longinus, is put to death, and Zosimus says he comforted the people who were crying for him.",
+          "tokens": 123
+        },
+        {
+          "text": "The city rebels again and Aurelian comes back and destroys it.",
+          "tokens": 69
+        },
+        {
+          "text": "As for the queen, Zosimus repeats a report that she died on the way to Europe, of illness or because she stopped eating.",
+          "tokens": 120
+        },
+        {
+          "text": "Another ancient book has her walk through Rome in gold chains, and then live quietly in a country house.",
+          "tokens": 111
+        },
+        {
+          "text": "That book is famous for making things up.",
+          "tokens": 44
+        }
+      ],
+      "wavSha256": "04b85e15aee6cd7f33faef01887e394334b5dc891555394c095a26d087e5fe97"
+    }
+  ]
+}

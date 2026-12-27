@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "a-palace-for-a-frightened-king",
+      "bytes": 195216,
+      "sha256": "c22b20e17f861ced28552627d5fbb130d5fff9b537cd887f45ba4daf5ebc2e64",
+      "durationMs": 37625,
+      "gain": 1.4593311373080295,
+      "sourcePeak": 0.551910400390625,
+      "sourceRms": 0.08222945220051923
+    },
+    {
+      "id": "carrying-water-to-an-army",
+      "bytes": 178080,
+      "sha256": "a9912566117bcad4e36aa521ea791a170e695becb4b4106dec50a48a34d29b62",
+      "durationMs": 34375,
+      "gain": 1.4514139184856123,
+      "sourcePeak": 0.61322021484375,
+      "sourceRms": 0.08267800003268988
+    },
+    {
+      "id": "building-a-road-uphill",
+      "bytes": 180600,
+      "sha256": "7b72c7f45c3cfe05d3e65ca6c2c9b0d9f6b81e21bef5d1a71581d01e018c9f10",
+      "durationMs": 35425,
+      "gain": 1.444568809130482,
+      "sourcePeak": 0.653076171875,
+      "sourceRms": 0.08306977088355566
+    },
+    {
+      "id": "the-wind-turns",
+      "bytes": 204408,
+      "sha256": "82e4623c4e9d7c348b942fbd7c02614a91ca17ef76089a5b98044ae56aa986b3",
+      "durationMs": 40950,
+      "gain": 1.4599097509778343,
+      "sourcePeak": 0.59674072265625,
+      "sourceRms": 0.08219686177150683
+    },
+    {
+      "id": "ten-lots",
+      "bytes": 197256,
+      "sha256": "dd0b8b4502221c62224562f255959431561374121f7315d23993ef91c0f00864",
+      "durationMs": 39025,
+      "gain": 1.4592580844689451,
+      "sourcePeak": 0.578521728515625,
+      "sourceRms": 0.08223356874097465
+    },
+    {
+      "id": "two-women-and-five-children",
+      "bytes": 203328,
+      "sha256": "5d0dd2a4a280805f79c0dc773bb4f51b161bb351d368ee99fce09b22df4ab6b2",
+      "durationMs": 39625,
+      "gain": 1.4518914427548062,
+      "sourcePeak": 0.595611572265625,
+      "sourceRms": 0.08265080739942446
+    }
+  ]
+}

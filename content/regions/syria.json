@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_a_city_that_kept_going": "syria/audio/narration-a-city-that-kept-going.mp3",
+      "narration_the_wrong_emperor": "syria/audio/narration-the-wrong-emperor.mp3",
+      "narration_clubs_against_iron": "syria/audio/narration-clubs-against-iron.mp3",
+      "narration_an_insult_from_the_wall": "syria/audio/narration-an-insult-from-the-wall.mp3",
+      "narration_the_fastest_camel": "syria/audio/narration-the-fastest-camel.mp3",
+      "narration_two_endings_for_a_queen": "syria/audio/narration-two-endings-for-a-queen.mp3"
     },
     "planes": [
       {
@@ -116,6 +122,11 @@
       ],
       "audio": {
         "bedIntensity": 0.18,
+        "narration": {
+          "asset": "narration_a_city_that_kept_going",
+          "durationMs": 40550,
+          "transcriptSha256": "5380fbac1c7b7ece0dcc4c9c6cafe3a20d8463aed3c1a5df5d94644175fe0834"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -159,6 +170,11 @@
       ],
       "audio": {
         "bedIntensity": 0.26,
+        "narration": {
+          "asset": "narration_the_wrong_emperor",
+          "durationMs": 44350,
+          "transcriptSha256": "4698cc12416414df6ae59027e4f7fba7a63b1974eaabf54594953cdab7d47795"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -218,6 +234,11 @@
       ],
       "audio": {
         "bedIntensity": 0.4,
+        "narration": {
+          "asset": "narration_clubs_against_iron",
+          "durationMs": 40500,
+          "transcriptSha256": "c51e449b58573c6f21112bba07a828074d862504afb24441de16fa82c31ed0d9"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -257,6 +278,11 @@
       ],
       "audio": {
         "bedIntensity": 0.32,
+        "narration": {
+          "asset": "narration_an_insult_from_the_wall",
+          "durationMs": 37100,
+          "transcriptSha256": "e7ffb97848d46fd6a81b7f6990ff3d751847efd69008824e42aca509e7332f8c"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -296,6 +322,11 @@
       ],
       "audio": {
         "bedIntensity": 0.24,
+        "narration": {
+          "asset": "narration_the_fastest_camel",
+          "durationMs": 38000,
+          "transcriptSha256": "4e617933bdc4e9dc045ea9634de5e07df120604b80558b6de84b606b175e5da4"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -347,6 +378,11 @@
       ],
       "audio": {
         "bedIntensity": 0.14,
+        "narration": {
+          "asset": "narration_two_endings_for_a_queen",
+          "durationMs": 41950,
+          "transcriptSha256": "e504f127d8fc5a3bb0c0c911163e3c57fb60fd788546177a045b67ffb63e7fa9"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

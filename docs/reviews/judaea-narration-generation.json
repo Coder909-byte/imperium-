@@ -1,0 +1,241 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "a-palace-for-a-frightened-king",
+      "transcript": "Masada is a flat rock above the Dead Sea with cliffs on every side. A century earlier King Herod built a palace on it, with baths, storerooms and tanks cut in the stone for rain. Josephus says Herod was afraid of two things: his own people, and Cleopatra. Now Rome has crushed the great Jewish revolt and burned Jerusalem. A group called the Sicarii, led by Eleazar, holds the rock with their families. They are living on food that Herod is said to have stored.",
+      "transcriptSha256": "29dc93a79da40b32ed246e1d6627b564c60413df90f3c5cf423b20f063586923",
+      "durationMs": 37625,
+      "chunks": [
+        {
+          "text": "Masada is a flat rock above the Dead Sea with cliffs on every side.",
+          "tokens": 74
+        },
+        {
+          "text": "A century earlier King Herod built a palace on it, with baths, storerooms and tanks cut in the stone for rain.",
+          "tokens": 116
+        },
+        {
+          "text": "Josephus says Herod was afraid of two things: his own people, and Cleopatra.",
+          "tokens": 85
+        },
+        {
+          "text": "Now Rome has crushed the great Jewish revolt and burned Jerusalem.",
+          "tokens": 75
+        },
+        {
+          "text": "A group called the Sicarii, led by Eleazar, holds the rock with their families.",
+          "tokens": 85
+        },
+        {
+          "text": "They are living on food that Herod is said to have stored.",
+          "tokens": 59
+        }
+      ],
+      "wavSha256": "202966d0da0a48f3792cc436abb331638031a212fc4cf32c46054995c04cd02f"
+    },
+    {
+      "id": "carrying-water-to-an-army",
+      "transcript": "The Roman governor, Silva, arrives with an army and builds a wall right around the foot of the rock. Its purpose is to keep people in. He puts his main camp where the rock almost touches the next hill. There is no spring nearby. Every jar of water and every sack of food has to come across the desert, and Josephus says who carries it: Jews, under orders, and suffering badly. Up on the rock, the people inside have full tanks.",
+      "transcriptSha256": "782541233a74a697fa2fc5caf239c4564db0aeffb6b947394f2f960353b8147e",
+      "durationMs": 34375,
+      "chunks": [
+        {
+          "text": "The Roman governor, Silva, arrives with an army and builds a wall right around the foot of the rock.",
+          "tokens": 102
+        },
+        {
+          "text": "Its purpose is to keep people in.",
+          "tokens": 38
+        },
+        {
+          "text": "He puts his main camp where the rock almost touches the next hill.",
+          "tokens": 74
+        },
+        {
+          "text": "There is no spring nearby.",
+          "tokens": 30
+        },
+        {
+          "text": "Every jar of water and every sack of food has to come across the desert, and Josephus says who carries it: Jews, under orders, and suffering badly.",
+          "tokens": 157
+        },
+        {
+          "text": "Up on the rock, the people inside have full tanks.",
+          "tokens": 52
+        }
+      ],
+      "wavSha256": "58de2a028820cb058cf2752ad419e2edd7f6af02d2c0fba0a3c993eb2b74b54f"
+    },
+    {
+      "id": "building-a-road-uphill",
+      "transcript": "Two paths lead up, and neither is any use to an army. On the west side a spur of pale rock reaches part of the way. Silva has his men pile earth and stone on top of it until there is a ramp. Josephus says it stood 200 cubits high, with a stone platform above that. They drag up a tower covered in iron, 60 cubits tall. From the top they shoot at anyone who shows a face on the wall. Then they bring up the ram.",
+      "transcriptSha256": "a5b3000de092c024c09cb14ecf9f4dafb282fb628bf77e4d71a5be324f92f6ab",
+      "durationMs": 35425,
+      "chunks": [
+        {
+          "text": "Two paths lead up, and neither is any use to an army.",
+          "tokens": 62
+        },
+        {
+          "text": "On the west side a spur of pale rock reaches part of the way.",
+          "tokens": 67
+        },
+        {
+          "text": "Silva has his men pile earth and stone on top of it until there is a ramp.",
+          "tokens": 82
+        },
+        {
+          "text": "Josephus says it stood 200 cubits high, with a stone platform above that.",
+          "tokens": 90
+        },
+        {
+          "text": "They drag up a tower covered in iron, 60 cubits tall.",
+          "tokens": 65
+        },
+        {
+          "text": "From the top they shoot at anyone who shows a face on the wall.",
+          "tokens": 66
+        },
+        {
+          "text": "Then they bring up the ram.",
+          "tokens": 29
+        }
+      ],
+      "wavSha256": "9683be4bc5c5e51aea5a84ff5f96da9f1281dfc6c5bd3d5e1065764c7387ac16"
+    },
+    {
+      "id": "the-wind-turns",
+      "transcript": "The ram breaks the stone wall. Behind it the defenders have already built another, of timber and packed earth, and it is cleverer. Each blow only packs the earth tighter. So Silva orders his men to throw torches at it. The wood burns well, but a north wind blows the flames back at the Romans, and they fear for their machines. Then the wind turns to the south. Josephus calls it the hand of God. By evening the wall has burned through. The Romans will come in the morning.",
+      "transcriptSha256": "f44820217808ac1ec98898bd385c698ad2b1db969ebf02142ffc0e7ea70b3dbb",
+      "durationMs": 40950,
+      "chunks": [
+        {
+          "text": "The ram breaks the stone wall.",
+          "tokens": 34
+        },
+        {
+          "text": "Behind it the defenders have already built another, of timber and packed earth, and it is cleverer.",
+          "tokens": 99
+        },
+        {
+          "text": "Each blow only packs the earth tighter.",
+          "tokens": 42
+        },
+        {
+          "text": "So Silva orders his men to throw torches at it.",
+          "tokens": 55
+        },
+        {
+          "text": "The wood burns well, but a north wind blows the flames back at the Romans, and they fear for their machines.",
+          "tokens": 111
+        },
+        {
+          "text": "Then the wind turns to the south.",
+          "tokens": 35
+        },
+        {
+          "text": "Josephus calls it the hand of God.",
+          "tokens": 39
+        },
+        {
+          "text": "By evening the wall has burned through.",
+          "tokens": 40
+        },
+        {
+          "text": "The Romans will come in the morning.",
+          "tokens": 36
+        }
+      ],
+      "wavSha256": "441175ba377c1bdb0585a238974ff170276cbf35e0c6c30a83d7f25f5e1c151e"
+    },
+    {
+      "id": "ten-lots",
+      "transcript": "What follows is Josephus's account of the night. Eleazar tells his people that they should die free. They burn what they own. The men kill their own families. Ten men are chosen by lot to kill the others, and one of the ten to kill the rest and then himself. Josephus counts 960 dead, with the women and children. He was not there. He gives Eleazar long and beautiful speeches, and no one who could have written them down was alive in the morning.",
+      "transcriptSha256": "0d396d3d58783c45fd6a5dca86c31eaf2a1e0d7441d8688ee280d0d6c7098ed5",
+      "durationMs": 39025,
+      "chunks": [
+        {
+          "text": "What follows is Josephus's account of the night.",
+          "tokens": 49
+        },
+        {
+          "text": "Eleazar tells his people that they should die free.",
+          "tokens": 53
+        },
+        {
+          "text": "They burn what they own.",
+          "tokens": 25
+        },
+        {
+          "text": "The men kill their own families.",
+          "tokens": 34
+        },
+        {
+          "text": "Ten men are chosen by lot to kill the others, and one of the ten to kill the rest and then himself.",
+          "tokens": 105
+        },
+        {
+          "text": "Josephus counts 960 dead, with the women and children.",
+          "tokens": 78
+        },
+        {
+          "text": "He was not there.",
+          "tokens": 20
+        },
+        {
+          "text": "He gives Eleazar long and beautiful speeches, and no one who could have written them down was alive in the morning.",
+          "tokens": 119
+        }
+      ],
+      "wavSha256": "22cbf7f5148fe27eaaf10b2be76d35873e31000552838f1822cfc8e243193bb5"
+    },
+    {
+      "id": "two-women-and-five-children",
+      "transcript": "In the morning the Romans lay planks across and come in ready to fight. Nobody meets them. There is a fire burning, and silence. They shout. Two women and five children climb out of an underground water channel, and one of the women tells them what happened. Josephus says the Romans did not cheer. Many scholars doubt parts of this story, and the bones found on the rock have not settled it. The survivors are the only witnesses Josephus mentions, and he does not give their names.",
+      "transcriptSha256": "f68e78e8b4f26e383f9564a30da4e6c1dd18c9874e95caca18f9a3eff35832b9",
+      "durationMs": 39625,
+      "chunks": [
+        {
+          "text": "In the morning the Romans lay planks across and come in ready to fight.",
+          "tokens": 74
+        },
+        {
+          "text": "Nobody meets them.",
+          "tokens": 23
+        },
+        {
+          "text": "There is a fire burning, and silence.",
+          "tokens": 40
+        },
+        {
+          "text": "They shout.",
+          "tokens": 12
+        },
+        {
+          "text": "Two women and five children climb out of an underground water channel, and one of the women tells them what happened.",
+          "tokens": 124
+        },
+        {
+          "text": "Josephus says the Romans did not cheer.",
+          "tokens": 43
+        },
+        {
+          "text": "Many scholars doubt parts of this story, and the bones found on the rock have not settled it.",
+          "tokens": 95
+        },
+        {
+          "text": "The survivors are the only witnesses Josephus mentions, and he does not give their names.",
+          "tokens": 90
+        }
+      ],
+      "wavSha256": "c46e565f696b44e3b179ab35b4f72bf92c9b2275a7048fab1af9d2448fabeeaa"
+    }
+  ]
+}

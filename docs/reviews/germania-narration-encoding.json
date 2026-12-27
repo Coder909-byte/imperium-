@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "friends-at-dinner",
+      "bytes": 210360,
+      "sha256": "a3f91dfa19ade3df44ae30934283a0b55d06d9a2db543fc3638917f9c0e5ef86",
+      "durationMs": 41400,
+      "gain": 1.4573470395709769,
+      "sourcePeak": 0.613983154296875,
+      "sourceRms": 0.08234140307124538
+    },
+    {
+      "id": "bring-the-family",
+      "bytes": 203304,
+      "sha256": "3b60e7a324126b0ecf5b2c6f8f406dbfee336aa7f63049674bc5ed5147dedbdb",
+      "durationMs": 39400,
+      "gain": 1.4356018224131464,
+      "sourcePeak": 0.610321044921875,
+      "sourceRms": 0.08358863727150219
+    },
+    {
+      "id": "rain",
+      "bytes": 205704,
+      "sha256": "84a27e7fef2b931a6e613b22f864ec5ccce24f0fb7a5cc90001201b1fc06cb03",
+      "durationMs": 40775,
+      "gain": 1.448745113564265,
+      "sourcePeak": 0.652252197265625,
+      "sourceRms": 0.08283030525968149
+    },
+    {
+      "id": "the-fourth-day",
+      "bytes": 229584,
+      "sha256": "c06a3046d6444e60d05463f461cc44e3493e47c3b3c2bbc62f0d59068940e26f",
+      "durationMs": 45700,
+      "gain": 1.4521402670482069,
+      "sourcePeak": 0.569488525390625,
+      "sourceRms": 0.08263664518023887
+    },
+    {
+      "id": "the-trumpet-trick",
+      "bytes": 207768,
+      "sha256": "8d6f14b16f6ad771eae607844817eebe269ab5cd97e8e0d0fee1f62446d8715d",
+      "durationMs": 41125,
+      "gain": 1.4445208044159974,
+      "sourcePeak": 0.57171630859375,
+      "sourceRms": 0.08307253148113333
+    },
+    {
+      "id": "what-stayed-in-the-ground",
+      "bytes": 211080,
+      "sha256": "f36017d16fea7057b21ffef315853d5ede571c01f59eb6281aeb21428f7be0fd",
+      "durationMs": 39675,
+      "gain": 1.4428298409305822,
+      "sourcePeak": 0.639190673828125,
+      "sourceRms": 0.0831698905829419
+    }
+  ]
+}

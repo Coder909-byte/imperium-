@@ -3233,5 +3233,2465 @@
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "Surface wear from the museum photograph; earth, mask and coins drawn by script."
     }
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-the-kings-will.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Prasutagus rules the Iceni, in what is now Norfolk, as an ally of Rome. He has no son to follow him. In his will he names the emperor Nero as his heir, together with his own two daughters. Tacitus says he hoped this would keep his kingdom and his household out of harm's way. It is a careful man's bargain: give Rome a share, and Rome may leave the rest alone. Then he dies, and the Romans in Britain read the will differently.",
+      "transcriptSha256": "84a17e74159af5cfd648cae8d0ff0c82d5bdcc8b1778ba072979fdc8b36b03cb",
+      "durationMs": 35125
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4719151236203953. SHA-256 f34fff481905a9df77c522b8047e760dbf5b06e0a8a5744d8dd84a92bda8c4a4. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-what-was-taken.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Rome treats the kingdom as if it had been conquered. Centurions strip the land, Tacitus writes, and slaves strip the king's house. Leading Iceni lose estates their families had held for generations. The king's widow, Boudica, is flogged. Her daughters are raped. Dio, writing later, gives another cause: money. Grants from Claudius are called back, and Seneca demands repayment of forty million sesterces. The two accounts differ, but both begin with Romans taking what they believe they are owed.",
+      "transcriptSha256": "7d6d2c0b02f6e1638ba42141d6f299729d43bad34115378224335d4e5ba7fbe8",
+      "durationMs": 42350
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4492409046414045. SHA-256 065c1c7f9a816195aa97cb658be65830d9e1090e8b165904ddf883f1269e6d0f. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-camulodunum.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Iceni rise, and the Trinobantes join them. Their target is Camulodunum, modern Colchester, where retired soldiers have driven local people from their homes and called them captives and slaves. A temple to the dead emperor Claudius stands over the town. There is no wall. The colonists ask for help and the procurator sends about two hundred men, badly armed. The town burns. The last defenders hold the temple for two days. A legion marching to save them loses its infantry on the road; its commander escapes with the cavalry.",
+      "transcriptSha256": "a8fa428ba2f72e751b31f85a1ad54e7b17c288e9e18f9916b1e58e3663a37a6d",
+      "durationMs": 45475
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4669085794095647. SHA-256 5edf453adfacbb6d4e3a76ea0d3fb016346429cc14e60525e9d37ee4be125dbf. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-london-is-left.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The governor, Suetonius Paulinus, has been fighting on Mona, the island of Anglesey. He marches back through hostile country to London, a town busy with traders but never made a colony. He looks at the number of his troops and decides he cannot hold it. He will lose one town to save the province. People who can keep up may leave with his column. Those who stay, Tacitus says, because they are women, or old, or fond of the place, are killed. London burns. Verulamium, near today's St Albans, is destroyed after it.",
+      "transcriptSha256": "8dc78d15b9debaeb4bd66660f4417927c8877b40e8165eaed6da3ecbfddc9dd7",
+      "durationMs": 42850
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4474527891540838. SHA-256 e500a7955fb4fa678bd9b0eb25ce867897c247fd5cf12ed52e57c8a47dc22ae3. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-the-narrow-ground.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Suetonius picks his ground: a narrow approach with woods behind him, so that he can only be attacked from the front. He has about ten thousand men. The Britons come in far greater numbers, so sure of the result that their families watch from wagons at the edge of the field. The Romans hold, throw their javelins and push forward in a wedge. The Britons turn, and their own wagons block the way out. Tacitus reports nearly eighty thousand British dead and four hundred Roman. No one has found the battlefield, and historians doubt the count.",
+      "transcriptSha256": "fee477215dcb7a8361cd1c9db1a0b9155a7430505eaabf1ca1967d44119e5961",
+      "durationMs": 42625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.454852869924088. SHA-256 bfb4e9739a109a62a1b500a5ead7d95ddce0d5935f7faf1d514b14042c4c3875. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-what-the-war-cost.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Boudica dies soon after: by poison, says Tacitus; of sickness, says Dio. Fresh troops arrive from Germany and Suetonius lays waste to every people that had rebelled or wavered. Hunger does more. The Britons had left their fields unsown. A new procurator, Julius Classicianus, writes to Rome that the fighting will not end while this governor stays. Nero sends a freedman to look into it, and in time Suetonius is told to hand over his army. The next governor picks no quarrels. Tacitus calls that laziness and says he named it peace.",
+      "transcriptSha256": "86b6cb1285b22ca9460fec706bb2e0229b70199cd5384bf24de240dd2d1dc2cb",
+      "durationMs": 45475
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4558215473763463. SHA-256 f24b54165ce3cd90f72510968b5f4555271fac52256692bad2a3c2a9cfe68bff. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-a-tomb-full-of-treasure.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The sea battle at Actium is lost, and the war has followed Antony and Cleopatra home to Alexandria. Octavian, whom Plutarch calls Caesar, is marching on the city from the east. Cleopatra has built herself a tomb beside the temple of Isis. She moves her treasure into it and packs the space around it with torch-wood and tow. The meaning is plain: press me, and it burns. So Octavian keeps writing to her kindly. Dio says he wants the money, and he wants the queen alive to walk in his triumph.",
+      "transcriptSha256": "c17114128cf14422c5a03f5ebffc51d736f747bbc56b1f3bf99915e4a3f88f10",
+      "durationMs": 40500
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4439563374844768. SHA-256 0e234a96eaa984fcf0cba69dc7197027a714f42f7c29b43b59093fe98c5fb22b. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-one-good-day-one-bad-night.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Antony rides out and beats Octavian's cavalry near the hippodrome. He comes back to the palace still in his armour, kisses Cleopatra and presents his bravest soldier to her. She rewards the man. That night he deserts to Octavian. At supper Antony tells the slaves to pour generously, since tomorrow they may be serving someone else. Around midnight, Plutarch writes, people hear music and shouting pass through the city and out by the gate that faces the enemy. Some say it is Antony's own god, Dionysus, leaving him.",
+      "transcriptSha256": "a79efd03c18ddd0763bd21521da1a12159a327da3a73b5aad28b59e0609ad65d",
+      "durationMs": 41775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4584128188188965. SHA-256 9ef0583d085d189604aa346c557242a19889f22a3a0c9330cfc359d2c78f0553. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-the-oars-go-up.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "At daybreak Antony stands on high ground and watches his ships row out to meet the enemy. They come close. Then his crews lift their oars in salute. Octavian's crews salute them back, and the two fleets become one and turn towards the city. His cavalry deserts as he watches. His infantry fights and loses. Antony goes back into Alexandria shouting that Cleopatra has betrayed him. Dio says she had. Plutarch only says that Antony believed it.",
+      "transcriptSha256": "50a283c44bc65bb8e873275e8f9eb74dc60ad290562f506ea206a835612ed248",
+      "durationMs": 40550
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4522431513846383. SHA-256 46b75ead09fad6747d4de02a0cc9b9aae3b0ed1c0daa13fa9e69261383a27619. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-the-high-window.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Cleopatra shuts herself in the tomb and sends word that she is dead. Antony believes the message. He asks his slave Eros to kill him, as Eros once promised. Eros draws the sword, turns away and kills himself. Antony stabs himself in the belly and does it badly. Then a second message comes: she is alive. The tomb doors are sealed, so he is tied to ropes, and Cleopatra and two women haul him up to a window while people watch from below. He dies inside, with her.",
+      "transcriptSha256": "a7382735069aced23077dca60cdc9b70a50772ce07db62a1175da7d0bd8dc41c",
+      "durationMs": 40100
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4494579321188417. SHA-256 02118829ac06f12a657b289ef9bd459df7fa562c2074ba80fdf0f825b73d2248. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-one-caesar-too-many.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Octavian walks into Alexandria talking with Areius, a philosopher. In the gymnasium the people throw themselves down in front of him. He tells them, in Greek, that the city is forgiven: for Alexander who founded it, for its beauty, and to please his friend Areius. He goes to see Alexander's body. Then there is Caesarion, Cleopatra's son, said to be Julius Caesar's. Areius remarks that it is not good to have too many Caesars. The boy is lured back from the road to India and killed.",
+      "transcriptSha256": "beefe4e80d335c2a9d98933282daf1c9efaf21e9d468485c225f9818bc020208",
+      "durationMs": 40400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4536804950449969. SHA-256 9d68c6613789b021c933e5771f7e2da8f9d9c2d8ecb50592ed27e0c5f6508946. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/aegyptus/audio/narration-the-truth-no-one-knows.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Cleopatra visits Antony's grave, bathes and dines. A countryman brings a basket of figs, and the guards let him in. She sends Octavian a sealed letter asking to be buried beside Antony. By the time his men break in she is dead on a golden couch, with her women Iras and Charmion dying beside her. A snake in the figs, people said, or poison in a hollow comb. Plutarch says no one knows. Octavian grants the burial. Egypt becomes a Roman possession, closed to senators without his permission.",
+      "transcriptSha256": "48954cb5bd602bdf33ac2d1ad0b96fdf3cb15b26fcc59db97c7707bd109e700c",
+      "durationMs": 42675
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4653338751354619. SHA-256 8da502c05cb0876c0fd4b07afed1b92b60ee5fa441525309eb06af075a0c32a6. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-a-message-on-a-mushroom.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Rome has been paying the Dacians every year, and the emperor Trajan does not like the bill. He marches north of the Danube against their king, Decebalus. Near a place called Tapae, Dio says, someone brings him a very large mushroom. There is writing on it, in Latin letters. The Buri and other allies advise him to turn back and keep the peace. It may be the strangest diplomatic note in Roman history. Trajan reads it and keeps going.",
+      "transcriptSha256": "0eab98171a6049ecc56c12ceb5896b104b36ca9ff403f3a359b178aef411fd12",
+      "durationMs": 36475
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.454198182984882. SHA-256 ccb94a7dae4f846bd06166321f807e2ec5edb51231379cd65b88e1da87d9f65b. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-the-emperors-clothes.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The two armies meet near Tapae. Trajan's side kills many of the enemy, and a great many of his own men are carried back wounded. The bandages run out. Dio says the emperor does not spare his own clothing. He has it cut into strips. For the soldiers who died he orders an altar, and funeral rites every year. Dio admired Trajan, and this is the kind of story told about emperors people admire. It may still be true. Somebody had to find the cloth.",
+      "transcriptSha256": "8585b25f0ce345d9dfa59ddbba98b6bca35cac8ac95ede8e25e404a5dbf9323b",
+      "durationMs": 40400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4678361038925771. SHA-256 58869a00d0d9c0f58ace62a8fd422d63d120b4bbe0588987392c9c3c13993740. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-the-king-on-the-ground.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Trajan takes one fortified mountain after another. In them he finds weapons, siege engines and a Roman standard lost in an earlier defeat. His officer Maximus captures the king's sister. Decebalus comes to Trajan, drops to the ground and throws his weapons away. He must give up his arms, his engines and the men who build them, hand back deserters and pull down his forts. The senate gives him peace. Dio says he agreed only to catch his breath.",
+      "transcriptSha256": "706b8b8de00094b409ff27917b98cfe949ed55b3274fd3af32d27eb09d7fcef3",
+      "durationMs": 38075
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.451369390771884. SHA-256 458b2283bf49236c8a453d212ab5a37776f5b7974dce34f1ba2951f27c56736a. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-the-guest-who-would-not-talk.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Decebalus collects weapons again, takes in deserters and rebuilds his forts. Rome declares war. He sends deserters to kill Trajan, and one is caught and talks. Then he invites a Roman commander, Longinus, to a meeting and seizes him. Longinus tells him nothing. The king offers to trade him for land and money. Longinus gets poison through his freedman, sends the freedman safely to Trajan with a letter, and drinks it that night. There is nobody left to trade.",
+      "transcriptSha256": "81f45354eed8921bf3d1cff0c3ef75c2a1cb04c2df5c543d05c22151aa6a9950",
+      "durationMs": 39625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4484967820517134. SHA-256 f7a6ba960c30a4ddce1c6f3fc9af26c2df8482a43d2535b654b1eab2d85ef60a. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-twenty-piers.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Trajan wants an army that can cross the Danube in any season. So he has the river bridged. Dio counts twenty stone piers, each 150 feet high and 60 wide, standing 170 feet apart in fast, deep water. He says he cannot admire it enough. By his own day only the piers are left. Hadrian, the next emperor, feared that enemies could use it to cross the other way, and he took off the top. A bridge does not care who is walking on it.",
+      "transcriptSha256": "552308c89215297cf56d51f3eaa7772fb9337494733efe65b1304ccc48aff71e",
+      "durationMs": 38950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4368526131081938. SHA-256 99d29cf9024b041facd01c5cd23ffd0f35e40c262629c062e142fd7209c1b3cf. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-gold-under-the-river.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Trajan takes the king's capital. Decebalus kills himself before he can be caught, and his head goes to Rome. A cavalryman named Maximus has it carved on his gravestone that he captured the king. Dio adds a last secret. Decebalus had turned a river aside, buried his gold in its bed and let the water back. Then he killed the prisoners who dug. A companion, Bicilis, gave the place away. Historians doubt it. The games in Rome last 123 days, and Dacia becomes a province.",
+      "transcriptSha256": "1d1d2c4235dd7b0ae3c80030a5cfbb753f5e49a3ee115de06f8826435492a37a",
+      "durationMs": 43450
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4605866335733724. SHA-256 17e1656ff893141b5fcab33bb837843102ad0c6ced08157696978577a14fd9ba. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-an-order-in-corinth.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Achaean League runs most of southern Greece, with Rome watching. A Roman envoy, Orestes, calls its leaders to his lodging in Corinth and reads them an order. Sparta must leave the League. So must Argos, and so must Corinth itself. The leaders run out before he has finished. A crowd starts seizing anyone who looks Spartan, going by names, clothes and shoes. Some run to the envoy's house for safety, and the crowd tries to drag them out. The Romans go home and complain.",
+      "transcriptSha256": "a0760f5f2425bc64a23ac73bcb9ff4547a7e05a9e19f908db852645468274ddd",
+      "durationMs": 40000
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4480307392153517. SHA-256 3d9ea4dd1a1bb4dcb7e165b5978810d61303dd3edd20090ece798a1bb6bf3e72. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-nobody-pays.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "A general named Critolaus spends the winter going from town to town, making speeches. He tells the magistrates to stop collecting debts and to lock nobody up for owing money. It makes war very popular. On paper the League is only fighting Sparta. Polybius, who comes from the same League, says everyone knew the real enemy was Rome. In spring a Roman army catches Critolaus in the north. After the battle he is not among the living or the dead, and nobody ever finds out what happened to him.",
+      "transcriptSha256": "d389d1a37cdfe3b94988f2580159c5b4b0ea28b514cc722472c5426341783bfc",
+      "durationMs": 40775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.460588577227935. SHA-256 2c22e21c2b5517ad7c146d7890559b45df31fe17cdbd05436c55f730887b7198. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-freedom-by-quota.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Diaeus takes over, and he needs soldiers. He orders every town to free and arm its slaves, a fixed number from each. Polybius says the numbers were set almost at random. Rich men must pay for the war, and women hand over their own jewellery and their children's. Pausanias counts about 14,000 on foot and 600 on horses. The Romans offer terms once more. Diaeus refuses. For the slaves it is freedom, on the condition that they stand in front of a Roman army.",
+      "transcriptSha256": "bcf26ecf90edee3b429c6116acef6392dfde018241ed8a23fd984006ba36c952",
+      "durationMs": 41325
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4476058567923764. SHA-256 cc2aad483129cb27a52802ec89a79114a279ef912fdfde193083734950bd87c1. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-five-hundred-shields.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The consul Mummius camps near Corinth. Pausanias gives him 23,000 foot soldiers and 3,500 cavalry. His outpost is careless. The Achaeans attack it at night and carry off 500 shields. It is their best moment, and it ruins them. They march out in daylight and offer battle to an army far larger than their own. Their cavalry runs at the first charge. The infantry holds until a thousand picked Romans hit it from the side. Diaeus rides home, kills his wife so she cannot be captured, and takes poison.",
+      "transcriptSha256": "7e950d03055eb5e39a980d96fbf1dfee7e26bfdafbf86035a075351a9a49e546",
+      "durationMs": 45775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4568840686518743. SHA-256 2d1ed82a5d411472dd24df0556c2c95801ee0b8dc01d5cc124d7107090ab22af. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-the-gates-are-open.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Corinth's gates stand open. Most of the people have fled in the night. Mummius does not go in, because he thinks it is a trap. He waits until the third day after the battle. Then he storms a city that is hardly defended and sets fire to it. Pausanias says most of the people found inside were killed, and that the women and children were sold. So were the freed slaves who had lived through the battle. Their freedom had lasted for one campaign.",
+      "transcriptSha256": "6de2daa3e3f048e583b2a877abb13bf119d07013b46bf29ff4279d1e00e492a0",
+      "durationMs": 37750
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4424628295295665. SHA-256 ba13875477ed2d2c996a7a2adef6d64d919c60fb633211e60e5a9627f085fc03. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-dice-on-a-painting.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Polybius arrives in time to see it. Famous paintings are lying on the ground, and Roman soldiers are playing dice on them. One is a Dionysus by Aristeides. The best pieces go to Rome, and lesser ones go to an ally's general. Town walls come down, the leagues are broken up, and Greece starts paying tax. A few years later Rome lifts the fines and lets the leagues return. The Greeks had a saying about losing so fast: had we not perished quickly, we had not been saved.",
+      "transcriptSha256": "4f0d6a315a8b581ca268bd0282340df0a7612096846096c62d57ab276d152210",
+      "durationMs": 39050
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4447591328474667. SHA-256 0d3a59fadbe21e12cb628d1a538d66ce51e78057f1467d9f9313f4fb62c3335c. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-nobody-wants-the-general.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Numantia is a small hill town in Spain, and Rome keeps losing to it. A Roman commander named Mancinus gets his army out by signing a treaty of equals. The senate is ashamed of it. Instead of keeping the treaty, Rome decides to give the Numantines the man who signed it. Another commander takes Mancinus back to Spain and hands him over naked. The Numantines will not take him. They wanted the peace, and they have been offered a general.",
+      "transcriptSha256": "9c1aa3a5c4b50d58d89b6413068ab7f8d37166805db9ec54152af06d979f65e6",
+      "durationMs": 36750
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4526337261816145. SHA-256 d90f9bdadb29cda1c8558fe7a18bbe88b2d55014ba6b606c84a2184a3b3d8c07. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-one-cup-each.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Rome sends its best soldier, Scipio, who destroyed Carthage. He looks at the army first. Out go the traders, the prostitutes and the fortune-tellers. Each man may keep a spit, a brass kettle and one cup. No beds: Scipio sleeps on straw himself. No riding on mules. He makes the men build camps and pull them down, dig ditches and fill them in, all day, against the clock. He will not lead them near the enemy until they can do it without complaint.",
+      "transcriptSha256": "ecb20aa1e27a64b99e80c38724691cb855342fc07cb8ffc5abc000aca88ab150",
+      "durationMs": 38450
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4285805389630066. SHA-256 8686b8c34208cbe522bc0d76ce1e0007b4ae2dc08f2e5db72277449db3c10191. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-a-wall-around-a-town.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Numantines come out and offer battle. Scipio will not fight. He builds instead. Appian describes a ditch, then a wall eight feet wide and ten feet high, with a tower every hundred feet, running about nine kilometres around the town. He gives Scipio 60,000 men. Numantia had 8,000 fighters before the war began. A red flag means an attack by day, and a fire means one at night. It is a great deal of digging for one small town.",
+      "transcriptSha256": "78d3c6252dcbd5ce6b67ff53968dad06eae021e9de8d4a99956a18494f13ddb7",
+      "durationMs": 39225
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.447587443168919. SHA-256 0b148c52e808c8322985c904f3ce15b4b1953f9db142bca02af38a96938d9ce2. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-knives-in-the-river.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "One gap is left. The river Durius runs past the town, and swimmers and small boats use it to bring in food and news. It is too wide and fast to bridge. Scipio builds a tower on each bank and ties long timbers between them with ropes. The timbers are studded with knives and spearheads. The current never lets them rest, so they turn and roll day and night. Nobody can swim past, dive under or row through. Now the town knows nothing about the world outside.",
+      "transcriptSha256": "d73dfbe79b56a799018de4d64abfeef2b85dc02dd28f259dc9b34886c75ebbd8",
+      "durationMs": 39550
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4605413621944217. SHA-256 d069c08ab05d1bdef503b3a59ba8a27a750efb3f64ab883937f1eca4ccd49be1. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-a-bridge-in-pieces.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "On a cloudy night a man named Rhetogenes gets out with five friends, their servants and their horses. They carry a bridge made in sections. They lay it over the Roman wall, kill the guards and lead the horses across. Then they ride from town to town asking their relatives for help. Most are too frightened to listen. The young men of Lutia want to come. Their own elders report them. Scipio surrounds Lutia, demands 400 of them, and cuts off their hands.",
+      "transcriptSha256": "1ef02b7ec63fb0f84c3e1a23e9ca8325dca0166b96a2a4100d3f60d3b807e286",
+      "durationMs": 39150
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4643836982957157. SHA-256 c021acab726458bd3a488d5a88ce3089b02383d10c1f2b33c7c3d1f2353b6854. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-fifty-for-the-parade.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The town sends Avarus to ask for fair terms. Scipio wants everything. The Numantines kill Avarus for bringing the answer. They eat hides, and Appian says that at the end they eat the dead. When they surrender, they ask for one more day, and many use it to kill themselves. Scipio keeps fifty people for his parade in Rome, sells the rest and pulls the town down. Appian cannot say exactly why. Nobody had ordered him to. He took the name Numantinus.",
+      "transcriptSha256": "666b8499529ef7f0af88bdaa1cd7929294138161eaa37a773969de4970dca01d",
+      "durationMs": 39325
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4386542194287826. SHA-256 f9746eb55c8d55ecbd8fa820817f571c1f099b9476226c3d37e85a9e4fd666f0. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-a-palace-for-a-frightened-king.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Masada is a flat rock above the Dead Sea with cliffs on every side. A century earlier King Herod built a palace on it, with baths, storerooms and tanks cut in the stone for rain. Josephus says Herod was afraid of two things: his own people, and Cleopatra. Now Rome has crushed the great Jewish revolt and burned Jerusalem. A group called the Sicarii, led by Eleazar, holds the rock with their families. They are living on food that Herod is said to have stored.",
+      "transcriptSha256": "29dc93a79da40b32ed246e1d6627b564c60413df90f3c5cf423b20f063586923",
+      "durationMs": 37625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4593311373080295. SHA-256 c22b20e17f861ced28552627d5fbb130d5fff9b537cd887f45ba4daf5ebc2e64. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-carrying-water-to-an-army.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Roman governor, Silva, arrives with an army and builds a wall right around the foot of the rock. Its purpose is to keep people in. He puts his main camp where the rock almost touches the next hill. There is no spring nearby. Every jar of water and every sack of food has to come across the desert, and Josephus says who carries it: Jews, under orders, and suffering badly. Up on the rock, the people inside have full tanks.",
+      "transcriptSha256": "782541233a74a697fa2fc5caf239c4564db0aeffb6b947394f2f960353b8147e",
+      "durationMs": 34375
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4514139184856123. SHA-256 a9912566117bcad4e36aa521ea791a170e695becb4b4106dec50a48a34d29b62. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-building-a-road-uphill.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Two paths lead up, and neither is any use to an army. On the west side a spur of pale rock reaches part of the way. Silva has his men pile earth and stone on top of it until there is a ramp. Josephus says it stood 200 cubits high, with a stone platform above that. They drag up a tower covered in iron, 60 cubits tall. From the top they shoot at anyone who shows a face on the wall. Then they bring up the ram.",
+      "transcriptSha256": "a5b3000de092c024c09cb14ecf9f4dafb282fb628bf77e4d71a5be324f92f6ab",
+      "durationMs": 35425
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.444568809130482. SHA-256 7b72c7f45c3cfe05d3e65ca6c2c9b0d9f6b81e21bef5d1a71581d01e018c9f10. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-the-wind-turns.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The ram breaks the stone wall. Behind it the defenders have already built another, of timber and packed earth, and it is cleverer. Each blow only packs the earth tighter. So Silva orders his men to throw torches at it. The wood burns well, but a north wind blows the flames back at the Romans, and they fear for their machines. Then the wind turns to the south. Josephus calls it the hand of God. By evening the wall has burned through. The Romans will come in the morning.",
+      "transcriptSha256": "f44820217808ac1ec98898bd385c698ad2b1db969ebf02142ffc0e7ea70b3dbb",
+      "durationMs": 40950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4599097509778343. SHA-256 82e4623c4e9d7c348b942fbd7c02614a91ca17ef76089a5b98044ae56aa986b3. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-ten-lots.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "What follows is Josephus's account of the night. Eleazar tells his people that they should die free. They burn what they own. The men kill their own families. Ten men are chosen by lot to kill the others, and one of the ten to kill the rest and then himself. Josephus counts 960 dead, with the women and children. He was not there. He gives Eleazar long and beautiful speeches, and no one who could have written them down was alive in the morning.",
+      "transcriptSha256": "0d396d3d58783c45fd6a5dca86c31eaf2a1e0d7441d8688ee280d0d6c7098ed5",
+      "durationMs": 39025
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4592580844689451. SHA-256 dd0b8b4502221c62224562f255959431561374121f7315d23993ef91c0f00864. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/judaea/audio/narration-two-women-and-five-children.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "In the morning the Romans lay planks across and come in ready to fight. Nobody meets them. There is a fire burning, and silence. They shout. Two women and five children climb out of an underground water channel, and one of the women tells them what happened. Josephus says the Romans did not cheer. Many scholars doubt parts of this story, and the bones found on the rock have not settled it. The survivors are the only witnesses Josephus mentions, and he does not give their names.",
+      "transcriptSha256": "f68e78e8b4f26e383f9564a30da4e6c1dd18c9874e95caca18f9a3eff35832b9",
+      "durationMs": 39625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Judaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4518914427548062. SHA-256 5d0dd2a4a280805f79c0dc773bb4f51b161bb351d368ee99fce09b22df4ab6b2. Sentence/token and output provenance: docs/reviews/judaea-narration-generation.json and judaea-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-a-city-that-kept-going.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Palmyra is a city of merchants at an oasis in the Syrian desert. Caravans stop here between the Euphrates and the Mediterranean. Rome has had a bad few decades, with plague, invasions and one emperor after another. Palmyra did some of Rome's fighting in the east, and then stopped handing things back. Queen Zenobia rules with her young son Vaballathus. Zosimus says her people hold Egypt, and Asia Minor as far as Ancyra. A new emperor, Aurelian, wants it all returned.",
+      "transcriptSha256": "5380fbac1c7b7ece0dcc4c9c6cafe3a20d8463aed3c1a5df5d94644175fe0834",
+      "durationMs": 40550
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.460732063353201. SHA-256 57495693c55cf770627879b261da9e3e69ec37852641907600518d7b1bf6436f. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-the-wrong-emperor.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The armies meet near the river Orontes. Palmyra's cavalry wear heavy armour, on man and horse. Aurelian tells his lighter riders to run away, and to keep running until the heavy horses are worn out. Then they turn round. Zenobia's general, Zabdas, reaches Antioch before the news does. He is afraid the city will turn on him. So he finds a man who looks something like Aurelian, dresses him up, and parades him through the streets as a prisoner. It works for one evening. That night Zabdas and the queen leave quietly for Emesa.",
+      "transcriptSha256": "4698cc12416414df6ae59027e4f7fba7a63b1974eaabf54594953cdab7d47795",
+      "durationMs": 44350
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4642779155720789. SHA-256 afa7874b6ce651296f97ac7938be3fae2c532f7b1512aab778d0b1f409188d64. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-clubs-against-iron.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "At Emesa the two sides fight again. This time the Roman cavalry give way, and the Palmyrene riders break their own line chasing them. The Roman infantry turn on the scattered horsemen. Among Aurelian's troops are men from Palestine who have brought clubs. An iron coat stops a blade well enough. It is less help when somebody hits it with a heavy piece of wood. Zosimus says the clubs surprised everyone and did a good deal of the work. Zenobia falls back across the desert to Palmyra.",
+      "transcriptSha256": "c51e449b58573c6f21112bba07a828074d862504afb24441de16fa82c31ed0d9",
+      "durationMs": 40500
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4640599859732062. SHA-256 38e4e33e021d845fc02669a96e60227c732889b3bff6c6f37900c43c95c94ffc. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-an-insult-from-the-wall.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Aurelian surrounds Palmyra. The people inside think an army in the desert will run out of food before they do, and they make jokes about him from the wall. One man is especially rude to the emperor in person. A Persian soldier in the Roman army asks Aurelian whether he would like that man dead. He puts some others in front of him as cover, bends his bow and waits until the man leans out. The arrow brings him down off the wall, in front of the emperor and both armies.",
+      "transcriptSha256": "e7ffb97848d46fd6a81b7f6990ff3d751847efd69008824e42aca509e7332f8c",
+      "durationMs": 37100
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4687880783087444. SHA-256 a79f669b08b38b21a2b1d3fa6038d0b04cd9e8a9b6acc3f7986826f6915e0b6d. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-the-fastest-camel.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "It is Palmyra that runs out of food. Zenobia decides to ask the Persians for help. She gets out of the city on a female camel, a kind Zosimus says is faster than a horse, and rides for the Euphrates. Aurelian sends riders after her. She reaches the river and has already stepped into a boat when they catch her. Zosimus says the emperor was delighted, and then uneasy. He suspected that people in later times would not think much of him for beating a woman.",
+      "transcriptSha256": "4e617933bdc4e9dc045ea9634de5e07df120604b80558b6de84b606b175e5da4",
+      "durationMs": 38000
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.462717116405708. SHA-256 7b51947339027cc1684f844241c71f8e72c17277e275b6015d6c2cde98e62604. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/syria/audio/narration-two-endings-for-a-queen.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Palmyra opens its gates. At her trial Zenobia blames her advisers. One of them, the scholar Longinus, is put to death, and Zosimus says he comforted the people who were crying for him. The city rebels again and Aurelian comes back and destroys it. As for the queen, Zosimus repeats a report that she died on the way to Europe, of illness or because she stopped eating. Another ancient book has her walk through Rome in gold chains, and then live quietly in a country house. That book is famous for making things up.",
+      "transcriptSha256": "e504f127d8fc5a3bb0c0c911163e3c57fb60fd788546177a045b67ffb63e7fa9",
+      "durationMs": 41950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4569542737715635. SHA-256 f69dbbd54d6f12f34eff2161dd6d9d501c56942493176ee64d2bc418909bd604. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-the-lodger.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Pudentilla is a rich widow in the port of Oea, now Tripoli in Libya. Her husband has been dead about fourteen years and she is a little over forty. Apuleius is a writer who gives talks on philosophy. He falls ill on a journey and stays in the town. Her elder son Pontianus knows him from their student days in Athens, and has an idea. His mother ought to marry again, and it would be safer if she married a friend. He talks Apuleius into it. Then the rest of the family find out.",
+      "transcriptSha256": "5e95de98400e6558313285771e4c60a852a0ba7a836e25892db6d6850481ede9",
+      "durationMs": 41300
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4623164223618776. SHA-256 8996ae9db7304780704e13871d8d1423b92d1912bb67b60cecc9353fe64bf4d0. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-charged-with-toothpaste.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "They marry. Then Pontianus dies, and Pudentilla's in-laws take Apuleius to court. They say that a woman like that would never have married him unless he used magic, and magic can mean death. The case is heard at Sabrata, along the coast, by the governor Claudius Maximus. Apuleius defends himself. He reports the evidence with some enjoyment. He is good-looking. He owns a mirror. He once sent a friend some tooth powder with a poem. A slave boy fell down near him, and he answers that the boy had epilepsy long before they met.",
+      "transcriptSha256": "0d865da616e132d2cef5176e707abe97497c6f0dc8666c78dd914e7225b2fec5",
+      "durationMs": 46925
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.455131370233618. SHA-256 dad3b146ad6adae6a20bd2722f0f98aa2acf00dc1981820758f78314762e8f52. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-suspicious-fish.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The prosecution has found out that he pays fishermen for unusual fish. Fish, they say, are used in love spells. Apuleius says he cuts them up to see how they are made, as Aristotle did, and that he has done it in front of plenty of people. One had twelve little bones in its belly. If collecting sea creatures is a crime, he asks, what about shells and pebbles, and crabs' claws? You can pick those up on any beach. He asks if anyone who looks for fish must be a magician.",
+      "transcriptSha256": "fd2ad8140fe864e68f8c951189c60f662b618b446ab91d7a74340d1c87eed126",
+      "durationMs": 36875
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4343273183819674. SHA-256 3dbf29530cdf20a23a77589ca3e6e61d43f70e83eb12a5332503563d174ae8e1. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-the-skeleton.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Next, he is said to own a secret idol, a horrible thing in the shape of a skeleton, and to pray to it at night. Apuleius says it is a statue of Mercury. He calls the carver, Saturninus, who is well known in town. Pontianus had found some ebony for it. Then Apuleius has the figure brought into court and handed to the governor. It has a pleasant young face and good hair. He asks them to point out the skeleton. There was also something wrapped in a handkerchief. He says that is a religious matter, and he will not tell them what it is.",
+      "transcriptSha256": "d4a9c0843ea83efe7782aab46a5c186cf919c9692d87c511f18d59e0c46399e3",
+      "durationMs": 44175
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.3610353270374256. SHA-256 5d54bfe7675b57c604285b19d4d59686a1ee5391c0518c2ac3ff762134743fa7. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-one-line-of-a-letter.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Now the serious evidence. The prosecution has a letter from Pudentilla to her son, and one of them has been carrying it round the forum. It says, in her own words, that Apuleius is a magician. Apuleius asks for the rest to be read. The whole sentence is a complaint. She wants to marry, she says, and her son was in favour of it. Now spiteful people have been talking to him, and suddenly Apuleius is a magician. She writes that she has not been bewitched. His accusers had shown everyone the middle of a sentence.",
+      "transcriptSha256": "bb7122c99ea7aa4ce8fde5e4f9296d0d3c2a93cb1efb69173706f4372551e32d",
+      "durationMs": 43175
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4410309104281105. SHA-256 65937db5772ff63f3341bcfd934517bd1479064184d8c39c8485838bbe56f843. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-follow-the-money.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Why would a man use magic to marry for money, and then not take any? Her dowry was 300,000 sesterces, he says, small for a woman with millions, and it goes back to her family. Then he comes to her will. The other side is sure that it names him. He asks the governor to have it opened. The heir is her younger son, Pudens, in whose name the case was brought. Apuleius gets a small gift, for politeness. The speech ends there and gives no verdict. He is usually thought to have won, since he was later a well-known speaker in Carthage.",
+      "transcriptSha256": "ee3cb5a7d8c45408d7f48242ebc4c762c69d919f9a58130d897f91103d50a64a",
+      "durationMs": 45050
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4396499187895415. SHA-256 7d674cd5975e1f1dd64b6d852ac2bfb071dc8c5728a1a2863865e284f01dbe41. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-the-goddess-pays-the-rent.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Ephesus is one of the largest cities in Roman Asia, and it belongs to Artemis. Her temple is famous all over the Greek world. People come to pray, to see it, and to spend money. The city is proud of its title, keeper of her temple. It also keeps a sacred stone that is said to have fallen from the sky. A great many people here earn their living from the goddess, and one trade does especially well. The silversmiths make small silver shrines of Artemis, and visitors buy them.",
+      "transcriptSha256": "c1465b6ee8b5943c516cffb1ebbdcb72fd37fc51275448096e08ed77d195fd75",
+      "durationMs": 39275
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4655223883514434. SHA-256 3bd4b49f8f8a7c4c8cc7fd4f38f81a6f414386a81d1f286488b43e017a3788dc. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-a-meeting-about-business.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "A silversmith called Demetrius calls the trade together. He starts with money. You know, he says, that this work is where our wealth comes from. Then he tells them about Paul, a travelling preacher who has been in the city for some time. Paul says that gods made by hand are not gods. People are believing him, here and nearly everywhere in Asia. Demetrius says the trade will get a bad name. Then he remembers the goddess, and says that her temple may be despised too. The men are furious.",
+      "transcriptSha256": "d048534e6cdca2a5ff5c8bfdf6dad992e31e6d0f59664f1288742ceb0b5a6fc2",
+      "durationMs": 40950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4445960369390691. SHA-256 9ab38f6c4740a0a82bd2fa1904575b2e3009ed252d9680e7095d83016d59c831. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-everyone-runs-the-same-way.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "They go into the street shouting, “Great is Artemis of the Ephesians!” The noise spreads, and soon the whole town is running for the theatre, which is where the citizens hold their meetings. On the way the crowd grabs two of Paul's companions, Gaius and Aristarchus, and drags them along. Paul wants to go in and speak. His friends will not let him. Some important officials of the province, who like him, send a message as well. They beg him to stay out of the theatre.",
+      "transcriptSha256": "70530cab0f9771aa7f8c512c74bb09b610c05b9e93fd83f736047601f89d033e",
+      "durationMs": 36675
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.457462650134296. SHA-256 6cd9a039fa6ffdc7b89959655f68ea3eae7fcefe34e1a10dc2dcfb248e666d6b. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-two-hours.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The theatre can hold at least 24,000 people. Some of them are shouting one thing and some another. Acts says that most of them had no idea why they were there. A man named Alexander is pushed to the front by the city's Jews. He raises his hand for quiet and wants to explain something. Nobody finds out what. The crowd sees that he is Jewish and starts up again, all together this time: “Great is Artemis of the Ephesians!” They keep it up for about two hours.",
+      "transcriptSha256": "ae0fd1b2a12a4748731d367ccd69fec79ea2be9e52e6c069dcf1e6dac9f4f1d0",
+      "durationMs": 38225
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.442632301059427. SHA-256 be71e19310aa56524016b9fc151aecb92b77658801f2ff0e6afe6939d95180fd. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-the-man-who-knew-the-rules.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "At last the town clerk gets them to be quiet. He agrees with them, which helps. Everyone knows about Artemis, he says, so why are you shouting? These two men have robbed no temple and insulted no goddess. If Demetrius has a complaint, there are courts and there are governors. Use them. Then he mentions Rome. The city could be charged with rioting over today, and there is no reason he could give for it. That is a frightening thing to say in a Roman province. He tells them the meeting is over.",
+      "transcriptSha256": "b6a75a85b138055449c7f197e8160918f1ede789bc5200bd152c11f9a555f5bf",
+      "durationMs": 43250
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4514956916857. SHA-256 9d8e28177d1dff90714ced546269a4074f4a246de585314abe7fe3c76a345313. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/asia/audio/narration-everybody-goes-home.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "And they go. In Acts, nobody is killed and nobody is put on trial. Paul says goodbye soon afterwards and leaves for Macedonia. Whether it all happened quite like this is argued over. Acts is the only account, and it was written by someone on Paul's side. But the author knew the city. The theatre, the clerk, the silversmiths and the title of temple keeper are all known from other evidence. We do not know what became of Demetrius. The shrines were still small enough to carry home.",
+      "transcriptSha256": "c3824cd61a2ea760e6fdbd20ae98ab610d4e73559eead2224bc469e6ea6c2a52",
+      "durationMs": 41400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4517747923473656. SHA-256 dc381f5272d9682349b1a57afe2653bc886be319dfd92e6d757f5107d1038184. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-friends-at-dinner.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Varus governs the land beyond the Rhine for the emperor Augustus. He thinks the hard part is over. When German villages ask for soldiers to guard a road or catch robbers, he sends some, until his army is spread thinly all over the place. Two German nobles, Arminius and Segimer, often eat at his table. They are planning to destroy him. Some people tell Varus so. He tells them off for being nervous and for saying bad things about his friends. Then news comes of a revolt a long way off.",
+      "transcriptSha256": "6a6bc3fd56b05b55ec8d70c083711060a49144dfe336eb3ff1140b775b8acba2",
+      "durationMs": 41400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4573470395709769. SHA-256 a3f91dfa19ade3df44ae30934283a0b55d06d9a2db543fc3638917f9c0e5ef86. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-bring-the-family.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Varus sets out to deal with it, and marches as if it were peacetime. There are wagons and pack animals, and a great many women, children and servants. His German friends see him off, then ask to be excused. They will collect some troops, they say, and catch him up. The road goes in among steep hills and very tall trees. The soldiers have to cut a way through and bridge the gaps. The column stretches out. All over the country, the villages are killing the soldiers they had asked for.",
+      "transcriptSha256": "68fab6a991f7ff299caa7b3470473e224dc73052019aacd2d48ba3ed86b24fd6",
+      "durationMs": 39400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4356018224131464. SHA-256 3b60e7a324126b0ecf5b2c6f8f406dbfee336aa7f63049674bc5ed5147dedbdb. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-rain.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "A violent storm comes down on them. The ground turns slippery round the roots and logs. Treetops snap off and fall. The column is in pieces, with soldiers mixed up among wagons and children, and that is when the Germans attack. They know the paths and come out of the thickest part of the wood on every side. At first they throw spears from a distance. Hardly anyone fights back, so they come closer. The Romans cannot even form a line. They were never marching in one.",
+      "transcriptSha256": "8c909de17302558a7c76ad9ba0cbee2759407838151b200bceda3b1a0db99cf9",
+      "durationMs": 40775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.448745113564265. SHA-256 84a27e7fef2b931a6e613b22f864ec5ccce24f0fb7a5cc90001201b1fc06cb03. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-the-fourth-day.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "They manage to make a camp. They burn most of the wagons and leave behind anything they do not need. For the next two days they keep moving, in better order, in and out of the trees. It costs them more men each time. On the fourth day the storm comes back. Dio says that the wet made their bows, spears and shields almost useless, while the Germans had less to carry. More of them were arriving too, now that it looked safe. Varus was already wounded. He and his senior officers killed themselves. After that the army stopped fighting.",
+      "transcriptSha256": "82e6183cd40dca4bae68c58583c8e32b072db43d105d82c1e17f23ca67e0c6be",
+      "durationMs": 45700
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4521402670482069. SHA-256 c06a3046d6444e60d05463f461cc44e3493e47c3b3c2bbc62f0d59068940e26f. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-the-trumpet-trick.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "One Roman fort holds out. It has plenty of archers, and the Germans do not know how to besiege it. They wait for the food to run out instead. When it does, the people inside pick a stormy night and creep out, a few soldiers and many who are not. They pass the first guards, and the second. At the third they are seen. The children are cold and call out in the dark. Then the trumpeters play the signal for a fast march. The Germans think a relief army has come, and stop chasing them.",
+      "transcriptSha256": "1c2277c918dab5e04c501dd2338eef73b5ccb1f61c37b3b10679065f5e6430fa",
+      "durationMs": 41125
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4445208044159974. SHA-256 8d6f14b16f6ad771eae607844817eebe269ab5cd97e8e0d0fee1f62446d8715d. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-what-stayed-in-the-ground.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Three legions were gone. Suetonius says Augustus let his beard grow for months and hit his head against a door, shouting, “Quintilius Varus, give me back my legions!” Six years later a Roman army found the place, with the bones still lying where the men had fallen, and buried them. At Kalkriese in northern Germany, archaeologists have found a turf wall, pits of cut bones, a cavalryman's face mask, and coins stamped VAR. Most scholars read that as Varus. Rome kept its border on the Rhine.",
+      "transcriptSha256": "06383b810bda9e54dcdcc8611c0cb55f1402acd76714ecfab4426361e65d5b1c",
+      "durationMs": 39675
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4428298409305822. SHA-256 f36017d16fea7057b21ffef315853d5ede571c01f59eb6281aeb21428f7be0fd. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
   }
 ]

@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "a-tomb-full-of-treasure",
+      "bytes": 209856,
+      "sha256": "0e234a96eaa984fcf0cba69dc7197027a714f42f7c29b43b59093fe98c5fb22b",
+      "durationMs": 40500,
+      "gain": 1.4439563374844768,
+      "sourcePeak": 0.635772705078125,
+      "sourceRms": 0.08310500593740429
+    },
+    {
+      "id": "one-good-day-one-bad-night",
+      "bytes": 219624,
+      "sha256": "9ef0583d085d189604aa346c557242a19889f22a3a0c9330cfc359d2c78f0553",
+      "durationMs": 41775,
+      "gain": 1.4584128188188965,
+      "sourcePeak": 0.612945556640625,
+      "sourceRms": 0.08228122960217989
+    },
+    {
+      "id": "the-oars-go-up",
+      "bytes": 205992,
+      "sha256": "46b75ead09fad6747d4de02a0cc9b9aae3b0ed1c0daa13fa9e69261383a27619",
+      "durationMs": 40550,
+      "gain": 1.4522431513846383,
+      "sourcePeak": 0.595367431640625,
+      "sourceRms": 0.08263079077741646
+    },
+    {
+      "id": "the-high-window",
+      "bytes": 203352,
+      "sha256": "02118829ac06f12a657b289ef9bd459df7fa562c2074ba80fdf0f825b73d2248",
+      "durationMs": 40100,
+      "gain": 1.4494579321188417,
+      "sourcePeak": 0.63031005859375,
+      "sourceRms": 0.0827895707359937
+    },
+    {
+      "id": "one-caesar-too-many",
+      "bytes": 207792,
+      "sha256": "9d68c6613789b021c933e5771f7e2da8f9d9c2d8ecb50592ed27e0c5f6508946",
+      "durationMs": 40400,
+      "gain": 1.4536804950449969,
+      "sourcePeak": 0.578369140625,
+      "sourceRms": 0.08254908861268415
+    },
+    {
+      "id": "the-truth-no-one-knows",
+      "bytes": 217320,
+      "sha256": "8da502c05cb0876c0fd4b07afed1b92b60ee5fa441525309eb06af075a0c32a6",
+      "durationMs": 42675,
+      "gain": 1.4653338751354619,
+      "sourcePeak": 0.55487060546875,
+      "sourceRms": 0.08189259938381392
+    }
+  ]
+}

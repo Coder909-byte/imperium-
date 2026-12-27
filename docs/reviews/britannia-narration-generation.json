@@ -1,0 +1,245 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "the-kings-will",
+      "transcript": "Prasutagus rules the Iceni, in what is now Norfolk, as an ally of Rome. He has no son to follow him. In his will he names the emperor Nero as his heir, together with his own two daughters. Tacitus says he hoped this would keep his kingdom and his household out of harm's way. It is a careful man's bargain: give Rome a share, and Rome may leave the rest alone. Then he dies, and the Romans in Britain read the will differently.",
+      "transcriptSha256": "84a17e74159af5cfd648cae8d0ff0c82d5bdcc8b1778ba072979fdc8b36b03cb",
+      "durationMs": 35125,
+      "chunks": [
+        {
+          "text": "Prasutagus rules the Iceni, in what is now Norfolk, as an ally of Rome.",
+          "tokens": 79
+        },
+        {
+          "text": "He has no son to follow him.",
+          "tokens": 35
+        },
+        {
+          "text": "In his will he names the emperor Nero as his heir, together with his own two daughters.",
+          "tokens": 89
+        },
+        {
+          "text": "Tacitus says he hoped this would keep his kingdom and his household out of harm's way.",
+          "tokens": 91
+        },
+        {
+          "text": "It is a careful man's bargain: give Rome a share, and Rome may leave the rest alone.",
+          "tokens": 89
+        },
+        {
+          "text": "Then he dies, and the Romans in Britain read the will differently.",
+          "tokens": 69
+        }
+      ],
+      "wavSha256": "b4d4821937fbd8c56995f0664b992d557e951228b68f7089a4666d34d9809665"
+    },
+    {
+      "id": "what-was-taken",
+      "transcript": "Rome treats the kingdom as if it had been conquered. Centurions strip the land, Tacitus writes, and slaves strip the king's house. Leading Iceni lose estates their families had held for generations. The king's widow, Boudica, is flogged. Her daughters are raped. Dio, writing later, gives another cause: money. Grants from Claudius are called back, and Seneca demands repayment of forty million sesterces. The two accounts differ, but both begin with Romans taking what they believe they are owed.",
+      "transcriptSha256": "7d6d2c0b02f6e1638ba42141d6f299729d43bad34115378224335d4e5ba7fbe8",
+      "durationMs": 42350,
+      "chunks": [
+        {
+          "text": "Rome treats the kingdom as if it had been conquered.",
+          "tokens": 51
+        },
+        {
+          "text": "Centurions strip the land, Tacitus writes, and slaves strip the king's house.",
+          "tokens": 84
+        },
+        {
+          "text": "Leading Iceni lose estates their families had held for generations.",
+          "tokens": 74
+        },
+        {
+          "text": "The king's widow, Boudica, is flogged.",
+          "tokens": 39
+        },
+        {
+          "text": "Her daughters are raped.",
+          "tokens": 24
+        },
+        {
+          "text": "Dio, writing later, gives another cause: money.",
+          "tokens": 52
+        },
+        {
+          "text": "Grants from Claudius are called back, and Seneca demands repayment of forty million sesterces.",
+          "tokens": 101
+        },
+        {
+          "text": "The two accounts differ, but both begin with Romans taking what they believe they are owed.",
+          "tokens": 94
+        }
+      ],
+      "wavSha256": "0a27c71b636b939c266c9012f3ef8102b1e27a93e975637b1b156c2dab4f9686"
+    },
+    {
+      "id": "camulodunum",
+      "transcript": "The Iceni rise, and the Trinobantes join them. Their target is Camulodunum, modern Colchester, where retired soldiers have driven local people from their homes and called them captives and slaves. A temple to the dead emperor Claudius stands over the town. There is no wall. The colonists ask for help and the procurator sends about two hundred men, badly armed. The town burns. The last defenders hold the temple for two days. A legion marching to save them loses its infantry on the road; its commander escapes with the cavalry.",
+      "transcriptSha256": "a8fa428ba2f72e751b31f85a1ad54e7b17c288e9e18f9916b1e58e3663a37a6d",
+      "durationMs": 45475,
+      "chunks": [
+        {
+          "text": "The Iceni rise, and the Trinobantes join them.",
+          "tokens": 55
+        },
+        {
+          "text": "Their target is Camulodunum, modern Colchester, where retired soldiers have driven local people from their homes and called them captives and slaves.",
+          "tokens": 157
+        },
+        {
+          "text": "A temple to the dead emperor Claudius stands over the town.",
+          "tokens": 64
+        },
+        {
+          "text": "There is no wall.",
+          "tokens": 21
+        },
+        {
+          "text": "The colonists ask for help and the procurator sends about two hundred men, badly armed.",
+          "tokens": 99
+        },
+        {
+          "text": "The town burns.",
+          "tokens": 18
+        },
+        {
+          "text": "The last defenders hold the temple for two days.",
+          "tokens": 54
+        },
+        {
+          "text": "A legion marching to save them loses its infantry on the road; its commander escapes with the cavalry.",
+          "tokens": 108
+        }
+      ],
+      "wavSha256": "1a97f621dba102375bde12cbaf582fd3cbd3a36d28f9e267a904fd317a69c20b"
+    },
+    {
+      "id": "london-is-left",
+      "transcript": "The governor, Suetonius Paulinus, has been fighting on Mona, the island of Anglesey. He marches back through hostile country to London, a town busy with traders but never made a colony. He looks at the number of his troops and decides he cannot hold it. He will lose one town to save the province. People who can keep up may leave with his column. Those who stay, Tacitus says, because they are women, or old, or fond of the place, are killed. London burns. Verulamium, near today's St Albans, is destroyed after it.",
+      "transcriptSha256": "8dc78d15b9debaeb4bd66660f4417927c8877b40e8165eaed6da3ecbfddc9dd7",
+      "durationMs": 42850,
+      "chunks": [
+        {
+          "text": "The governor, Suetonius Paulinus, has been fighting on Mona, the island of Anglesey.",
+          "tokens": 89
+        },
+        {
+          "text": "He marches back through hostile country to London, a town busy with traders but never made a colony.",
+          "tokens": 108
+        },
+        {
+          "text": "He looks at the number of his troops and decides he cannot hold it.",
+          "tokens": 75
+        },
+        {
+          "text": "He will lose one town to save the province.",
+          "tokens": 48
+        },
+        {
+          "text": "People who can keep up may leave with his column.",
+          "tokens": 55
+        },
+        {
+          "text": "Those who stay, Tacitus says, because they are women, or old, or fond of the place, are killed.",
+          "tokens": 98
+        },
+        {
+          "text": "London burns.",
+          "tokens": 17
+        },
+        {
+          "text": "Verulamium, near today's St Albans, is destroyed after it.",
+          "tokens": 69
+        }
+      ],
+      "wavSha256": "58fe27fee8ecdc98bf8502ac577c2cf17ffd12a5e4c4c53c22b3a9236ca2eb33"
+    },
+    {
+      "id": "the-narrow-ground",
+      "transcript": "Suetonius picks his ground: a narrow approach with woods behind him, so that he can only be attacked from the front. He has about ten thousand men. The Britons come in far greater numbers, so sure of the result that their families watch from wagons at the edge of the field. The Romans hold, throw their javelins and push forward in a wedge. The Britons turn, and their own wagons block the way out. Tacitus reports nearly eighty thousand British dead and four hundred Roman. No one has found the battlefield, and historians doubt the count.",
+      "transcriptSha256": "fee477215dcb7a8361cd1c9db1a0b9155a7430505eaabf1ca1967d44119e5961",
+      "durationMs": 42625,
+      "chunks": [
+        {
+          "text": "Suetonius picks his ground: a narrow approach with woods behind him, so that he can only be attacked from the front.",
+          "tokens": 125
+        },
+        {
+          "text": "He has about ten thousand men.",
+          "tokens": 36
+        },
+        {
+          "text": "The Britons come in far greater numbers, so sure of the result that their families watch from wagons at the edge of the field.",
+          "tokens": 127
+        },
+        {
+          "text": "The Romans hold, throw their javelins and push forward in a wedge.",
+          "tokens": 71
+        },
+        {
+          "text": "The Britons turn, and their own wagons block the way out.",
+          "tokens": 62
+        },
+        {
+          "text": "Tacitus reports nearly eighty thousand British dead and four hundred Roman.",
+          "tokens": 81
+        },
+        {
+          "text": "No one has found the battlefield, and historians doubt the count.",
+          "tokens": 72
+        }
+      ],
+      "wavSha256": "b1e71fe00365b15a1764d40186018f165cb010094c91e61be91f69abb321ad9b"
+    },
+    {
+      "id": "what-the-war-cost",
+      "transcript": "Boudica dies soon after: by poison, says Tacitus; of sickness, says Dio. Fresh troops arrive from Germany and Suetonius lays waste to every people that had rebelled or wavered. Hunger does more. The Britons had left their fields unsown. A new procurator, Julius Classicianus, writes to Rome that the fighting will not end while this governor stays. Nero sends a freedman to look into it, and in time Suetonius is told to hand over his army. The next governor picks no quarrels. Tacitus calls that laziness and says he named it peace.",
+      "transcriptSha256": "86b6cb1285b22ca9460fec706bb2e0229b70199cd5384bf24de240dd2d1dc2cb",
+      "durationMs": 45475,
+      "chunks": [
+        {
+          "text": "Boudica dies soon after: by poison, says Tacitus; of sickness, says Dio.",
+          "tokens": 82
+        },
+        {
+          "text": "Fresh troops arrive from Germany and Suetonius lays waste to every people that had rebelled or wavered.",
+          "tokens": 111
+        },
+        {
+          "text": "Hunger does more.",
+          "tokens": 19
+        },
+        {
+          "text": "The Britons had left their fields unsown.",
+          "tokens": 44
+        },
+        {
+          "text": "A new procurator, Julius Classicianus, writes to Rome that the fighting will not end while this governor stays.",
+          "tokens": 116
+        },
+        {
+          "text": "Nero sends a freedman to look into it, and in time Suetonius is told to hand over his army.",
+          "tokens": 107
+        },
+        {
+          "text": "The next governor picks no quarrels.",
+          "tokens": 40
+        },
+        {
+          "text": "Tacitus calls that laziness and says he named it peace.",
+          "tokens": 61
+        }
+      ],
+      "wavSha256": "2941fb6ec946dd0a3761d0f8e741215d3e3679ed2f2eee98ec6bbdc5af239fcb"
+    }
+  ]
+}

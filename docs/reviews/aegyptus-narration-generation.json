@@ -1,0 +1,249 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "a-tomb-full-of-treasure",
+      "transcript": "The sea battle at Actium is lost, and the war has followed Antony and Cleopatra home to Alexandria. Octavian, whom Plutarch calls Caesar, is marching on the city from the east. Cleopatra has built herself a tomb beside the temple of Isis. She moves her treasure into it and packs the space around it with torch-wood and tow. The meaning is plain: press me, and it burns. So Octavian keeps writing to her kindly. Dio says he wants the money, and he wants the queen alive to walk in his triumph.",
+      "transcriptSha256": "c17114128cf14422c5a03f5ebffc51d736f747bbc56b1f3bf99915e4a3f88f10",
+      "durationMs": 40500,
+      "chunks": [
+        {
+          "text": "The sea battle at Actium is lost, and the war has followed Antony and Cleopatra home to Alexandria.",
+          "tokens": 109
+        },
+        {
+          "text": "Octavian, whom Plutarch calls Caesar, is marching on the city from the east.",
+          "tokens": 81
+        },
+        {
+          "text": "Cleopatra has built herself a tomb beside the temple of Isis.",
+          "tokens": 70
+        },
+        {
+          "text": "She moves her treasure into it and packs the space around it with torch-wood and tow.",
+          "tokens": 89
+        },
+        {
+          "text": "The meaning is plain: press me, and it burns.",
+          "tokens": 50
+        },
+        {
+          "text": "So Octavian keeps writing to her kindly.",
+          "tokens": 49
+        },
+        {
+          "text": "Dio says he wants the money, and he wants the queen alive to walk in his triumph.",
+          "tokens": 92
+        }
+      ],
+      "wavSha256": "427c5376e4bbefe0067c49f49194ade26de10c36a207cc6b197e3ea37bcff47b"
+    },
+    {
+      "id": "one-good-day-one-bad-night",
+      "transcript": "Antony rides out and beats Octavian's cavalry near the hippodrome. He comes back to the palace still in his armour, kisses Cleopatra and presents his bravest soldier to her. She rewards the man. That night he deserts to Octavian. At supper Antony tells the slaves to pour generously, since tomorrow they may be serving someone else. Around midnight, Plutarch writes, people hear music and shouting pass through the city and out by the gate that faces the enemy. Some say it is Antony's own god, Dionysus, leaving him.",
+      "transcriptSha256": "a79efd03c18ddd0763bd21521da1a12159a327da3a73b5aad28b59e0609ad65d",
+      "durationMs": 41775,
+      "chunks": [
+        {
+          "text": "Antony rides out and beats Octavian's cavalry near the hippodrome.",
+          "tokens": 74
+        },
+        {
+          "text": "He comes back to the palace still in his armour, kisses Cleopatra and presents his bravest soldier to her.",
+          "tokens": 113
+        },
+        {
+          "text": "She rewards the man.",
+          "tokens": 23
+        },
+        {
+          "text": "That night he deserts to Octavian.",
+          "tokens": 39
+        },
+        {
+          "text": "At supper Antony tells the slaves to pour generously, since tomorrow they may be serving someone else.",
+          "tokens": 107
+        },
+        {
+          "text": "Around midnight, Plutarch writes, people hear music and shouting pass through the city and out by the gate that faces the enemy.",
+          "tokens": 135
+        },
+        {
+          "text": "Some say it is Antony's own god, Dionysus, leaving him.",
+          "tokens": 64
+        }
+      ],
+      "wavSha256": "1a68a15ea9dd04c90080d6e6be5db547a2e9eb6fb50848d1b4e45ba836f41f9e"
+    },
+    {
+      "id": "the-oars-go-up",
+      "transcript": "At daybreak Antony stands on high ground and watches his ships row out to meet the enemy. They come close. Then his crews lift their oars in salute. Octavian's crews salute them back, and the two fleets become one and turn towards the city. His cavalry deserts as he watches. His infantry fights and loses. Antony goes back into Alexandria shouting that Cleopatra has betrayed him. Dio says she had. Plutarch only says that Antony believed it.",
+      "transcriptSha256": "50a283c44bc65bb8e873275e8f9eb74dc60ad290562f506ea206a835612ed248",
+      "durationMs": 40550,
+      "chunks": [
+        {
+          "text": "At daybreak Antony stands on high ground and watches his ships row out to meet the enemy.",
+          "tokens": 99
+        },
+        {
+          "text": "They come close.",
+          "tokens": 18
+        },
+        {
+          "text": "Then his crews lift their oars in salute.",
+          "tokens": 45
+        },
+        {
+          "text": "Octavian's crews salute them back, and the two fleets become one and turn towards the city.",
+          "tokens": 100
+        },
+        {
+          "text": "His cavalry deserts as he watches.",
+          "tokens": 38
+        },
+        {
+          "text": "His infantry fights and loses.",
+          "tokens": 35
+        },
+        {
+          "text": "Antony goes back into Alexandria shouting that Cleopatra has betrayed him.",
+          "tokens": 82
+        },
+        {
+          "text": "Dio says she had.",
+          "tokens": 23
+        },
+        {
+          "text": "Plutarch only says that Antony believed it.",
+          "tokens": 48
+        }
+      ],
+      "wavSha256": "05244efe9d2855e366487cc7ea9452bda40e54a9db11e64950467b4b0d5b0859"
+    },
+    {
+      "id": "the-high-window",
+      "transcript": "Cleopatra shuts herself in the tomb and sends word that she is dead. Antony believes the message. He asks his slave Eros to kill him, as Eros once promised. Eros draws the sword, turns away and kills himself. Antony stabs himself in the belly and does it badly. Then a second message comes: she is alive. The tomb doors are sealed, so he is tied to ropes, and Cleopatra and two women haul him up to a window while people watch from below. He dies inside, with her.",
+      "transcriptSha256": "a7382735069aced23077dca60cdc9b70a50772ce07db62a1175da7d0bd8dc41c",
+      "durationMs": 40100,
+      "chunks": [
+        {
+          "text": "Cleopatra shuts herself in the tomb and sends word that she is dead.",
+          "tokens": 73
+        },
+        {
+          "text": "Antony believes the message.",
+          "tokens": 30
+        },
+        {
+          "text": "He asks his slave Eros to kill him, as Eros once promised.",
+          "tokens": 69
+        },
+        {
+          "text": "Eros draws the sword, turns away and kills himself.",
+          "tokens": 58
+        },
+        {
+          "text": "Antony stabs himself in the belly and does it badly.",
+          "tokens": 56
+        },
+        {
+          "text": "Then a second message comes: she is alive.",
+          "tokens": 46
+        },
+        {
+          "text": "The tomb doors are sealed, so he is tied to ropes, and Cleopatra and two women haul him up to a window while people watch from below.",
+          "tokens": 149
+        },
+        {
+          "text": "He dies inside, with her.",
+          "tokens": 30
+        }
+      ],
+      "wavSha256": "c8a3cf0e20a7f37796c08f9a21a69b4ddf1899ab57cf98d7c1bc85efbecaa737"
+    },
+    {
+      "id": "one-caesar-too-many",
+      "transcript": "Octavian walks into Alexandria talking with Areius, a philosopher. In the gymnasium the people throw themselves down in front of him. He tells them, in Greek, that the city is forgiven: for Alexander who founded it, for its beauty, and to please his friend Areius. He goes to see Alexander's body. Then there is Caesarion, Cleopatra's son, said to be Julius Caesar's. Areius remarks that it is not good to have too many Caesars. The boy is lured back from the road to India and killed.",
+      "transcriptSha256": "beefe4e80d335c2a9d98933282daf1c9efaf21e9d468485c225f9818bc020208",
+      "durationMs": 40400,
+      "chunks": [
+        {
+          "text": "Octavian walks into Alexandria talking with Areius, a philosopher.",
+          "tokens": 73
+        },
+        {
+          "text": "In the gymnasium the people throw themselves down in front of him.",
+          "tokens": 71
+        },
+        {
+          "text": "He tells them, in Greek, that the city is forgiven: for Alexander who founded it, for its beauty, and to please his friend Areius.",
+          "tokens": 140
+        },
+        {
+          "text": "He goes to see Alexander's body.",
+          "tokens": 38
+        },
+        {
+          "text": "Then there is Caesarion, Cleopatra's son, said to be Julius Caesar's.",
+          "tokens": 75
+        },
+        {
+          "text": "Areius remarks that it is not good to have too many Caesars.",
+          "tokens": 64
+        },
+        {
+          "text": "The boy is lured back from the road to India and killed.",
+          "tokens": 57
+        }
+      ],
+      "wavSha256": "81d215ec4935575af6d1be6bb503338acc775950dde0ce3ab4306858a7ba9955"
+    },
+    {
+      "id": "the-truth-no-one-knows",
+      "transcript": "Cleopatra visits Antony's grave, bathes and dines. A countryman brings a basket of figs, and the guards let him in. She sends Octavian a sealed letter asking to be buried beside Antony. By the time his men break in she is dead on a golden couch, with her women Iras and Charmion dying beside her. A snake in the figs, people said, or poison in a hollow comb. Plutarch says no one knows. Octavian grants the burial. Egypt becomes a Roman possession, closed to senators without his permission.",
+      "transcriptSha256": "48954cb5bd602bdf33ac2d1ad0b96fdf3cb15b26fcc59db97c7707bd109e700c",
+      "durationMs": 42675,
+      "chunks": [
+        {
+          "text": "Cleopatra visits Antony's grave, bathes and dines.",
+          "tokens": 57
+        },
+        {
+          "text": "A countryman brings a basket of figs, and the guards let him in.",
+          "tokens": 70
+        },
+        {
+          "text": "She sends Octavian a sealed letter asking to be buried beside Antony.",
+          "tokens": 75
+        },
+        {
+          "text": "By the time his men break in she is dead on a golden couch, with her women Iras and Charmion dying beside her.",
+          "tokens": 124
+        },
+        {
+          "text": "A snake in the figs, people said, or poison in a hollow comb.",
+          "tokens": 66
+        },
+        {
+          "text": "Plutarch says no one knows.",
+          "tokens": 32
+        },
+        {
+          "text": "Octavian grants the burial.",
+          "tokens": 32
+        },
+        {
+          "text": "Egypt becomes a Roman possession, closed to senators without his permission.",
+          "tokens": 80
+        }
+      ],
+      "wavSha256": "e9d499622bddf6e50fe1e6506c0d190aa800bce98aa54a51d4ee5408dd529416"
+    }
+  ]
+}

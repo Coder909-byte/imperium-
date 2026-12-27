@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_nobody_wants_the_general": "hispania/audio/narration-nobody-wants-the-general.mp3",
+      "narration_one_cup_each": "hispania/audio/narration-one-cup-each.mp3",
+      "narration_a_wall_around_a_town": "hispania/audio/narration-a-wall-around-a-town.mp3",
+      "narration_knives_in_the_river": "hispania/audio/narration-knives-in-the-river.mp3",
+      "narration_a_bridge_in_pieces": "hispania/audio/narration-a-bridge-in-pieces.mp3",
+      "narration_fifty_for_the_parade": "hispania/audio/narration-fifty-for-the-parade.mp3"
     },
     "planes": [
       {
@@ -115,6 +121,11 @@
       ],
       "audio": {
         "bedIntensity": 0.2,
+        "narration": {
+          "asset": "narration_nobody_wants_the_general",
+          "durationMs": 36750,
+          "transcriptSha256": "9c1aa3a5c4b50d58d89b6413068ab7f8d37166805db9ec54152af06d979f65e6"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -157,6 +168,11 @@
       ],
       "audio": {
         "bedIntensity": 0.24,
+        "narration": {
+          "asset": "narration_one_cup_each",
+          "durationMs": 38450,
+          "transcriptSha256": "ecb20aa1e27a64b99e80c38724691cb855342fc07cb8ffc5abc000aca88ab150"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -242,6 +258,11 @@
       ],
       "audio": {
         "bedIntensity": 0.36,
+        "narration": {
+          "asset": "narration_a_wall_around_a_town",
+          "durationMs": 39225,
+          "transcriptSha256": "78d3c6252dcbd5ce6b67ff53968dad06eae021e9de8d4a99956a18494f13ddb7"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -284,6 +305,11 @@
       ],
       "audio": {
         "bedIntensity": 0.3,
+        "narration": {
+          "asset": "narration_knives_in_the_river",
+          "durationMs": 39550,
+          "transcriptSha256": "d73dfbe79b56a799018de4d64abfeef2b85dc02dd28f259dc9b34886c75ebbd8"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -326,6 +352,11 @@
       ],
       "audio": {
         "bedIntensity": 0.34,
+        "narration": {
+          "asset": "narration_a_bridge_in_pieces",
+          "durationMs": 39150,
+          "transcriptSha256": "1ef02b7ec63fb0f84c3e1a23e9ca8325dca0166b96a2a4100d3f60d3b807e286"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -372,6 +403,11 @@
       ],
       "audio": {
         "bedIntensity": 0.24,
+        "narration": {
+          "asset": "narration_fifty_for_the_parade",
+          "durationMs": 39325,
+          "transcriptSha256": "666b8499529ef7f0af88bdaa1cd7929294138161eaa37a773969de4970dca01d"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

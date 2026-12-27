@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_the_kings_will": "britannia/audio/narration-the-kings-will.mp3",
+      "narration_what_was_taken": "britannia/audio/narration-what-was-taken.mp3",
+      "narration_camulodunum": "britannia/audio/narration-camulodunum.mp3",
+      "narration_london_is_left": "britannia/audio/narration-london-is-left.mp3",
+      "narration_the_narrow_ground": "britannia/audio/narration-the-narrow-ground.mp3",
+      "narration_what_the_war_cost": "britannia/audio/narration-what-the-war-cost.mp3"
     },
     "planes": [
       {
@@ -143,6 +149,11 @@
       ],
       "audio": {
         "bedIntensity": 0.18,
+        "narration": {
+          "asset": "narration_the_kings_will",
+          "durationMs": 35125,
+          "transcriptSha256": "84a17e74159af5cfd648cae8d0ff0c82d5bdcc8b1778ba072979fdc8b36b03cb"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -217,6 +228,11 @@
       ],
       "audio": {
         "bedIntensity": 0.2,
+        "narration": {
+          "asset": "narration_what_was_taken",
+          "durationMs": 42350,
+          "transcriptSha256": "7d6d2c0b02f6e1638ba42141d6f299729d43bad34115378224335d4e5ba7fbe8"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -302,6 +318,11 @@
       ],
       "audio": {
         "bedIntensity": 0.4,
+        "narration": {
+          "asset": "narration_camulodunum",
+          "durationMs": 45475,
+          "transcriptSha256": "a8fa428ba2f72e751b31f85a1ad54e7b17c288e9e18f9916b1e58e3663a37a6d"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -347,7 +368,12 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.36
+        "bedIntensity": 0.36,
+        "narration": {
+          "asset": "narration_london_is_left",
+          "durationMs": 42850,
+          "transcriptSha256": "8dc78d15b9debaeb4bd66660f4417927c8877b40e8165eaed6da3ecbfddc9dd7"
+        }
       }
     },
     {
@@ -478,6 +504,11 @@
       ],
       "audio": {
         "bedIntensity": 0.42,
+        "narration": {
+          "asset": "narration_the_narrow_ground",
+          "durationMs": 42625,
+          "transcriptSha256": "fee477215dcb7a8361cd1c9db1a0b9155a7430505eaabf1ca1967d44119e5961"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -547,6 +578,11 @@
       ],
       "audio": {
         "bedIntensity": 0.24,
+        "narration": {
+          "asset": "narration_what_the_war_cost",
+          "durationMs": 45475,
+          "transcriptSha256": "86b6cb1285b22ca9460fec706bb2e0229b70199cd5384bf24de240dd2d1dc2cb"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

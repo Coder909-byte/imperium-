@@ -6,23 +6,23 @@ Era columns describe whether the province can be selected on that historical map
 
 | Region ID | Province / Latin label | 350 BC | 200 BC | 117 AD | 486 AD | Route | Authored content / asset readiness |
 |---|---|---|---|---|---|---|---|
-| aegyptus | Aegyptus / Aegyptus | — | — | yes | yes | `/scene/aegyptus` | Six-beat 30 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
-| africa_prov | Africa / Africa Proconsularis | — | — | yes | — | `/scene/africa_prov` | Six-beat c. AD 158 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| aegyptus | Aegyptus / Aegyptus | — | — | yes | yes | `/scene/aegyptus` | Six-beat 30 BC episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
+| africa_prov | Africa / Africa Proconsularis | — | — | yes | — | `/scene/africa_prov` | Six-beat c. AD 158 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | anatolia | Cappadocia & Pontus / Cappadocia et Pontus | — | — | yes | yes | `/scene/anatolia` | Unauthored; Coming soon |
 | armenia | Armenia / Armenia | — | — | yes | — | `/scene/armenia` | Unauthored; Coming soon |
-| asia | Asia / Provincia Asiae | — | — | yes | yes | `/scene/asia` | Six-beat Mid-50s AD episode with a quiz; draft art, narration not yet recorded, owner review pending |
-| britannia | Britannia / Britannia | — | — | yes | — | `/scene/britannia` | Six-beat AD 60–61 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| asia | Asia / Provincia Asiae | — | — | yes | yes | `/scene/asia` | Six-beat Mid-50s AD episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
+| britannia | Britannia / Britannia | — | — | yes | — | `/scene/britannia` | Six-beat AD 60–61 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | corsica | Corsica / Corsica | — | yes | yes | — | `/scene/corsica` | Unauthored; Coming soon |
 | creta | Creta / Creta et Cyrenaica | — | — | yes | yes | `/scene/creta` | Unauthored; Coming soon |
 | cyprus | Cyprus / Cyprus | — | — | yes | yes | `/scene/cyprus` | Unauthored; Coming soon |
-| dacia | Dacia / Dacia Traiana | — | — | yes | — | `/scene/dacia` | Six-beat AD 101–106 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| dacia | Dacia / Dacia Traiana | — | — | yes | — | `/scene/dacia` | Six-beat AD 101–106 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | dalmatia | Dalmatia / Illyricum | — | — | yes | — | `/scene/dalmatia` | Unauthored; Coming soon |
 | gallia | Gallia / Gallia Comata | — | — | yes | — | `/scene/gallia` | Accepted current six-beat visuals/narration and quiz; approved art, three painted provisional infantry rigs/crowds, six recordings + wind/two cues. Two placeholder planes and absent specialist roles are documented in [Gallia status](regions/gallia-status.md). |
-| germania | Germania / Germania Superior et Inferior | — | — | yes | — | `/scene/germania` | Six-beat AD 9 episode with a quiz; draft art, narration not yet recorded, owner review pending |
-| graecia | Achaea / Achaea et Macedonia | — | — | yes | yes | `/scene/graecia` | Six-beat 147–146 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
-| hispania | Hispania / Hispaniae | — | yes | yes | — | `/scene/hispania` | Six-beat 136–133 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| germania | Germania / Germania Superior et Inferior | — | — | yes | — | `/scene/germania` | Six-beat AD 9 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
+| graecia | Achaea / Achaea et Macedonia | — | — | yes | yes | `/scene/graecia` | Six-beat 147–146 BC episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
+| hispania | Hispania / Hispaniae | — | yes | yes | — | `/scene/hispania` | Six-beat 136–133 BC episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | italia | Italia / Italia | — | yes | yes | — | `/scene/italia` | Six-beat January 49 BC episode: editorially approved prose/citations, painted river/town/courtyard art, provisional commander/civic figures, six George recordings and five questions. Locally reviewable; final experience acceptance pending. |
-| judaea | Judaea / Iudaea | — | — | yes | yes | `/scene/judaea` | Six-beat AD 73–74 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| judaea | Judaea / Iudaea | — | — | yes | yes | `/scene/judaea` | Six-beat AD 73–74 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | latium | Latium / Ager Romanus | yes | — | — | — | `/scene/latium` | Unauthored; Coming soon |
 | mauretania | Mauretania / Mauretania | — | — | yes | — | `/scene/mauretania` | Unauthored; Coming soon |
 | mesopotamia | Mesopotamia / Mesopotamia | — | — | yes | — | `/scene/mesopotamia` | Unauthored; Coming soon |
@@ -30,7 +30,7 @@ Era columns describe whether the province can be selected on that historical map
 | raetia | Raetia & Pannonia / Prov. Danuvianae | — | — | yes | — | `/scene/raetia` | Unauthored; Coming soon |
 | sardinia | Sardinia / Sardinia et Corsica | — | yes | yes | — | `/scene/sardinia` | Unauthored; Coming soon |
 | sicilia | Sicilia / Provincia Siciliae | — | yes | yes | — | `/scene/sicilia` | Unauthored; Coming soon |
-| syria | Syria / Provincia Syriae | — | — | yes | yes | `/scene/syria` | Six-beat AD 272 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| syria | Syria / Provincia Syriae | — | — | yes | yes | `/scene/syria` | Six-beat AD 272 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 
 `content/regions/placeholder.json` has five engine-test beats at `/scene/placeholder`; `actor-stress.json` has one performance-test beat at `/scene/actor-stress`. Both have civilisation `Test`, procedural art and no province polygon, so neither appears in the campaign catalog. The existing `?dev=1` placeholder link is still explicitly marked as development access. Germania had no province until 2026-12-27; its outline is a hand-simplified strip along the Rhine for the two provinces made there about AD 85.
 

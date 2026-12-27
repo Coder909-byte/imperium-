@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "an-order-in-corinth",
+      "bytes": 204864,
+      "sha256": "3d9ea4dd1a1bb4dcb7e165b5978810d61303dd3edd20090ece798a1bb6bf3e72",
+      "durationMs": 40000,
+      "gain": 1.4480307392153517,
+      "sourcePeak": 0.56658935546875,
+      "sourceRms": 0.08287116892630657
+    },
+    {
+      "id": "nobody-pays",
+      "bytes": 213840,
+      "sha256": "2c22e21c2b5517ad7c146d7890559b45df31fe17cdbd05436c55f730887b7198",
+      "durationMs": 40775,
+      "gain": 1.460588577227935,
+      "sourcePeak": 0.51885986328125,
+      "sourceRms": 0.08215865978340672
+    },
+    {
+      "id": "freedom-by-quota",
+      "bytes": 210624,
+      "sha256": "cc2aad483129cb27a52802ec89a79114a279ef912fdfde193083734950bd87c1",
+      "durationMs": 41325,
+      "gain": 1.4476058567923764,
+      "sourcePeak": 0.577911376953125,
+      "sourceRms": 0.08289549219281106
+    },
+    {
+      "id": "five-hundred-shields",
+      "bytes": 232296,
+      "sha256": "2d1ed82a5d411472dd24df0556c2c95801ee0b8dc01d5cc124d7107090ab22af",
+      "durationMs": 45775,
+      "gain": 1.4568840686518743,
+      "sourcePeak": 0.601654052734375,
+      "sourceRms": 0.0823675696522935
+    },
+    {
+      "id": "the-gates-are-open",
+      "bytes": 194256,
+      "sha256": "ba13875477ed2d2c996a7a2adef6d64d919c60fb633211e60e5a9627f085fc03",
+      "durationMs": 37750,
+      "gain": 1.4424628295295665,
+      "sourcePeak": 0.621063232421875,
+      "sourceRms": 0.08319105182012618
+    },
+    {
+      "id": "dice-on-a-painting",
+      "bytes": 202464,
+      "sha256": "0d3a59fadbe21e12cb628d1a538d66ce51e78057f1467d9f9313f4fb62c3335c",
+      "durationMs": 39050,
+      "gain": 1.4447591328474667,
+      "sourcePeak": 0.5390625,
+      "sourceRms": 0.08305882778085835
+    }
+  ]
+}

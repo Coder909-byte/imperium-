@@ -1,0 +1,261 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "friends-at-dinner",
+      "transcript": "Varus governs the land beyond the Rhine for the emperor Augustus. He thinks the hard part is over. When German villages ask for soldiers to guard a road or catch robbers, he sends some, until his army is spread thinly all over the place. Two German nobles, Arminius and Segimer, often eat at his table. They are planning to destroy him. Some people tell Varus so. He tells them off for being nervous and for saying bad things about his friends. Then news comes of a revolt a long way off.",
+      "transcriptSha256": "6a6bc3fd56b05b55ec8d70c083711060a49144dfe336eb3ff1140b775b8acba2",
+      "durationMs": 41400,
+      "chunks": [
+        {
+          "text": "Varus governs the land beyond the Rhine for the emperor Augustus.",
+          "tokens": 68
+        },
+        {
+          "text": "He thinks the hard part is over.",
+          "tokens": 37
+        },
+        {
+          "text": "When German villages ask for soldiers to guard a road or catch robbers, he sends some, until his army is spread thinly all over the place.",
+          "tokens": 151
+        },
+        {
+          "text": "Two German nobles, Arminius and Segimer, often eat at his table.",
+          "tokens": 76
+        },
+        {
+          "text": "They are planning to destroy him.",
+          "tokens": 34
+        },
+        {
+          "text": "Some people tell Varus so.",
+          "tokens": 33
+        },
+        {
+          "text": "He tells them off for being nervous and for saying bad things about his friends.",
+          "tokens": 85
+        },
+        {
+          "text": "Then news comes of a revolt a long way off.",
+          "tokens": 49
+        }
+      ],
+      "wavSha256": "28cd92857a5acdea072b360affb3d1f99a0a9832c6a289df72a1d1d382c3ec0d"
+    },
+    {
+      "id": "bring-the-family",
+      "transcript": "Varus sets out to deal with it, and marches as if it were peacetime. There are wagons and pack animals, and a great many women, children and servants. His German friends see him off, then ask to be excused. They will collect some troops, they say, and catch him up. The road goes in among steep hills and very tall trees. The soldiers have to cut a way through and bridge the gaps. The column stretches out. All over the country, the villages are killing the soldiers they had asked for.",
+      "transcriptSha256": "68fab6a991f7ff299caa7b3470473e224dc73052019aacd2d48ba3ed86b24fd6",
+      "durationMs": 39400,
+      "chunks": [
+        {
+          "text": "Varus sets out to deal with it, and marches as if it were peacetime.",
+          "tokens": 74
+        },
+        {
+          "text": "There are wagons and pack animals, and a great many women, children and servants.",
+          "tokens": 88
+        },
+        {
+          "text": "His German friends see him off, then ask to be excused.",
+          "tokens": 64
+        },
+        {
+          "text": "They will collect some troops, they say, and catch him up.",
+          "tokens": 61
+        },
+        {
+          "text": "The road goes in among steep hills and very tall trees.",
+          "tokens": 61
+        },
+        {
+          "text": "The soldiers have to cut a way through and bridge the gaps.",
+          "tokens": 59
+        },
+        {
+          "text": "The column stretches out.",
+          "tokens": 27
+        },
+        {
+          "text": "All over the country, the villages are killing the soldiers they had asked for.",
+          "tokens": 79
+        }
+      ],
+      "wavSha256": "5621445774a1ee3f0b35b68cffaa470e308b16523669f739be21913bea9a4353"
+    },
+    {
+      "id": "rain",
+      "transcript": "A violent storm comes down on them. The ground turns slippery round the roots and logs. Treetops snap off and fall. The column is in pieces, with soldiers mixed up among wagons and children, and that is when the Germans attack. They know the paths and come out of the thickest part of the wood on every side. At first they throw spears from a distance. Hardly anyone fights back, so they come closer. The Romans cannot even form a line. They were never marching in one.",
+      "transcriptSha256": "8c909de17302558a7c76ad9ba0cbee2759407838151b200bceda3b1a0db99cf9",
+      "durationMs": 40775,
+      "chunks": [
+        {
+          "text": "A violent storm comes down on them.",
+          "tokens": 42
+        },
+        {
+          "text": "The ground turns slippery round the roots and logs.",
+          "tokens": 56
+        },
+        {
+          "text": "Treetops snap off and fall.",
+          "tokens": 32
+        },
+        {
+          "text": "The column is in pieces, with soldiers mixed up among wagons and children, and that is when the Germans attack.",
+          "tokens": 115
+        },
+        {
+          "text": "They know the paths and come out of the thickest part of the wood on every side.",
+          "tokens": 79
+        },
+        {
+          "text": "At first they throw spears from a distance.",
+          "tokens": 45
+        },
+        {
+          "text": "Hardly anyone fights back, so they come closer.",
+          "tokens": 54
+        },
+        {
+          "text": "The Romans cannot even form a line.",
+          "tokens": 42
+        },
+        {
+          "text": "They were never marching in one.",
+          "tokens": 33
+        }
+      ],
+      "wavSha256": "37c3f863fdefddbaf270868a8c110616ec41bc86e16fa2653b31b3897cdab9b9"
+    },
+    {
+      "id": "the-fourth-day",
+      "transcript": "They manage to make a camp. They burn most of the wagons and leave behind anything they do not need. For the next two days they keep moving, in better order, in and out of the trees. It costs them more men each time. On the fourth day the storm comes back. Dio says that the wet made their bows, spears and shields almost useless, while the Germans had less to carry. More of them were arriving too, now that it looked safe. Varus was already wounded. He and his senior officers killed themselves. After that the army stopped fighting.",
+      "transcriptSha256": "82e6183cd40dca4bae68c58583c8e32b072db43d105d82c1e17f23ca67e0c6be",
+      "durationMs": 45700,
+      "chunks": [
+        {
+          "text": "They manage to make a camp.",
+          "tokens": 31
+        },
+        {
+          "text": "They burn most of the wagons and leave behind anything they do not need.",
+          "tokens": 79
+        },
+        {
+          "text": "For the next two days they keep moving, in better order, in and out of the trees.",
+          "tokens": 85
+        },
+        {
+          "text": "It costs them more men each time.",
+          "tokens": 39
+        },
+        {
+          "text": "On the fourth day the storm comes back.",
+          "tokens": 39
+        },
+        {
+          "text": "Dio says that the wet made their bows, spears and shields almost useless, while the Germans had less to carry.",
+          "tokens": 118
+        },
+        {
+          "text": "More of them were arriving too, now that it looked safe.",
+          "tokens": 60
+        },
+        {
+          "text": "Varus was already wounded.",
+          "tokens": 32
+        },
+        {
+          "text": "He and his senior officers killed themselves.",
+          "tokens": 47
+        },
+        {
+          "text": "After that the army stopped fighting.",
+          "tokens": 35
+        }
+      ],
+      "wavSha256": "88900b4b68e7f904b70ea254edc07f14a1530f97e4eca346fe52b36ad7fead05"
+    },
+    {
+      "id": "the-trumpet-trick",
+      "transcript": "One Roman fort holds out. It has plenty of archers, and the Germans do not know how to besiege it. They wait for the food to run out instead. When it does, the people inside pick a stormy night and creep out, a few soldiers and many who are not. They pass the first guards, and the second. At the third they are seen. The children are cold and call out in the dark. Then the trumpeters play the signal for a fast march. The Germans think a relief army has come, and stop chasing them.",
+      "transcriptSha256": "1c2277c918dab5e04c501dd2338eef73b5ccb1f61c37b3b10679065f5e6430fa",
+      "durationMs": 41125,
+      "chunks": [
+        {
+          "text": "One Roman fort holds out.",
+          "tokens": 34
+        },
+        {
+          "text": "It has plenty of archers, and the Germans do not know how to besiege it.",
+          "tokens": 79
+        },
+        {
+          "text": "They wait for the food to run out instead.",
+          "tokens": 44
+        },
+        {
+          "text": "When it does, the people inside pick a stormy night and creep out, a few soldiers and many who are not.",
+          "tokens": 114
+        },
+        {
+          "text": "They pass the first guards, and the second.",
+          "tokens": 44
+        },
+        {
+          "text": "At the third they are seen.",
+          "tokens": 27
+        },
+        {
+          "text": "The children are cold and call out in the dark.",
+          "tokens": 51
+        },
+        {
+          "text": "Then the trumpeters play the signal for a fast march.",
+          "tokens": 56
+        },
+        {
+          "text": "The Germans think a relief army has come, and stop chasing them.",
+          "tokens": 71
+        }
+      ],
+      "wavSha256": "277c80ecbb23abbff8d77971d9a0d7eae2226d72acdca44073674dd95f54f736"
+    },
+    {
+      "id": "what-stayed-in-the-ground",
+      "transcript": "Three legions were gone. Suetonius says Augustus let his beard grow for months and hit his head against a door, shouting, “Quintilius Varus, give me back my legions!” Six years later a Roman army found the place, with the bones still lying where the men had fallen, and buried them. At Kalkriese in northern Germany, archaeologists have found a turf wall, pits of cut bones, a cavalryman's face mask, and coins stamped VAR. Most scholars read that as Varus. Rome kept its border on the Rhine.",
+      "transcriptSha256": "06383b810bda9e54dcdcc8611c0cb55f1402acd76714ecfab4426361e65d5b1c",
+      "durationMs": 39675,
+      "chunks": [
+        {
+          "text": "Three legions were gone.",
+          "tokens": 27
+        },
+        {
+          "text": "Suetonius says Augustus let his beard grow for months and hit his head against a door, shouting, “Quintilius Varus, give me back my legions!” Six years later a Roman army found the place, with the bones still lying where the men had fallen, and buried them.",
+          "tokens": 279
+        },
+        {
+          "text": "At Kalkriese in northern Germany, archaeologists have found a turf wall, pits of cut bones, a cavalryman's face mask, and coins stamped VAR.",
+          "tokens": 161
+        },
+        {
+          "text": "Most scholars read that as Varus.",
+          "tokens": 38
+        },
+        {
+          "text": "Rome kept its border on the Rhine.",
+          "tokens": 37
+        }
+      ],
+      "wavSha256": "57c7a0d5052f1609bcbac7a15f769a7bc3664cc616d65a42fa1d0a8055dd85b0"
+    }
+  ]
+}

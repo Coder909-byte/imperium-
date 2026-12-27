@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "nobody-wants-the-general",
+      "bytes": 187512,
+      "sha256": "d90f9bdadb29cda1c8558fe7a18bbe88b2d55014ba6b606c84a2184a3b3d8c07",
+      "durationMs": 36750,
+      "gain": 1.4526337261816145,
+      "sourcePeak": 0.514984130859375,
+      "sourceRms": 0.08260857354278245
+    },
+    {
+      "id": "one-cup-each",
+      "bytes": 197856,
+      "sha256": "8686b8c34208cbe522bc0d76ce1e0007b4ae2dc08f2e5db72277449db3c10191",
+      "durationMs": 38450,
+      "gain": 1.4285805389630066,
+      "sourcePeak": 0.5692138671875,
+      "sourceRms": 0.08399946431239143
+    },
+    {
+      "id": "a-wall-around-a-town",
+      "bytes": 199032,
+      "sha256": "0b148c52e808c8322985c904f3ce15b4b1953f9db142bca02af38a96938d9ce2",
+      "durationMs": 39225,
+      "gain": 1.447587443168919,
+      "sourcePeak": 0.60003662109375,
+      "sourceRms": 0.08289654664129135
+    },
+    {
+      "id": "knives-in-the-river",
+      "bytes": 203880,
+      "sha256": "d069c08ab05d1bdef503b3a59ba8a27a750efb3f64ab883937f1eca4ccd49be1",
+      "durationMs": 39550,
+      "gain": 1.4605413621944217,
+      "sourcePeak": 0.6021728515625,
+      "sourceRms": 0.08216131573275229
+    },
+    {
+      "id": "a-bridge-in-pieces",
+      "bytes": 196392,
+      "sha256": "c021acab726458bd3a488d5a88ce3089b02383d10c1f2b33c7c3d1f2353b6854",
+      "durationMs": 39150,
+      "gain": 1.4643836982957157,
+      "sourcePeak": 0.5618896484375,
+      "sourceRms": 0.08194573603875735
+    },
+    {
+      "id": "fifty-for-the-parade",
+      "bytes": 195600,
+      "sha256": "f9746eb55c8d55ecbd8fa820817f571c1f099b9476226c3d37e85a9e4fd666f0",
+      "durationMs": 39325,
+      "gain": 1.4386542194287826,
+      "sourcePeak": 0.66033935546875,
+      "sourceRms": 0.08282477382769847
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Britannia — The revolt of Boudica, AD 60–61
 
-**2026-12-27: playable, without narration. The owner has not reviewed it yet.** On 2026-12-27 the owner told Claude to keep building without asking, and to check the work in the morning. That instruction covers the [proposed outline](britannia-boudica-proposal.md), the prose, the pictures below and the reuse of existing figures and sound. It is not acceptance of how the result looks or reads, and it is not a historical review.
+**2026-12-27: playable, with narration. The owner has not reviewed it yet.** On 2026-12-27 the owner told Claude to keep building without asking, and to check the work in the morning. That instruction covers the [proposed outline](britannia-boudica-proposal.md), the prose, the pictures below and the reuse of existing figures and sound. It is not acceptance of how the result looks or reads, and it is not a historical review.
 
 ## What is in place
 
@@ -10,7 +10,7 @@
 | Scenery | Six different backdrops at 1600×686, marked as drafts so the "Artwork in progress" badge stays visible. |
 | Figures | A new Boudica seen from behind, after Dio 62.2. Roman and British soldiers reuse the Gallia figures. |
 | Sound | Italia's wind and the existing cloth cue, unchanged. |
-| Narration | **Not made.** The scene says "Narration pending" and autoplay uses reading time. |
+| Narration | Six recordings in the existing stock voice, 1,312,296 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. See [Aegyptus](aegyptus-status.md) for the current campaign total. |
 | Size | 0.75 MB of the 2.5 MiB limit, which leaves room for six recordings. |
 
@@ -38,6 +38,6 @@ It needs `numpy` and `opencv-python-headless`, for preparation only. The WebP fi
 
 ## Still to do
 
-1. Six narration recordings in the existing voice. The voice model could not be downloaded from the build environment.
+1. Someone to listen to the six recordings. If the prose changes, that beat must be recorded again. The voice model could not be downloaded from the build environment.
 2. The owner's verdict on the story, pictures and quiz.
 3. An outside history reader, shared with the other regions under [M11](../m11-launch-scope.md).

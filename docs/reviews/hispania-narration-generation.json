@@ -1,0 +1,257 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "nobody-wants-the-general",
+      "transcript": "Numantia is a small hill town in Spain, and Rome keeps losing to it. A Roman commander named Mancinus gets his army out by signing a treaty of equals. The senate is ashamed of it. Instead of keeping the treaty, Rome decides to give the Numantines the man who signed it. Another commander takes Mancinus back to Spain and hands him over naked. The Numantines will not take him. They wanted the peace, and they have been offered a general.",
+      "transcriptSha256": "9c1aa3a5c4b50d58d89b6413068ab7f8d37166805db9ec54152af06d979f65e6",
+      "durationMs": 36750,
+      "chunks": [
+        {
+          "text": "Numantia is a small hill town in Spain, and Rome keeps losing to it.",
+          "tokens": 79
+        },
+        {
+          "text": "A Roman commander named Mancinus gets his army out by signing a treaty of equals.",
+          "tokens": 93
+        },
+        {
+          "text": "The senate is ashamed of it.",
+          "tokens": 29
+        },
+        {
+          "text": "Instead of keeping the treaty, Rome decides to give the Numantines the man who signed it.",
+          "tokens": 97
+        },
+        {
+          "text": "Another commander takes Mancinus back to Spain and hands him over naked.",
+          "tokens": 80
+        },
+        {
+          "text": "The Numantines will not take him.",
+          "tokens": 40
+        },
+        {
+          "text": "They wanted the peace, and they have been offered a general.",
+          "tokens": 57
+        }
+      ],
+      "wavSha256": "56d0c2b7f4c0826692d2b24491b709c8ed0e9ad56db1fca2d61c3e8c1840cb7f"
+    },
+    {
+      "id": "one-cup-each",
+      "transcript": "Rome sends its best soldier, Scipio, who destroyed Carthage. He looks at the army first. Out go the traders, the prostitutes and the fortune-tellers. Each man may keep a spit, a brass kettle and one cup. No beds: Scipio sleeps on straw himself. No riding on mules. He makes the men build camps and pull them down, dig ditches and fill them in, all day, against the clock. He will not lead them near the enemy until they can do it without complaint.",
+      "transcriptSha256": "ecb20aa1e27a64b99e80c38724691cb855342fc07cb8ffc5abc000aca88ab150",
+      "durationMs": 38450,
+      "chunks": [
+        {
+          "text": "Rome sends its best soldier, Scipio, who destroyed Carthage.",
+          "tokens": 69
+        },
+        {
+          "text": "He looks at the army first.",
+          "tokens": 31
+        },
+        {
+          "text": "Out go the traders, the prostitutes and the fortune-tellers.",
+          "tokens": 66
+        },
+        {
+          "text": "Each man may keep a spit, a brass kettle and one cup.",
+          "tokens": 62
+        },
+        {
+          "text": "No beds: Scipio sleeps on straw himself.",
+          "tokens": 51
+        },
+        {
+          "text": "No riding on mules.",
+          "tokens": 27
+        },
+        {
+          "text": "He makes the men build camps and pull them down, dig ditches and fill them in, all day, against the clock.",
+          "tokens": 115
+        },
+        {
+          "text": "He will not lead them near the enemy until they can do it without complaint.",
+          "tokens": 83
+        }
+      ],
+      "wavSha256": "dc1ecdd7a819e1b2b17088bbf213f37ff6de70e46311a1f2155e03d518b418e3"
+    },
+    {
+      "id": "a-wall-around-a-town",
+      "transcript": "The Numantines come out and offer battle. Scipio will not fight. He builds instead. Appian describes a ditch, then a wall eight feet wide and ten feet high, with a tower every hundred feet, running about nine kilometres around the town. He gives Scipio 60,000 men. Numantia had 8,000 fighters before the war began. A red flag means an attack by day, and a fire means one at night. It is a great deal of digging for one small town.",
+      "transcriptSha256": "78d3c6252dcbd5ce6b67ff53968dad06eae021e9de8d4a99956a18494f13ddb7",
+      "durationMs": 39225,
+      "chunks": [
+        {
+          "text": "The Numantines come out and offer battle.",
+          "tokens": 46
+        },
+        {
+          "text": "Scipio will not fight.",
+          "tokens": 26
+        },
+        {
+          "text": "He builds instead.",
+          "tokens": 21
+        },
+        {
+          "text": "Appian describes a ditch, then a wall eight feet wide and ten feet high, with a tower every hundred feet, running about nine kilometres around the town.",
+          "tokens": 165
+        },
+        {
+          "text": "He gives Scipio 60,000 men.",
+          "tokens": 43
+        },
+        {
+          "text": "Numantia had 8,000 fighters before the war began.",
+          "tokens": 61
+        },
+        {
+          "text": "A red flag means an attack by day, and a fire means one at night.",
+          "tokens": 74
+        },
+        {
+          "text": "It is a great deal of digging for one small town.",
+          "tokens": 55
+        }
+      ],
+      "wavSha256": "c3092deb6dd4dac1172d494b523ab4f0e2c9ee58f9fecbc510959009c20c1b24"
+    },
+    {
+      "id": "knives-in-the-river",
+      "transcript": "One gap is left. The river Durius runs past the town, and swimmers and small boats use it to bring in food and news. It is too wide and fast to bridge. Scipio builds a tower on each bank and ties long timbers between them with ropes. The timbers are studded with knives and spearheads. The current never lets them rest, so they turn and roll day and night. Nobody can swim past, dive under or row through. Now the town knows nothing about the world outside.",
+      "transcriptSha256": "d73dfbe79b56a799018de4d64abfeef2b85dc02dd28f259dc9b34886c75ebbd8",
+      "durationMs": 39550,
+      "chunks": [
+        {
+          "text": "One gap is left.",
+          "tokens": 21
+        },
+        {
+          "text": "The river Durius runs past the town, and swimmers and small boats use it to bring in food and news.",
+          "tokens": 111
+        },
+        {
+          "text": "It is too wide and fast to bridge.",
+          "tokens": 39
+        },
+        {
+          "text": "Scipio builds a tower on each bank and ties long timbers between them with ropes.",
+          "tokens": 91
+        },
+        {
+          "text": "The timbers are studded with knives and spearheads.",
+          "tokens": 49
+        },
+        {
+          "text": "The current never lets them rest, so they turn and roll day and night.",
+          "tokens": 77
+        },
+        {
+          "text": "Nobody can swim past, dive under or row through.",
+          "tokens": 54
+        },
+        {
+          "text": "Now the town knows nothing about the world outside.",
+          "tokens": 55
+        }
+      ],
+      "wavSha256": "0075f31ff82ed0e68559d4478806a8d5bd2c1d1fabff2318f7a11c9aeafc4334"
+    },
+    {
+      "id": "a-bridge-in-pieces",
+      "transcript": "On a cloudy night a man named Rhetogenes gets out with five friends, their servants and their horses. They carry a bridge made in sections. They lay it over the Roman wall, kill the guards and lead the horses across. Then they ride from town to town asking their relatives for help. Most are too frightened to listen. The young men of Lutia want to come. Their own elders report them. Scipio surrounds Lutia, demands 400 of them, and cuts off their hands.",
+      "transcriptSha256": "1ef02b7ec63fb0f84c3e1a23e9ca8325dca0166b96a2a4100d3f60d3b807e286",
+      "durationMs": 39150,
+      "chunks": [
+        {
+          "text": "On a cloudy night a man named Rhetogenes gets out with five friends, their servants and their horses.",
+          "tokens": 110
+        },
+        {
+          "text": "They carry a bridge made in sections.",
+          "tokens": 39
+        },
+        {
+          "text": "They lay it over the Roman wall, kill the guards and lead the horses across.",
+          "tokens": 81
+        },
+        {
+          "text": "Then they ride from town to town asking their relatives for help.",
+          "tokens": 69
+        },
+        {
+          "text": "Most are too frightened to listen.",
+          "tokens": 37
+        },
+        {
+          "text": "The young men of Lutia want to come.",
+          "tokens": 39
+        },
+        {
+          "text": "Their own elders report them.",
+          "tokens": 32
+        },
+        {
+          "text": "Scipio surrounds Lutia, demands 400 of them, and cuts off their hands.",
+          "tokens": 86
+        }
+      ],
+      "wavSha256": "20491cb7a521c6fff303c921ca8a3653194dfde25ebe08ecf57951207623ed2a"
+    },
+    {
+      "id": "fifty-for-the-parade",
+      "transcript": "The town sends Avarus to ask for fair terms. Scipio wants everything. The Numantines kill Avarus for bringing the answer. They eat hides, and Appian says that at the end they eat the dead. When they surrender, they ask for one more day, and many use it to kill themselves. Scipio keeps fifty people for his parade in Rome, sells the rest and pulls the town down. Appian cannot say exactly why. Nobody had ordered him to. He took the name Numantinus.",
+      "transcriptSha256": "666b8499529ef7f0af88bdaa1cd7929294138161eaa37a773969de4970dca01d",
+      "durationMs": 39325,
+      "chunks": [
+        {
+          "text": "The town sends Avarus to ask for fair terms.",
+          "tokens": 51
+        },
+        {
+          "text": "Scipio wants everything.",
+          "tokens": 28
+        },
+        {
+          "text": "The Numantines kill Avarus for bringing the answer.",
+          "tokens": 55
+        },
+        {
+          "text": "They eat hides, and Appian says that at the end they eat the dead.",
+          "tokens": 67
+        },
+        {
+          "text": "When they surrender, they ask for one more day, and many use it to kill themselves.",
+          "tokens": 87
+        },
+        {
+          "text": "Scipio keeps fifty people for his parade in Rome, sells the rest and pulls the town down.",
+          "tokens": 99
+        },
+        {
+          "text": "Appian cannot say exactly why.",
+          "tokens": 36
+        },
+        {
+          "text": "Nobody had ordered him to.",
+          "tokens": 31
+        },
+        {
+          "text": "He took the name Numantinus.",
+          "tokens": 35
+        }
+      ],
+      "wavSha256": "518c13827107024522be83cd37fa4a57680bd77aed5a07a9ce94312c2e0fea43"
+    }
+  ]
+}

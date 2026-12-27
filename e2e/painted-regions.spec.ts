@@ -52,6 +52,21 @@ for (const story of stories) {
     });
   }
 
+  test(`${region.name} serves one recording per beat at its stated length`, async ({ page }) => {
+    await page.goto(`/scene/${story.id}`);
+    await expect(page.getByTestId("scene-player")).toHaveAttribute("data-engine-ready", "true", { timeout: 30_000 });
+    await expect(page.getByText("Narration pending", { exact: true })).toHaveCount(0);
+    for (const beat of region.beats) {
+      const narration = beat.audio.narration;
+      if (!narration) throw new Error(`${beat.id} has no recording`);
+      const seconds = await page.evaluate(async url => {
+        const decoder = new OfflineAudioContext(1, 1, 24_000);
+        return (await decoder.decodeAudioData(await (await fetch(url)).arrayBuffer())).duration;
+      }, `/assets/${region.scene.audioAssets[narration.asset]}`);
+      expect(seconds, beat.id).toBeCloseTo(narration.durationMs / 1000, 1);
+    }
+  });
+
   test(`the ${region.name} quiz hides its answers and teaches after each one`, async ({ page }) => {
     test.setTimeout(60_000);
     const early: string[] = [];

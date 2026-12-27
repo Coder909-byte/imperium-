@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "the-kings-will",
+      "bytes": 178176,
+      "sha256": "f34fff481905a9df77c522b8047e760dbf5b06e0a8a5744d8dd84a92bda8c4a4",
+      "durationMs": 35125,
+      "gain": 1.4719151236203953,
+      "sourcePeak": 0.545745849609375,
+      "sourceRms": 0.0815264399925738
+    },
+    {
+      "id": "what-was-taken",
+      "bytes": 216984,
+      "sha256": "065c1c7f9a816195aa97cb658be65830d9e1090e8b165904ddf883f1269e6d0f",
+      "durationMs": 42350,
+      "gain": 1.4492409046414045,
+      "sourcePeak": 0.57562255859375,
+      "sourceRms": 0.08280196868283428
+    },
+    {
+      "id": "camulodunum",
+      "bytes": 235056,
+      "sha256": "5edf453adfacbb6d4e3a76ea0d3fb016346429cc14e60525e9d37ee4be125dbf",
+      "durationMs": 45475,
+      "gain": 1.4669085794095647,
+      "sourcePeak": 0.61700439453125,
+      "sourceRms": 0.08180468891135695
+    },
+    {
+      "id": "london-is-left",
+      "bytes": 221160,
+      "sha256": "e500a7955fb4fa678bd9b0eb25ce867897c247fd5cf12ed52e57c8a47dc22ae3",
+      "durationMs": 42850,
+      "gain": 1.4474527891540838,
+      "sourcePeak": 0.648345947265625,
+      "sourceRms": 0.08290425836280992
+    },
+    {
+      "id": "the-narrow-ground",
+      "bytes": 222696,
+      "sha256": "bfb4e9739a109a62a1b500a5ead7d95ddce0d5935f7faf1d514b14042c4c3875",
+      "durationMs": 42625,
+      "gain": 1.454852869924088,
+      "sourcePeak": 0.5753173828125,
+      "sourceRms": 0.08248256746832511
+    },
+    {
+      "id": "what-the-war-cost",
+      "bytes": 238224,
+      "sha256": "f24b54165ce3cd90f72510968b5f4555271fac52256692bad2a3c2a9cfe68bff",
+      "durationMs": 45475,
+      "gain": 1.4558215473763463,
+      "sourcePeak": 0.628753662109375,
+      "sourceRms": 0.08242768505265065
+    }
+  ]
+}

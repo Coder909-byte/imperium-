@@ -1,0 +1,265 @@
+{
+  "tool": "1.2.1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+  "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+  "dtype": "q8",
+  "voice": "bm_george",
+  "voiceHash": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc",
+  "speed": 0.92,
+  "recordings": [
+    {
+      "id": "the-lodger",
+      "transcript": "Pudentilla is a rich widow in the port of Oea, now Tripoli in Libya. Her husband has been dead about fourteen years and she is a little over forty. Apuleius is a writer who gives talks on philosophy. He falls ill on a journey and stays in the town. Her elder son Pontianus knows him from their student days in Athens, and has an idea. His mother ought to marry again, and it would be safer if she married a friend. He talks Apuleius into it. Then the rest of the family find out.",
+      "transcriptSha256": "5e95de98400e6558313285771e4c60a852a0ba7a836e25892db6d6850481ede9",
+      "durationMs": 41300,
+      "chunks": [
+        {
+          "text": "Pudentilla is a rich widow in the port of Oea, now Tripoli in Libya.",
+          "tokens": 78
+        },
+        {
+          "text": "Her husband has been dead about fourteen years and she is a little over forty.",
+          "tokens": 84
+        },
+        {
+          "text": "Apuleius is a writer who gives talks on philosophy.",
+          "tokens": 57
+        },
+        {
+          "text": "He falls ill on a journey and stays in the town.",
+          "tokens": 53
+        },
+        {
+          "text": "Her elder son Pontianus knows him from their student days in Athens, and has an idea.",
+          "tokens": 95
+        },
+        {
+          "text": "His mother ought to marry again, and it would be safer if she married a friend.",
+          "tokens": 79
+        },
+        {
+          "text": "He talks Apuleius into it.",
+          "tokens": 33
+        },
+        {
+          "text": "Then the rest of the family find out.",
+          "tokens": 41
+        }
+      ],
+      "wavSha256": "dc62f81b7ced7db30707848aff9d27d9d4ca7bbcf737a3bb992ef58c4e4068d6"
+    },
+    {
+      "id": "charged-with-toothpaste",
+      "transcript": "They marry. Then Pontianus dies, and Pudentilla's in-laws take Apuleius to court. They say that a woman like that would never have married him unless he used magic, and magic can mean death. The case is heard at Sabrata, along the coast, by the governor Claudius Maximus. Apuleius defends himself. He reports the evidence with some enjoyment. He is good-looking. He owns a mirror. He once sent a friend some tooth powder with a poem. A slave boy fell down near him, and he answers that the boy had epilepsy long before they met.",
+      "transcriptSha256": "0d865da616e132d2cef5176e707abe97497c6f0dc8666c78dd914e7225b2fec5",
+      "durationMs": 46925,
+      "chunks": [
+        {
+          "text": "They marry.",
+          "tokens": 12
+        },
+        {
+          "text": "Then Pontianus dies, and Pudentilla's in-laws take Apuleius to court.",
+          "tokens": 78
+        },
+        {
+          "text": "They say that a woman like that would never have married him unless he used magic, and magic can mean death.",
+          "tokens": 114
+        },
+        {
+          "text": "The case is heard at Sabrata, along the coast, by the governor Claudius Maximus.",
+          "tokens": 86
+        },
+        {
+          "text": "Apuleius defends himself.",
+          "tokens": 31
+        },
+        {
+          "text": "He reports the evidence with some enjoyment.",
+          "tokens": 48
+        },
+        {
+          "text": "He is good-looking.",
+          "tokens": 20
+        },
+        {
+          "text": "He owns a mirror.",
+          "tokens": 20
+        },
+        {
+          "text": "He once sent a friend some tooth powder with a poem.",
+          "tokens": 58
+        },
+        {
+          "text": "A slave boy fell down near him, and he answers that the boy had epilepsy long before they met.",
+          "tokens": 100
+        }
+      ],
+      "wavSha256": "4bd33b82138bf06e37b39138baf4d41a1a5bf070eff7a8bb80ca9a524d5afd51"
+    },
+    {
+      "id": "suspicious-fish",
+      "transcript": "The prosecution has found out that he pays fishermen for unusual fish. Fish, they say, are used in love spells. Apuleius says he cuts them up to see how they are made, as Aristotle did, and that he has done it in front of plenty of people. One had twelve little bones in its belly. If collecting sea creatures is a crime, he asks, what about shells and pebbles, and crabs' claws? You can pick those up on any beach. He asks if anyone who looks for fish must be a magician.",
+      "transcriptSha256": "fd2ad8140fe864e68f8c951189c60f662b618b446ab91d7a74340d1c87eed126",
+      "durationMs": 36875,
+      "chunks": [
+        {
+          "text": "The prosecution has found out that he pays fishermen for unusual fish.",
+          "tokens": 82
+        },
+        {
+          "text": "Fish, they say, are used in love spells.",
+          "tokens": 43
+        },
+        {
+          "text": "Apuleius says he cuts them up to see how they are made, as Aristotle did, and that he has done it in front of plenty of people.",
+          "tokens": 141
+        },
+        {
+          "text": "One had twelve little bones in its belly.",
+          "tokens": 45
+        },
+        {
+          "text": "If collecting sea creatures is a crime, he asks, what about shells and pebbles, and crabs' claws? You can pick those up on any beach. He asks if anyone who looks for fish must be a magician.",
+          "tokens": 207
+        }
+      ],
+      "wavSha256": "a8fe4f451b9a96c088b83697c6f4f50c6a2753be56604c6827ec4d4c1d88a523"
+    },
+    {
+      "id": "the-skeleton",
+      "transcript": "Next, he is said to own a secret idol, a horrible thing in the shape of a skeleton, and to pray to it at night. Apuleius says it is a statue of Mercury. He calls the carver, Saturninus, who is well known in town. Pontianus had found some ebony for it. Then Apuleius has the figure brought into court and handed to the governor. It has a pleasant young face and good hair. He asks them to point out the skeleton. There was also something wrapped in a handkerchief. He says that is a religious matter, and he will not tell them what it is.",
+      "transcriptSha256": "d4a9c0843ea83efe7782aab46a5c186cf919c9692d87c511f18d59e0c46399e3",
+      "durationMs": 44175,
+      "chunks": [
+        {
+          "text": "Next, he is said to own a secret idol, a horrible thing in the shape of a skeleton, and to pray to it at night.",
+          "tokens": 119
+        },
+        {
+          "text": "Apuleius says it is a statue of Mercury.",
+          "tokens": 48
+        },
+        {
+          "text": "He calls the carver, Saturninus, who is well known in town.",
+          "tokens": 65
+        },
+        {
+          "text": "Pontianus had found some ebony for it.",
+          "tokens": 44
+        },
+        {
+          "text": "Then Apuleius has the figure brought into court and handed to the governor.",
+          "tokens": 76
+        },
+        {
+          "text": "It has a pleasant young face and good hair.",
+          "tokens": 45
+        },
+        {
+          "text": "He asks them to point out the skeleton.",
+          "tokens": 45
+        },
+        {
+          "text": "There was also something wrapped in a handkerchief.",
+          "tokens": 51
+        },
+        {
+          "text": "He says that is a religious matter, and he will not tell them what it is.",
+          "tokens": 75
+        }
+      ],
+      "wavSha256": "1a396ff321563787e23991ef2408e27538276c5023aa74f2d262380d595bb399"
+    },
+    {
+      "id": "one-line-of-a-letter",
+      "transcript": "Now the serious evidence. The prosecution has a letter from Pudentilla to her son, and one of them has been carrying it round the forum. It says, in her own words, that Apuleius is a magician. Apuleius asks for the rest to be read. The whole sentence is a complaint. She wants to marry, she says, and her son was in favour of it. Now spiteful people have been talking to him, and suddenly Apuleius is a magician. She writes that she has not been bewitched. His accusers had shown everyone the middle of a sentence.",
+      "transcriptSha256": "bb7122c99ea7aa4ce8fde5e4f9296d0d3c2a93cb1efb69173706f4372551e32d",
+      "durationMs": 43175,
+      "chunks": [
+        {
+          "text": "Now the serious evidence.",
+          "tokens": 28
+        },
+        {
+          "text": "The prosecution has a letter from Pudentilla to her son, and one of them has been carrying it round the forum.",
+          "tokens": 119
+        },
+        {
+          "text": "It says, in her own words, that Apuleius is a magician.",
+          "tokens": 62
+        },
+        {
+          "text": "Apuleius asks for the rest to be read.",
+          "tokens": 40
+        },
+        {
+          "text": "The whole sentence is a complaint.",
+          "tokens": 36
+        },
+        {
+          "text": "She wants to marry, she says, and her son was in favour of it.",
+          "tokens": 67
+        },
+        {
+          "text": "Now spiteful people have been talking to him, and suddenly Apuleius is a magician.",
+          "tokens": 88
+        },
+        {
+          "text": "She writes that she has not been bewitched.",
+          "tokens": 43
+        },
+        {
+          "text": "His accusers had shown everyone the middle of a sentence.",
+          "tokens": 59
+        }
+      ],
+      "wavSha256": "4449e4c3b0aad5cb647f5ac7b15853dc7fb9f9be306f64eea196b6213aec14d4"
+    },
+    {
+      "id": "follow-the-money",
+      "transcript": "Why would a man use magic to marry for money, and then not take any? Her dowry was 300,000 sesterces, he says, small for a woman with millions, and it goes back to her family. Then he comes to her will. The other side is sure that it names him. He asks the governor to have it opened. The heir is her younger son, Pudens, in whose name the case was brought. Apuleius gets a small gift, for politeness. The speech ends there and gives no verdict. He is usually thought to have won, since he was later a well-known speaker in Carthage.",
+      "transcriptSha256": "ee3cb5a7d8c45408d7f48242ebc4c762c69d919f9a58130d897f91103d50a64a",
+      "durationMs": 45050,
+      "chunks": [
+        {
+          "text": "Why would a man use magic to marry for money, and then not take any?",
+          "tokens": 77
+        },
+        {
+          "text": "Her dowry was 300,000 sesterces, he says, small for a woman with millions, and it goes back to her family.",
+          "tokens": 127
+        },
+        {
+          "text": "Then he comes to her will.",
+          "tokens": 29
+        },
+        {
+          "text": "The other side is sure that it names him.",
+          "tokens": 43
+        },
+        {
+          "text": "He asks the governor to have it opened.",
+          "tokens": 41
+        },
+        {
+          "text": "The heir is her younger son, Pudens, in whose name the case was brought.",
+          "tokens": 76
+        },
+        {
+          "text": "Apuleius gets a small gift, for politeness.",
+          "tokens": 50
+        },
+        {
+          "text": "The speech ends there and gives no verdict.",
+          "tokens": 47
+        },
+        {
+          "text": "He is usually thought to have won, since he was later a well-known speaker in Carthage.",
+          "tokens": 94
+        }
+      ],
+      "wavSha256": "8d2f68229de44a260168a6b94de4c06b19262c88c630652122256c930abc2d64"
+    }
+  ]
+}

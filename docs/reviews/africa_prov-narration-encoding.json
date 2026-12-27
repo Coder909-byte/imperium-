@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "the-lodger",
+      "bytes": 212496,
+      "sha256": "8996ae9db7304780704e13871d8d1423b92d1912bb67b60cecc9353fe64bf4d0",
+      "durationMs": 41300,
+      "gain": 1.4623164223618776,
+      "sourcePeak": 0.575927734375,
+      "sourceRms": 0.08206158268138751
+    },
+    {
+      "id": "charged-with-toothpaste",
+      "bytes": 235128,
+      "sha256": "dad3b146ad6adae6a20bd2722f0f98aa2acf00dc1981820758f78314762e8f52",
+      "durationMs": 46925,
+      "gain": 1.455131370233618,
+      "sourcePeak": 0.605316162109375,
+      "sourceRms": 0.08246678097575086
+    },
+    {
+      "id": "suspicious-fish",
+      "bytes": 196344,
+      "sha256": "3dbf29530cdf20a23a77589ca3e6e61d43f70e83eb12a5332503563d174ae8e1",
+      "durationMs": 36875,
+      "gain": 1.4343273183819674,
+      "sourcePeak": 0.6026611328125,
+      "sourceRms": 0.08366291184871896
+    },
+    {
+      "id": "the-skeleton",
+      "bytes": 223752,
+      "sha256": "5d54bfe7675b57c604285b19d4d59686a1ee5391c0518c2ac3ff762134743fa7",
+      "durationMs": 44175,
+      "gain": 1.3610353270374256,
+      "sourcePeak": 0.697998046875,
+      "sourceRms": 0.08256138320014755
+    },
+    {
+      "id": "one-line-of-a-letter",
+      "bytes": 217344,
+      "sha256": "65937db5772ff63f3341bcfd934517bd1479064184d8c39c8485838bbe56f843",
+      "durationMs": 43175,
+      "gain": 1.4410309104281105,
+      "sourcePeak": 0.574249267578125,
+      "sourceRms": 0.08327371684508117
+    },
+    {
+      "id": "follow-the-money",
+      "bytes": 227928,
+      "sha256": "7d674cd5975e1f1dd64b6d852ac2bfb071dc8c5728a1a2863865e284f01dbe41",
+      "durationMs": 45050,
+      "gain": 1.4396499187895415,
+      "sourcePeak": 0.608306884765625,
+      "sourceRms": 0.08335359758912504
+    }
+  ]
+}

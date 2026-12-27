@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "a-city-that-kept-going",
+      "bytes": 208512,
+      "sha256": "57495693c55cf770627879b261da9e3e69ec37852641907600518d7b1bf6436f",
+      "durationMs": 40550,
+      "gain": 1.460732063353201,
+      "sourcePeak": 0.58740234375,
+      "sourceRms": 0.08215058942742214
+    },
+    {
+      "id": "the-wrong-emperor",
+      "bytes": 220512,
+      "sha256": "afa7874b6ce651296f97ac7938be3fae2c532f7b1512aab778d0b1f409188d64",
+      "durationMs": 44350,
+      "gain": 1.4642779155720789,
+      "sourcePeak": 0.562774658203125,
+      "sourceRms": 0.08195165598268085
+    },
+    {
+      "id": "clubs-against-iron",
+      "bytes": 208680,
+      "sha256": "38e4e33e021d845fc02669a96e60227c732889b3bff6c6f37900c43c95c94ffc",
+      "durationMs": 40500,
+      "gain": 1.4640599859732062,
+      "sourcePeak": 0.616180419921875,
+      "sourceRms": 0.08196385472568753
+    },
+    {
+      "id": "an-insult-from-the-wall",
+      "bytes": 193488,
+      "sha256": "a79f669b08b38b21a2b1d3fa6038d0b04cd9e8a9b6acc3f7986826f6915e0b6d",
+      "durationMs": 37100,
+      "gain": 1.4687880783087444,
+      "sourcePeak": 0.58056640625,
+      "sourceRms": 0.08170000953314899
+    },
+    {
+      "id": "the-fastest-camel",
+      "bytes": 195792,
+      "sha256": "7b51947339027cc1684f844241c71f8e72c17277e275b6015d6c2cde98e62604",
+      "durationMs": 38000,
+      "gain": 1.462717116405708,
+      "sourcePeak": 0.604461669921875,
+      "sourceRms": 0.08203910288195197
+    },
+    {
+      "id": "two-endings-for-a-queen",
+      "bytes": 216624,
+      "sha256": "f69dbbd54d6f12f34eff2161dd6d9d501c56942493176ee64d2bc418909bd604",
+      "durationMs": 41950,
+      "gain": 1.4569542737715635,
+      "sourcePeak": 0.51275634765625,
+      "sourceRms": 0.08236360067043177
+    }
+  ]
+}

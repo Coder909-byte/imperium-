@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_a_message_on_a_mushroom": "dacia/audio/narration-a-message-on-a-mushroom.mp3",
+      "narration_the_emperors_clothes": "dacia/audio/narration-the-emperors-clothes.mp3",
+      "narration_the_king_on_the_ground": "dacia/audio/narration-the-king-on-the-ground.mp3",
+      "narration_the_guest_who_would_not_talk": "dacia/audio/narration-the-guest-who-would-not-talk.mp3",
+      "narration_twenty_piers": "dacia/audio/narration-twenty-piers.mp3",
+      "narration_gold_under_the_river": "dacia/audio/narration-gold-under-the-river.mp3"
     },
     "planes": [
       {
@@ -115,6 +121,11 @@
       ],
       "audio": {
         "bedIntensity": 0.22,
+        "narration": {
+          "asset": "narration_a_message_on_a_mushroom",
+          "durationMs": 36475,
+          "transcriptSha256": "0eab98171a6049ecc56c12ceb5896b104b36ca9ff403f3a359b178aef411fd12"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -196,6 +207,11 @@
       ],
       "audio": {
         "bedIntensity": 0.3,
+        "narration": {
+          "asset": "narration_the_emperors_clothes",
+          "durationMs": 40400,
+          "transcriptSha256": "8585b25f0ce345d9dfa59ddbba98b6bca35cac8ac95ede8e25e404a5dbf9323b"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -277,6 +293,11 @@
       ],
       "audio": {
         "bedIntensity": 0.28,
+        "narration": {
+          "asset": "narration_the_king_on_the_ground",
+          "durationMs": 38075,
+          "transcriptSha256": "706b8b8de00094b409ff27917b98cfe949ed55b3274fd3af32d27eb09d7fcef3"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -323,6 +344,11 @@
       ],
       "audio": {
         "bedIntensity": 0.16,
+        "narration": {
+          "asset": "narration_the_guest_who_would_not_talk",
+          "durationMs": 39625,
+          "transcriptSha256": "81f45354eed8921bf3d1cff0c3ef75c2a1cb04c2df5c543d05c22151aa6a9950"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -365,6 +391,11 @@
       ],
       "audio": {
         "bedIntensity": 0.34,
+        "narration": {
+          "asset": "narration_twenty_piers",
+          "durationMs": 38950,
+          "transcriptSha256": "552308c89215297cf56d51f3eaa7772fb9337494733efe65b1304ccc48aff71e"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -415,6 +446,11 @@
       ],
       "audio": {
         "bedIntensity": 0.3,
+        "narration": {
+          "asset": "narration_gold_under_the_river",
+          "durationMs": 43450,
+          "transcriptSha256": "1d1d2c4235dd7b0ae3c80030a5cfbb753f5e49a3ee115de06f8826435492a37a"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
