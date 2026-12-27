@@ -19,7 +19,7 @@ Era columns describe whether the province can be selected on that historical map
 | dalmatia | Dalmatia / Illyricum | — | — | yes | — | `/scene/dalmatia` | Unauthored; Coming soon |
 | gallia | Gallia / Gallia Comata | — | — | yes | — | `/scene/gallia` | Accepted current six-beat visuals/narration and quiz; approved art, three painted provisional infantry rigs/crowds, six recordings + wind/two cues. Two placeholder planes and absent specialist roles are documented in [Gallia status](regions/gallia-status.md). |
 | germania | Germania / Germania Superior et Inferior | — | — | yes | — | `/scene/germania` | Six-beat AD 9 episode with a quiz; draft art, narration not yet recorded, owner review pending |
-| graecia | Achaea / Achaea et Macedonia | — | — | yes | yes | `/scene/graecia` | Six-beat 147–146 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| graecia | Achaea / Achaea et Macedonia | — | — | yes | yes | `/scene/graecia` | Six-beat 147–146 BC episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | hispania | Hispania / Hispaniae | — | yes | yes | — | `/scene/hispania` | Six-beat 136–133 BC episode with a quiz; draft art, narration not yet recorded, owner review pending |
 | italia | Italia / Italia | — | yes | yes | — | `/scene/italia` | Six-beat January 49 BC episode: editorially approved prose/citations, painted river/town/courtyard art, provisional commander/civic figures, six George recordings and five questions. Locally reviewable; final experience acceptance pending. |
 | judaea | Judaea / Iudaea | — | — | yes | yes | `/scene/judaea` | Six-beat AD 73–74 episode with a quiz; draft art, narration not yet recorded, owner review pending |

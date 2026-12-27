@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_an_order_in_corinth": "graecia/audio/narration-an-order-in-corinth.mp3",
+      "narration_nobody_pays": "graecia/audio/narration-nobody-pays.mp3",
+      "narration_freedom_by_quota": "graecia/audio/narration-freedom-by-quota.mp3",
+      "narration_five_hundred_shields": "graecia/audio/narration-five-hundred-shields.mp3",
+      "narration_the_gates_are_open": "graecia/audio/narration-the-gates-are-open.mp3",
+      "narration_dice_on_a_painting": "graecia/audio/narration-dice-on-a-painting.mp3"
     },
     "planes": [
       {
@@ -116,6 +122,11 @@
       ],
       "audio": {
         "bedIntensity": 0.22,
+        "narration": {
+          "asset": "narration_an_order_in_corinth",
+          "durationMs": 40000,
+          "transcriptSha256": "a0760f5f2425bc64a23ac73bcb9ff4547a7e05a9e19f908db852645468274ddd"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -159,6 +170,11 @@
       ],
       "audio": {
         "bedIntensity": 0.18,
+        "narration": {
+          "asset": "narration_nobody_pays",
+          "durationMs": 40775,
+          "transcriptSha256": "d389d1a37cdfe3b94988f2580159c5b4b0ea28b514cc722472c5426341783bfc"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -206,6 +222,11 @@
       ],
       "audio": {
         "bedIntensity": 0.26,
+        "narration": {
+          "asset": "narration_freedom_by_quota",
+          "durationMs": 41325,
+          "transcriptSha256": "bcf26ecf90edee3b429c6116acef6392dfde018241ed8a23fd984006ba36c952"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -284,6 +305,11 @@
       ],
       "audio": {
         "bedIntensity": 0.42,
+        "narration": {
+          "asset": "narration_five_hundred_shields",
+          "durationMs": 45775,
+          "transcriptSha256": "7e950d03055eb5e39a980d96fbf1dfee7e26bfdafbf86035a075351a9a49e546"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -323,6 +349,11 @@
       ],
       "audio": {
         "bedIntensity": 0.36,
+        "narration": {
+          "asset": "narration_the_gates_are_open",
+          "durationMs": 37750,
+          "transcriptSha256": "6de2daa3e3f048e583b2a877abb13bf119d07013b46bf29ff4279d1e00e492a0"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -366,6 +397,11 @@
       ],
       "audio": {
         "bedIntensity": 0.2,
+        "narration": {
+          "asset": "narration_dice_on_a_painting",
+          "durationMs": 39050,
+          "transcriptSha256": "4f0d6a315a8b581ca268bd0282340df0a7612096846096c62d57ab276d152210"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }

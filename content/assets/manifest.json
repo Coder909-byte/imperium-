@@ -3971,5 +3971,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4605866335733724. SHA-256 17e1656ff893141b5fcab33bb837843102ad0c6ced08157696978577a14fd9ba. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-an-order-in-corinth.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Achaean League runs most of southern Greece, with Rome watching. A Roman envoy, Orestes, calls its leaders to his lodging in Corinth and reads them an order. Sparta must leave the League. So must Argos, and so must Corinth itself. The leaders run out before he has finished. A crowd starts seizing anyone who looks Spartan, going by names, clothes and shoes. Some run to the envoy's house for safety, and the crowd tries to drag them out. The Romans go home and complain.",
+      "transcriptSha256": "a0760f5f2425bc64a23ac73bcb9ff4547a7e05a9e19f908db852645468274ddd",
+      "durationMs": 40000
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4480307392153517. SHA-256 3d9ea4dd1a1bb4dcb7e165b5978810d61303dd3edd20090ece798a1bb6bf3e72. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-nobody-pays.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "A general named Critolaus spends the winter going from town to town, making speeches. He tells the magistrates to stop collecting debts and to lock nobody up for owing money. It makes war very popular. On paper the League is only fighting Sparta. Polybius, who comes from the same League, says everyone knew the real enemy was Rome. In spring a Roman army catches Critolaus in the north. After the battle he is not among the living or the dead, and nobody ever finds out what happened to him.",
+      "transcriptSha256": "d389d1a37cdfe3b94988f2580159c5b4b0ea28b514cc722472c5426341783bfc",
+      "durationMs": 40775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.460588577227935. SHA-256 2c22e21c2b5517ad7c146d7890559b45df31fe17cdbd05436c55f730887b7198. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-freedom-by-quota.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Diaeus takes over, and he needs soldiers. He orders every town to free and arm its slaves, a fixed number from each. Polybius says the numbers were set almost at random. Rich men must pay for the war, and women hand over their own jewellery and their children's. Pausanias counts about 14,000 on foot and 600 on horses. The Romans offer terms once more. Diaeus refuses. For the slaves it is freedom, on the condition that they stand in front of a Roman army.",
+      "transcriptSha256": "bcf26ecf90edee3b429c6116acef6392dfde018241ed8a23fd984006ba36c952",
+      "durationMs": 41325
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4476058567923764. SHA-256 cc2aad483129cb27a52802ec89a79114a279ef912fdfde193083734950bd87c1. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-five-hundred-shields.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The consul Mummius camps near Corinth. Pausanias gives him 23,000 foot soldiers and 3,500 cavalry. His outpost is careless. The Achaeans attack it at night and carry off 500 shields. It is their best moment, and it ruins them. They march out in daylight and offer battle to an army far larger than their own. Their cavalry runs at the first charge. The infantry holds until a thousand picked Romans hit it from the side. Diaeus rides home, kills his wife so she cannot be captured, and takes poison.",
+      "transcriptSha256": "7e950d03055eb5e39a980d96fbf1dfee7e26bfdafbf86035a075351a9a49e546",
+      "durationMs": 45775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4568840686518743. SHA-256 2d1ed82a5d411472dd24df0556c2c95801ee0b8dc01d5cc124d7107090ab22af. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-the-gates-are-open.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Corinth's gates stand open. Most of the people have fled in the night. Mummius does not go in, because he thinks it is a trap. He waits until the third day after the battle. Then he storms a city that is hardly defended and sets fire to it. Pausanias says most of the people found inside were killed, and that the women and children were sold. So were the freed slaves who had lived through the battle. Their freedom had lasted for one campaign.",
+      "transcriptSha256": "6de2daa3e3f048e583b2a877abb13bf119d07013b46bf29ff4279d1e00e492a0",
+      "durationMs": 37750
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4424628295295665. SHA-256 ba13875477ed2d2c996a7a2adef6d64d919c60fb633211e60e5a9627f085fc03. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/graecia/audio/narration-dice-on-a-painting.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Polybius arrives in time to see it. Famous paintings are lying on the ground, and Roman soldiers are playing dice on them. One is a Dionysus by Aristeides. The best pieces go to Rome, and lesser ones go to an ally's general. Town walls come down, the leagues are broken up, and Greece starts paying tax. A few years later Rome lifts the fines and lets the leagues return. The Greeks had a saying about losing so fast: had we not perished quickly, we had not been saved.",
+      "transcriptSha256": "4f0d6a315a8b581ca268bd0282340df0a7612096846096c62d57ab276d152210",
+      "durationMs": 39050
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4447591328474667. SHA-256 0d3a59fadbe21e12cb628d1a538d66ce51e78057f1467d9f9313f4fb62c3335c. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
   }
 ]
