@@ -14,7 +14,7 @@ Rome comes first. The rendering engine takes content as arguments, so another ci
 | Aegyptus | The last queen of Egypt, 30 BC | Six narrated scenes and a quiz |
 | Dacia | Trajan and the last king of Dacia, AD 101–106 | Six narrated scenes and a quiz |
 | Graecia | The fall of Corinth, 146 BC | Six narrated scenes and a quiz |
-| Hispania | The siege of Numantia, 134–133 BC | Six scenes and a quiz; narration not yet recorded |
+| Hispania | The siege of Numantia, 134–133 BC | Six narrated scenes and a quiz |
 | Judaea | Masada, AD 73 or 74 | Six scenes and a quiz; narration not yet recorded |
 | Syria | Zenobia of Palmyra, AD 272 | Six scenes and a quiz; narration not yet recorded |
 | Africa | The trial of Apuleius for magic, c. AD 158 | Six scenes and a quiz; narration not yet recorded |

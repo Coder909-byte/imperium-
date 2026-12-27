@@ -4217,5 +4217,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Achaea only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4447591328474667. SHA-256 0d3a59fadbe21e12cb628d1a538d66ce51e78057f1467d9f9313f4fb62c3335c. Sentence/token and output provenance: docs/reviews/graecia-narration-generation.json and graecia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-nobody-wants-the-general.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Numantia is a small hill town in Spain, and Rome keeps losing to it. A Roman commander named Mancinus gets his army out by signing a treaty of equals. The senate is ashamed of it. Instead of keeping the treaty, Rome decides to give the Numantines the man who signed it. Another commander takes Mancinus back to Spain and hands him over naked. The Numantines will not take him. They wanted the peace, and they have been offered a general.",
+      "transcriptSha256": "9c1aa3a5c4b50d58d89b6413068ab7f8d37166805db9ec54152af06d979f65e6",
+      "durationMs": 36750
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4526337261816145. SHA-256 d90f9bdadb29cda1c8558fe7a18bbe88b2d55014ba6b606c84a2184a3b3d8c07. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-one-cup-each.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Rome sends its best soldier, Scipio, who destroyed Carthage. He looks at the army first. Out go the traders, the prostitutes and the fortune-tellers. Each man may keep a spit, a brass kettle and one cup. No beds: Scipio sleeps on straw himself. No riding on mules. He makes the men build camps and pull them down, dig ditches and fill them in, all day, against the clock. He will not lead them near the enemy until they can do it without complaint.",
+      "transcriptSha256": "ecb20aa1e27a64b99e80c38724691cb855342fc07cb8ffc5abc000aca88ab150",
+      "durationMs": 38450
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4285805389630066. SHA-256 8686b8c34208cbe522bc0d76ce1e0007b4ae2dc08f2e5db72277449db3c10191. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-a-wall-around-a-town.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Numantines come out and offer battle. Scipio will not fight. He builds instead. Appian describes a ditch, then a wall eight feet wide and ten feet high, with a tower every hundred feet, running about nine kilometres around the town. He gives Scipio 60,000 men. Numantia had 8,000 fighters before the war began. A red flag means an attack by day, and a fire means one at night. It is a great deal of digging for one small town.",
+      "transcriptSha256": "78d3c6252dcbd5ce6b67ff53968dad06eae021e9de8d4a99956a18494f13ddb7",
+      "durationMs": 39225
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.447587443168919. SHA-256 0b148c52e808c8322985c904f3ce15b4b1953f9db142bca02af38a96938d9ce2. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-knives-in-the-river.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "One gap is left. The river Durius runs past the town, and swimmers and small boats use it to bring in food and news. It is too wide and fast to bridge. Scipio builds a tower on each bank and ties long timbers between them with ropes. The timbers are studded with knives and spearheads. The current never lets them rest, so they turn and roll day and night. Nobody can swim past, dive under or row through. Now the town knows nothing about the world outside.",
+      "transcriptSha256": "d73dfbe79b56a799018de4d64abfeef2b85dc02dd28f259dc9b34886c75ebbd8",
+      "durationMs": 39550
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4605413621944217. SHA-256 d069c08ab05d1bdef503b3a59ba8a27a750efb3f64ab883937f1eca4ccd49be1. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-a-bridge-in-pieces.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "On a cloudy night a man named Rhetogenes gets out with five friends, their servants and their horses. They carry a bridge made in sections. They lay it over the Roman wall, kill the guards and lead the horses across. Then they ride from town to town asking their relatives for help. Most are too frightened to listen. The young men of Lutia want to come. Their own elders report them. Scipio surrounds Lutia, demands 400 of them, and cuts off their hands.",
+      "transcriptSha256": "1ef02b7ec63fb0f84c3e1a23e9ca8325dca0166b96a2a4100d3f60d3b807e286",
+      "durationMs": 39150
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4643836982957157. SHA-256 c021acab726458bd3a488d5a88ce3089b02383d10c1f2b33c7c3d1f2353b6854. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/hispania/audio/narration-fifty-for-the-parade.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The town sends Avarus to ask for fair terms. Scipio wants everything. The Numantines kill Avarus for bringing the answer. They eat hides, and Appian says that at the end they eat the dead. When they surrender, they ask for one more day, and many use it to kill themselves. Scipio keeps fifty people for his parade in Rome, sells the rest and pulls the town down. Appian cannot say exactly why. Nobody had ordered him to. He took the name Numantinus.",
+      "transcriptSha256": "666b8499529ef7f0af88bdaa1cd7929294138161eaa37a773969de4970dca01d",
+      "durationMs": 39325
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Hispania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4386542194287826. SHA-256 f9746eb55c8d55ecbd8fa820817f571c1f099b9476226c3d37e85a9e4fd666f0. Sentence/token and output provenance: docs/reviews/hispania-narration-generation.json and hispania-narration-encoding.json. Nobody has listened to it yet."
   }
 ]
