@@ -4955,5 +4955,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Syria only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4569542737715635. SHA-256 f69dbbd54d6f12f34eff2161dd6d9d501c56942493176ee64d2bc418909bd604. Sentence/token and output provenance: docs/reviews/syria-narration-generation.json and syria-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-the-lodger.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Pudentilla is a rich widow in the port of Oea, now Tripoli in Libya. Her husband has been dead about fourteen years and she is a little over forty. Apuleius is a writer who gives talks on philosophy. He falls ill on a journey and stays in the town. Her elder son Pontianus knows him from their student days in Athens, and has an idea. His mother ought to marry again, and it would be safer if she married a friend. He talks Apuleius into it. Then the rest of the family find out.",
+      "transcriptSha256": "5e95de98400e6558313285771e4c60a852a0ba7a836e25892db6d6850481ede9",
+      "durationMs": 41300
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4623164223618776. SHA-256 8996ae9db7304780704e13871d8d1423b92d1912bb67b60cecc9353fe64bf4d0. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-charged-with-toothpaste.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "They marry. Then Pontianus dies, and Pudentilla's in-laws take Apuleius to court. They say that a woman like that would never have married him unless he used magic, and magic can mean death. The case is heard at Sabrata, along the coast, by the governor Claudius Maximus. Apuleius defends himself. He reports the evidence with some enjoyment. He is good-looking. He owns a mirror. He once sent a friend some tooth powder with a poem. A slave boy fell down near him, and he answers that the boy had epilepsy long before they met.",
+      "transcriptSha256": "0d865da616e132d2cef5176e707abe97497c6f0dc8666c78dd914e7225b2fec5",
+      "durationMs": 46925
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.455131370233618. SHA-256 dad3b146ad6adae6a20bd2722f0f98aa2acf00dc1981820758f78314762e8f52. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-suspicious-fish.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The prosecution has found out that he pays fishermen for unusual fish. Fish, they say, are used in love spells. Apuleius says he cuts them up to see how they are made, as Aristotle did, and that he has done it in front of plenty of people. One had twelve little bones in its belly. If collecting sea creatures is a crime, he asks, what about shells and pebbles, and crabs' claws? You can pick those up on any beach. He asks if anyone who looks for fish must be a magician.",
+      "transcriptSha256": "fd2ad8140fe864e68f8c951189c60f662b618b446ab91d7a74340d1c87eed126",
+      "durationMs": 36875
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4343273183819674. SHA-256 3dbf29530cdf20a23a77589ca3e6e61d43f70e83eb12a5332503563d174ae8e1. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-the-skeleton.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Next, he is said to own a secret idol, a horrible thing in the shape of a skeleton, and to pray to it at night. Apuleius says it is a statue of Mercury. He calls the carver, Saturninus, who is well known in town. Pontianus had found some ebony for it. Then Apuleius has the figure brought into court and handed to the governor. It has a pleasant young face and good hair. He asks them to point out the skeleton. There was also something wrapped in a handkerchief. He says that is a religious matter, and he will not tell them what it is.",
+      "transcriptSha256": "d4a9c0843ea83efe7782aab46a5c186cf919c9692d87c511f18d59e0c46399e3",
+      "durationMs": 44175
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.3610353270374256. SHA-256 5d54bfe7675b57c604285b19d4d59686a1ee5391c0518c2ac3ff762134743fa7. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-one-line-of-a-letter.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Now the serious evidence. The prosecution has a letter from Pudentilla to her son, and one of them has been carrying it round the forum. It says, in her own words, that Apuleius is a magician. Apuleius asks for the rest to be read. The whole sentence is a complaint. She wants to marry, she says, and her son was in favour of it. Now spiteful people have been talking to him, and suddenly Apuleius is a magician. She writes that she has not been bewitched. His accusers had shown everyone the middle of a sentence.",
+      "transcriptSha256": "bb7122c99ea7aa4ce8fde5e4f9296d0d3c2a93cb1efb69173706f4372551e32d",
+      "durationMs": 43175
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4410309104281105. SHA-256 65937db5772ff63f3341bcfd934517bd1479064184d8c39c8485838bbe56f843. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/africa_prov/audio/narration-follow-the-money.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Why would a man use magic to marry for money, and then not take any? Her dowry was 300,000 sesterces, he says, small for a woman with millions, and it goes back to her family. Then he comes to her will. The other side is sure that it names him. He asks the governor to have it opened. The heir is her younger son, Pudens, in whose name the case was brought. Apuleius gets a small gift, for politeness. The speech ends there and gives no verdict. He is usually thought to have won, since he was later a well-known speaker in Carthage.",
+      "transcriptSha256": "ee3cb5a7d8c45408d7f48242ebc4c762c69d919f9a58130d897f91103d50a64a",
+      "durationMs": 45050
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Africa only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4396499187895415. SHA-256 7d674cd5975e1f1dd64b6d852ac2bfb071dc8c5728a1a2863865e284f01dbe41. Sentence/token and output provenance: docs/reviews/africa_prov-narration-generation.json and africa_prov-narration-encoding.json. Nobody has listened to it yet."
   }
 ]
