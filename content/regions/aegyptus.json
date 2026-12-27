@@ -23,7 +23,10 @@
       "narration_the_oars_go_up": "aegyptus/audio/narration-the-oars-go-up.mp3",
       "narration_the_high_window": "aegyptus/audio/narration-the-high-window.mp3",
       "narration_one_caesar_too_many": "aegyptus/audio/narration-one-caesar-too-many.mp3",
-      "narration_the_truth_no_one_knows": "aegyptus/audio/narration-the-truth-no-one-knows.mp3"
+      "narration_the_truth_no_one_knows": "aegyptus/audio/narration-the-truth-no-one-knows.mp3",
+      "sea": "shared/audio/sea.mp3",
+      "night": "shared/audio/night.mp3",
+      "crowd": "shared/audio/crowd.mp3"
     },
     "planes": [
       {
@@ -33,7 +36,68 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 650,
+            "y": 600,
+            "rx": 340,
+            "ry": 60,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 130,
+            "y": 450,
+            "rx": 190,
+            "ry": 140,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "crowd",
+            "x": 960,
+            "y": 600,
+            "rx": 300,
+            "ry": 50,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 900,
+            "y": 90,
+            "rx": 480,
+            "ry": 120,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 650,
+            "y": 610,
+            "width": 280,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 900,
+            "y": 170,
+            "width": 300,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 130,
+            "y": 150,
+            "width": 30,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "night-city",
@@ -42,7 +106,70 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 960,
+            "y": 540,
+            "rx": 300,
+            "ry": 70,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 760,
+            "y": 625,
+            "rx": 420,
+            "ry": 50,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 260,
+            "y": 510,
+            "rx": 60,
+            "ry": 60,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 300,
+            "y": 640,
+            "rx": 420,
+            "ry": 120,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 700,
+            "y": 150,
+            "rx": 900,
+            "ry": 250,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 610,
+            "width": 520,
+            "size": 1
+          },
+          {
+            "kind": "glint",
+            "x": 420,
+            "y": 130,
+            "width": 380,
+            "size": 0.6
+          }
+        ]
       },
       {
         "id": "fleet",
@@ -51,7 +178,84 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 800,
+            "y": 560,
+            "rx": 860,
+            "ry": 170,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "rock",
+            "x": 350,
+            "y": 385,
+            "rx": 160,
+            "ry": 45,
+            "strength": 0.6,
+            "speed": 1
+          },
+          {
+            "kind": "rock",
+            "x": 1390,
+            "y": 380,
+            "rx": 100,
+            "ry": 45,
+            "strength": 0.6,
+            "speed": 1
+          },
+          {
+            "kind": "rock",
+            "x": 820,
+            "y": 380,
+            "rx": 60,
+            "ry": 40,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 800,
+            "y": 560,
+            "width": 600,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 800,
+            "y": 150,
+            "width": 400,
+            "size": 1
+          },
+          {
+            "kind": "splash",
+            "x": 380,
+            "y": 545,
+            "width": 300,
+            "size": 0.8
+          },
+          {
+            "kind": "splash",
+            "x": 1210,
+            "y": 560,
+            "width": 300,
+            "size": 0.8
+          }
+        ]
       },
       {
         "id": "monument",
@@ -60,7 +264,52 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 830,
+            "y": 210,
+            "rx": 130,
+            "ry": 90,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 60,
+            "rx": 900,
+            "ry": 130,
+            "strength": 0.6,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 620,
+            "rx": 900,
+            "ry": 70,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 830,
+            "y": 220,
+            "width": 60,
+            "size": 1
+          },
+          {
+            "kind": "embers",
+            "x": 845,
+            "y": 225,
+            "width": 20,
+            "size": 0.6
+          }
+        ]
       },
       {
         "id": "gymnasium",
@@ -69,7 +318,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 150,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 60,
+            "y": 420,
+            "rx": 90,
+            "ry": 140,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 850,
+            "ry": 120,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 200,
+            "y": 40,
+            "width": 40,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 1100,
+            "y": 150,
+            "width": 300,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 900,
+            "y": 480,
+            "width": 500,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "chamber",
@@ -78,7 +379,61 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 1300,
+            "y": 420,
+            "rx": 120,
+            "ry": 110,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 640,
+            "y": 120,
+            "rx": 260,
+            "ry": 140,
+            "strength": 0.35,
+            "speed": 0.4
+          },
+          {
+            "kind": "cloth",
+            "x": 900,
+            "y": 510,
+            "rx": 170,
+            "ry": 80,
+            "strength": 0.5,
+            "speed": 0.6
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 340,
+            "rx": 900,
+            "ry": 340,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 660,
+            "y": 200,
+            "width": 220,
+            "size": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1300,
+            "y": 424,
+            "width": 6,
+            "size": 0.25
+          }
+        ]
       }
     ]
   },
@@ -121,15 +476,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.2,
+        "bedIntensity": 0.3,
         "narration": {
           "asset": "narration_a_tomb_full_of_treasure",
           "durationMs": 40500,
           "transcriptSha256": "c17114128cf14422c5a03f5ebffc51d736f747bbc56b1f3bf99915e4a3f88f10"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "sea"
+      },
+      "hotspots": [
+        {
+          "id": "treasure",
+          "x": 240,
+          "y": 300,
+          "title": "A tomb used as a safe",
+          "text": "Plutarch lists gold, silver, emeralds, pearls, ebony, ivory and cinnamon among the things she moved in. Torch-wood and tow went in with them. It was a treasury with a threat attached."
+        },
+        {
+          "id": "harbour",
+          "x": 620,
+          "y": 590,
+          "title": "What Octavian wanted",
+          "text": "Dio says he was after two things: the money, to pay for his war, and the queen, to walk in his parade in Rome. A fire in the tomb would have cost him both."
+        }
+      ]
     },
     {
       "id": "one-good-day-one-bad-night",
@@ -169,15 +541,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.3,
+        "bedIntensity": 0.22,
         "narration": {
           "asset": "narration_one_good_day_one_bad_night",
           "durationMs": 41775,
           "transcriptSha256": "a79efd03c18ddd0763bd21521da1a12159a327da3a73b5aad28b59e0609ad65d"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "lights",
+          "x": 900,
+          "y": 520,
+          "title": "Music in the dark",
+          "text": "Plutarch says people heard instruments and singing, like a party leaving town by the gate nearest the enemy. He does not say that anyone looked out to check."
+        },
+        {
+          "id": "stars",
+          "x": 420,
+          "y": 140,
+          "title": "The god who left",
+          "text": "Antony had liked to be compared to Dionysus, the god of wine. So when the noise faded out of the gate, some people decided it was the god changing sides."
+        }
+      ]
     },
     {
       "id": "the-oars-go-up",
@@ -217,15 +606,81 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.42,
+        "bedIntensity": 0.34,
         "narration": {
           "asset": "narration_the_oars_go_up",
           "durationMs": 40550,
           "transcriptSha256": "50a283c44bc65bb8e873275e8f9eb74dc60ad290562f506ea206a835612ed248"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "sea"
+      },
+      "props": [
+        {
+          "id": "galley-pale",
+          "asset": "aegyptus/fleet--galley-pale.webp",
+          "x": 380.5,
+          "y": 434.5,
+          "width": 525,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -420,
+            "durationMs": 13000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "rock",
+            "amount": 1.1,
+            "periodMs": 5200
+          }
+        },
+        {
+          "id": "galley-red",
+          "asset": "aegyptus/fleet--galley-red.webp",
+          "x": 1210.5,
+          "y": 445.5,
+          "width": 547,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": 420,
+            "durationMs": 13000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "rock",
+            "amount": 1.1,
+            "periodMs": 5900,
+            "phaseMs": 1500
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "oars",
+          "x": 400,
+          "y": 520,
+          "title": "Oars up",
+          "text": "Lifting the oars out of the water was a salute. It also meant the ship had stopped rowing at anybody. The whole naval battle was over in one gesture.",
+          "prop": "galley-pale"
+        },
+        {
+          "id": "red-ship",
+          "x": 1210,
+          "y": 560,
+          "title": "The other fleet",
+          "text": "Octavian’s crews returned the salute, and the two fleets sailed on together towards the city. Antony was watching from high ground, so he saw all of it.",
+          "prop": "galley-red"
+        }
+      ]
     },
     {
       "id": "the-high-window",
@@ -239,17 +694,55 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": -0.02,
+          "y": 0.059,
           "scale": 1.02
         },
         "x": -0.06,
-        "y": 0.02,
-        "scale": 1.14,
+        "y": -0.061,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "talk",
+          "x": -216.0,
+          "y": 205.2,
+          "scale": 0.323,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "idle",
+          "x": -324.0,
+          "y": 221.4,
+          "scale": 0.335,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 226.8,
+          "y": 210.6,
+          "scale": 0.323,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 356.4,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -269,15 +762,57 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.24,
+        "bedIntensity": 0.18,
         "narration": {
           "asset": "narration_the_high_window",
           "durationMs": 40100,
           "transcriptSha256": "a7382735069aced23077dca60cdc9b70a50772ce07db62a1175da7d0bd8dc41c"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "props": [
+        {
+          "id": "bundle",
+          "asset": "aegyptus/monument--bundle.webp",
+          "x": 817.5,
+          "y": 239,
+          "width": 113,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0
+          ],
+          "enter": {
+            "dy": 34,
+            "durationMs": 12000,
+            "ease": "sine.inOut"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 1.5,
+            "periodMs": 4600
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "window",
+          "x": 830,
+          "y": 200,
+          "title": "Three women and a rope",
+          "text": "Plutarch says the doors stayed sealed, so Cleopatra and two women pulled him up by hand, their faces strained with the weight. The people below shouted encouragement."
+        },
+        {
+          "id": "ropes",
+          "x": 812,
+          "y": 440,
+          "title": "The second message",
+          "text": "Antony learned that she was alive only after he had stabbed himself. He asked to be carried to her. Nobody had planned how to get a wounded man through a window.",
+          "prop": "bundle"
+        }
+      ]
     },
     {
       "id": "one-caesar-too-many",
@@ -291,11 +826,11 @@
       "camera": {
         "from": {
           "x": -0.1,
-          "y": 0.05,
-          "scale": 1.1
+          "y": 0.244,
+          "scale": 1.12
         },
         "x": 0.12,
-        "y": 0.09,
+        "y": 0.124,
         "scale": 1.03,
         "durationMode": "dwell",
         "durationMs": 24000,
@@ -314,7 +849,7 @@
         },
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": 230,
           "y": 190,
           "scale": 0.17,
@@ -329,11 +864,18 @@
               110
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 9000,
+            "then": "idle"
           }
         },
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": -300,
           "y": 190,
           "scale": 0.17,
@@ -348,7 +890,154 @@
               110
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 9000,
+            "then": "idle"
           }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 191.2,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": -194.4,
+          "y": 196.6,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 191.2,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": -194.4,
+          "y": 196.6,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 191.2,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": -194.4,
+          "y": 196.6,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 191.2,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": -194.4,
+          "y": 196.6,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 191.2,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": -194.4,
+          "y": 196.6,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 191.2,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": -194.4,
+          "y": 196.6,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 191.2,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": -194.4,
+          "y": 196.6,
+          "scale": 0.236,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860
         }
       ],
       "fx": [],
@@ -366,14 +1055,51 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.22,
+        "bedIntensity": 0.16,
         "narration": {
           "asset": "narration_one_caesar_too_many",
           "durationMs": 40400,
           "transcriptSha256": "beefe4e80d335c2a9d98933282daf1c9efaf21e9d468485c225f9818bc020208"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "speech",
+          "x": 1150,
+          "y": 330,
+          "title": "Forgiven, in Greek",
+          "text": "He gave the city three reasons for sparing it: Alexander, its beauty, and Areius. The third one was standing next to him at the time."
+        },
+        {
+          "id": "caesars",
+          "x": 240,
+          "y": 330,
+          "title": "A line from Homer, bent",
+          "text": "Areius was adapting a line in Homer that says too many leaders are a bad thing. He changed “leaders” to “Caesars”. A boy of about seventeen died of that joke."
+        }
+      ],
+      "choice": {
+        "prompt": "Octavian has the city. Caesarion, said to be Julius Caesar’s son, is on the road to India. What would you do with him?",
+        "options": [
+          {
+            "label": "Let him go",
+            "reply": "He might have lived out his life abroad. But Octavian’s whole claim was that he was Caesar’s heir, and here was a boy who could say the same thing.",
+            "happened": false
+          },
+          {
+            "label": "Bring him back and have him killed",
+            "reply": "That is what happened. Plutarch says his own tutor persuaded him to turn round, with a promise that he would be made king.",
+            "happened": true
+          },
+          {
+            "label": "Show him in the triumph",
+            "reply": "Cleopatra’s younger children were walked through Rome and then brought up by Octavian’s sister. None of them was said to be Caesar’s son.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -422,15 +1148,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.18,
+        "bedIntensity": 0.14,
         "narration": {
           "asset": "narration_the_truth_no_one_knows",
           "durationMs": 42675,
           "transcriptSha256": "48954cb5bd602bdf33ac2d1ad0b96fdf3cb15b26fcc59db97c7707bd109e700c"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "figs",
+          "x": 370,
+          "y": 560,
+          "title": "The basket of figs",
+          "text": "Plutarch says the guards admired how large the figs were, and the countryman offered them some. They waved him through. The basket is one of three or four ways he says it could have happened."
+        },
+        {
+          "id": "couch",
+          "x": 860,
+          "y": 480,
+          "title": "No witness",
+          "text": "Plutarch gives the snake, a hollow comb and a poisoned pin, and says no snake was found in the room. Then he writes that nobody knows the truth. It is a rare thing for an ancient writer to admit."
+        }
+      ]
     }
   ]
 }

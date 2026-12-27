@@ -23,7 +23,11 @@
       "narration_a_wall_around_a_town": "hispania/audio/narration-a-wall-around-a-town.mp3",
       "narration_knives_in_the_river": "hispania/audio/narration-knives-in-the-river.mp3",
       "narration_a_bridge_in_pieces": "hispania/audio/narration-a-bridge-in-pieces.mp3",
-      "narration_fifty_for_the_parade": "hispania/audio/narration-fifty-for-the-parade.mp3"
+      "narration_fifty_for_the_parade": "hispania/audio/narration-fifty-for-the-parade.mp3",
+      "march": "shared/audio/march.mp3",
+      "fire": "shared/audio/fire.mp3",
+      "river": "shared/audio/river.mp3",
+      "night": "shared/audio/night.mp3"
     },
     "planes": [
       {
@@ -33,7 +37,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 430,
+            "rx": 900,
+            "ry": 50,
+            "strength": 0.6,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 850,
+            "ry": 130,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 650,
+            "y": 160,
+            "width": 40,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 950,
+            "y": 160,
+            "width": 40,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 560,
+            "width": 400,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 1200,
+            "y": 130,
+            "width": 200,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "one-cup",
@@ -42,7 +105,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 805,
+            "y": 480,
+            "rx": 110,
+            "ry": 110,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 440,
+            "rx": 420,
+            "ry": 260,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 162,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 805,
+            "y": 530,
+            "width": 80,
+            "size": 1.1
+          },
+          {
+            "kind": "embers",
+            "x": 805,
+            "y": 470,
+            "width": 100,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 800,
+            "y": 280,
+            "width": 60,
+            "size": 1.4
+          },
+          {
+            "kind": "steam",
+            "x": 1165,
+            "y": 470,
+            "width": 60,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "ring-wall",
@@ -51,7 +173,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "cloth",
+            "x": 1050,
+            "y": 285,
+            "rx": 45,
+            "ry": 28,
+            "strength": 2.4,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 600,
+            "rx": 900,
+            "ry": 90,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 700,
+            "y": 190,
+            "width": 60,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 560,
+            "width": 600,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 400,
+            "y": 130,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "bladed-river",
@@ -60,7 +234,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 800,
+            "y": 540,
+            "rx": 700,
+            "ry": 170,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 370,
+            "rx": 800,
+            "ry": 50,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "splash",
+            "x": 500,
+            "y": 525,
+            "width": 300,
+            "size": 0.8
+          },
+          {
+            "kind": "splash",
+            "x": 1080,
+            "y": 525,
+            "width": 300,
+            "size": 0.8
+          },
+          {
+            "kind": "glint",
+            "x": 800,
+            "y": 600,
+            "width": 500,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "night-crossing",
@@ -69,7 +295,72 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 145,
+            "y": 305,
+            "rx": 120,
+            "ry": 110,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 1435,
+            "y": 305,
+            "rx": 120,
+            "ry": 110,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 600,
+            "rx": 900,
+            "ry": 110,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 330,
+            "y": 340,
+            "rx": 70,
+            "ry": 60,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 1250,
+            "y": 340,
+            "rx": 70,
+            "ry": 60,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 520,
+            "width": 700,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "bare-hill",
@@ -78,7 +369,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 212,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 400,
+            "rx": 700,
+            "ry": 120,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 480,
+            "rx": 900,
+            "ry": 60,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 700,
+            "y": 300,
+            "width": 120,
+            "size": 1.8
+          },
+          {
+            "kind": "smoke",
+            "x": 960,
+            "y": 310,
+            "width": 80,
+            "size": 1.5
+          },
+          {
+            "kind": "embers",
+            "x": 800,
+            "y": 320,
+            "width": 250,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 560,
+            "width": 500,
+            "size": 1
+          }
+        ]
       }
     ]
   },
@@ -95,17 +445,74 @@
       "camera": {
         "from": {
           "x": -0.12,
-          "y": 0.04,
+          "y": -0.008,
           "scale": 1.02
         },
         "x": 0.04,
-        "y": -0.18,
-        "scale": 1.16,
+        "y": -0.128,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "gaul_warrior",
+          "clip": "idle",
+          "x": -172.8,
+          "y": 169.6,
+          "scale": 0.261,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "idle",
+          "x": 183.6,
+          "y": 169.6,
+          "scale": 0.261,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -410.4,
+          "y": 232.2,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "count": 4,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 324.0,
+            "dy": 0.0,
+            "delayMs": 800,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "talk",
+          "x": 226.8,
+          "y": 205.2,
+          "scale": 0.348,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1720
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -120,15 +527,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.2,
+        "bedIntensity": 0.08,
         "narration": {
           "asset": "narration_nobody_wants_the_general",
           "durationMs": 36750,
           "transcriptSha256": "9c1aa3a5c4b50d58d89b6413068ab7f8d37166805db9ec54152af06d979f65e6"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "post",
+          "x": 800,
+          "y": 540,
+          "title": "A gift nobody wanted",
+          "text": "A later writer, Orosius, says Mancinus was left outside the gate until night, wanted by neither side. The Romans had to take him back. He returned to Rome and argued for his seat in the senate."
+        },
+        {
+          "id": "gate",
+          "x": 805,
+          "y": 400,
+          "title": "Fool me twice",
+          "text": "Rome had already broken one agreement with the Numantines. This time they were offered the man who signed the treaty, and asked for the treaty."
+        }
+      ]
     },
     {
       "id": "one-cup-each",
@@ -142,17 +566,70 @@
       "camera": {
         "from": {
           "x": 0.12,
-          "y": 0.04,
-          "scale": 1.03
+          "y": -0.561,
+          "scale": 1.02
         },
         "x": -0.1,
-        "y": -0.16,
-        "scale": 1.14,
+        "y": -0.681,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -259.2,
+          "y": 320.8,
+          "scale": 0.422,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -561.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 8500,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 226.8,
+          "y": 320.8,
+          "scale": 0.422,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -167,15 +644,85 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.24,
+        "bedIntensity": 0.34,
         "narration": {
           "asset": "narration_one_cup_each",
           "durationMs": 38450,
           "transcriptSha256": "ecb20aa1e27a64b99e80c38724691cb855342fc07cb8ffc5abc000aca88ab150"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "fire"
+      },
+      "props": [
+        {
+          "id": "boar",
+          "asset": "hispania/one-cup--boar.webp",
+          "x": 795.5,
+          "y": 328.5,
+          "width": 423,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "idle": {
+            "kind": "rock",
+            "amount": 2.2,
+            "periodMs": 3600
+          }
+        },
+        {
+          "id": "kettle",
+          "asset": "hispania/one-cup--kettle.webp",
+          "x": 1167.0,
+          "y": 569,
+          "width": 154,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            1
+          ]
+        },
+        {
+          "id": "cup",
+          "asset": "hispania/one-cup--cup.webp",
+          "x": 446.0,
+          "y": 569,
+          "width": 78,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            1
+          ]
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "cup",
+          "x": 445,
+          "y": 530,
+          "title": "One cup",
+          "text": "A spit, a brass kettle and one cup: that was the kitchen each man could keep. Plutarch adds that Scipio slept on straw to set the example.",
+          "prop": "cup"
+        },
+        {
+          "id": "kettle",
+          "x": 1165,
+          "y": 520,
+          "title": "What went out",
+          "text": "Appian says traders, prostitutes, fortune-tellers and soothsayers were sent away. The soldiers had been losing for years and had started paying for predictions.",
+          "prop": "kettle"
+        },
+        {
+          "id": "spit",
+          "x": 790,
+          "y": 330,
+          "title": "Roast or boiled",
+          "text": "The menu was regulated too: meat could be boiled or roasted, and that was all. The wagons and pack animals that had carried everything else were sold.",
+          "prop": "boar"
+        }
+      ]
     },
     {
       "id": "a-wall-around-a-town",
@@ -189,12 +736,12 @@
       "camera": {
         "from": {
           "x": -0.14,
-          "y": 0.04,
-          "scale": 1.03
+          "y": -0.088,
+          "scale": 1.02
         },
         "x": 0.12,
-        "y": -0.1,
-        "scale": 1.12,
+        "y": -0.208,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
@@ -217,6 +764,12 @@
               90
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -648.0,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 15000
           }
         },
         {
@@ -236,6 +789,12 @@
               90
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -648.0,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 15000
           }
         }
       ],
@@ -257,14 +816,51 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.36,
+        "bedIntensity": 0.28,
         "narration": {
           "asset": "narration_a_wall_around_a_town",
           "durationMs": 39225,
           "transcriptSha256": "78d3c6252dcbd5ce6b67ff53968dad06eae021e9de8d4a99956a18494f13ddb7"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "flag",
+          "x": 1050,
+          "y": 300,
+          "title": "Red by day, fire by night",
+          "text": "Each section of the wall flew a red flag if it was attacked by day and lit a fire at night. Scipio could send help before a messenger had found his shoes."
+        },
+        {
+          "id": "wall",
+          "x": 620,
+          "y": 480,
+          "title": "Nine kilometres",
+          "text": "Appian gives a wall eight feet wide and ten high, with a tower about every hundred feet. Parts of the camps around Numantia have been found by archaeologists."
+        }
+      ],
+      "choice": {
+        "prompt": "The Numantines march out and offer you battle. You have about 60,000 men. You are Scipio. What do you do?",
+        "options": [
+          {
+            "label": "Fight them now",
+            "reply": "His officers might have liked that. Rome had been trying it for years, and losing to a town with a fraction of its numbers.",
+            "happened": false
+          },
+          {
+            "label": "Dig a wall and wait",
+            "reply": "That is what he did. He said a good general, like a doctor, uses the knife only when nothing else will work. Hunger did the rest.",
+            "happened": true
+          },
+          {
+            "label": "Offer peace",
+            "reply": "They asked for terms later. He wanted everything they had, and told them so.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -304,15 +900,70 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.3,
+        "bedIntensity": 0.4,
         "narration": {
           "asset": "narration_knives_in_the_river",
           "durationMs": 39550,
           "transcriptSha256": "d73dfbe79b56a799018de4d64abfeef2b85dc02dd28f259dc9b34886c75ebbd8"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "river"
+      },
+      "props": [
+        {
+          "id": "beams-far",
+          "asset": "hispania/bladed-river--beams-far.webp",
+          "x": 786.5,
+          "y": 425.0,
+          "width": 1001,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "idle": {
+            "kind": "rock",
+            "amount": 0.7,
+            "periodMs": 3900
+          }
+        },
+        {
+          "id": "beams-near",
+          "asset": "hispania/bladed-river--beams-near.webp",
+          "x": 786.5,
+          "y": 512.0,
+          "width": 1181,
+          "depth": 0.6,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "idle": {
+            "kind": "rock",
+            "amount": 0.9,
+            "periodMs": 3300,
+            "phaseMs": 900
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "blades",
+          "x": 930,
+          "y": 520,
+          "title": "Always turning",
+          "text": "The current kept the timbers moving, and the moving timbers kept the blades moving. No guard had to stay awake for it. The river did the work, on both shifts.",
+          "prop": "beams-near"
+        },
+        {
+          "id": "tower",
+          "x": 1400,
+          "y": 290,
+          "title": "Closing the last gap",
+          "text": "Until then swimmers, divers and small boats had carried food and news. After this, Appian says, the town did not know what was happening outside."
+        }
+      ]
     },
     {
       "id": "a-bridge-in-pieces",
@@ -336,7 +987,93 @@
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -43.2,
+          "y": 72.4,
+          "scale": 0.228,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": 0.0,
+            "dy": 205.2,
+            "delayMs": 0,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 43.2,
+          "y": 109.1,
+          "scale": 0.246,
+          "depth": 0.62,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 0.0,
+            "dy": 205.2,
+            "delayMs": 900,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -10.8,
+          "y": 145.8,
+          "scale": 0.263,
+          "depth": 0.64,
+          "flip": false,
+          "phase": 1290,
+          "travel": {
+            "dx": 0.0,
+            "dy": 205.2,
+            "delayMs": 1800,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 75.6,
+          "y": 182.5,
+          "scale": 0.281,
+          "depth": 0.6599999999999999,
+          "flip": true,
+          "phase": 1720,
+          "travel": {
+            "dx": 0.0,
+            "dy": 205.2,
+            "delayMs": 2700,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -75.6,
+          "y": 219.2,
+          "scale": 0.298,
+          "depth": 0.6799999999999999,
+          "flip": false,
+          "phase": 2150,
+          "travel": {
+            "dx": 0.0,
+            "dy": 205.2,
+            "delayMs": 3600,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -351,15 +1088,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.34,
+        "bedIntensity": 0.3,
         "narration": {
           "asset": "narration_a_bridge_in_pieces",
           "durationMs": 39150,
           "transcriptSha256": "1ef02b7ec63fb0f84c3e1a23e9ca8325dca0166b96a2a4100d3f60d3b807e286"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "bridge",
+          "x": 810,
+          "y": 500,
+          "title": "A bridge you can carry",
+          "text": "Appian calls it a folding bridge. It let horses over the wall. That took a cloudy night, dead guards, and animals willing to be led up a ramp in the dark."
+        },
+        {
+          "id": "watch",
+          "x": 1435,
+          "y": 300,
+          "title": "Lutia",
+          "text": "The young men of Lutia wanted to help. The older men sent word to Scipio. He covered the distance fast, surrounded the town at dawn and took his revenge on 400 of the young."
+        }
+      ]
     },
     {
       "id": "fifty-for-the-parade",
@@ -373,17 +1127,96 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": 0.04,
-          "scale": 1.03
+          "y": -0.594,
+          "scale": 1.02
         },
         "x": -0.06,
-        "y": -0.18,
-        "scale": 1.14,
+        "y": -0.714,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 194.4,
+          "y": 320.8,
+          "scale": 0.31,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "count": 5,
+          "formation": {
+            "columns": 5,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -108.0,
+          "y": 320.8,
+          "scale": 0.31,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "count": 4,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -432.0,
+          "y": 326.2,
+          "scale": 0.348,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -402,15 +1235,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.24,
+        "bedIntensity": 0.1,
         "narration": {
           "asset": "narration_fifty_for_the_parade",
           "durationMs": 39325,
           "transcriptSha256": "666b8499529ef7f0af88bdaa1cd7929294138161eaa37a773969de4970dca01d"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "shields",
+          "x": 800,
+          "y": 560,
+          "title": "Fifty for the parade",
+          "text": "Fifty people were kept back to be shown in Rome. The rest were sold. Appian wonders whether Scipio did it from anger, or for the glory, and leaves it open."
+        },
+        {
+          "id": "hill",
+          "x": 820,
+          "y": 330,
+          "title": "The new name",
+          "text": "Scipio already had one title for destroying Carthage. After this he was also called Numantinus. It is an unusual honour, to be named after what is no longer there."
+        }
+      ]
     }
   ]
 }

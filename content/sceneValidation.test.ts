@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
 import galliaJson from "./regions/gallia.json";
+import townBlueJson from "./rigs/townsman_blue.json";
+import townHoodJson from "./rigs/townsman_hood.json";
+import townOchreJson from "./rigs/townsman_ochre.json";
 import legionaryJson from "./rigs/legionary.json";
 import romanJson from "./rigs/roman_infantry.json";
 import gallicJson from "./rigs/gaul_warrior.json";
@@ -15,7 +18,7 @@ import { validateAssetReferences } from "./assetReferences";
 import { existsSync } from "node:fs";
 
 const gallia = () => Region.parse(structuredClone(galliaJson));
-const rigs = [legionaryJson, romanJson, gallicJson, gallicBlueJson].map((rig) => Rig.parse(rig));
+const rigs = [legionaryJson, romanJson, gallicJson, gallicBlueJson, townBlueJson, townHoodJson, townOchreJson].map((rig) => Rig.parse(rig));
 const manifest = manifestJson.map((row) => ManifestEntry.parse(row));
 
 describe("Gallia's review sequence", () => {
@@ -34,7 +37,7 @@ describe("Gallia's review sequence", () => {
     const props = buildSceneProps(region, rigs, manifest);
     expect(props.audio?.assets.timber_work).toBe("/assets/gallia/audio/kenney-chop.ogg");
     expect(props.audio?.assets.cloth_movement).toBe("/assets/gallia/audio/kenney-cloth1.ogg");
-    expect(props.beats[1].audio).toMatchObject({ bedIntensity: 0.45, cue: "timber_work", cueVolume: 0.18 });
+    expect(props.beats[1].audio).toMatchObject({ bed: "march", bedIntensity: 0.2, cue: "timber_work", cueVolume: 0.18 });
     expect(props.beats[5].audio).toMatchObject({ bedIntensity: 0.25, cue: "cloth_movement", cueVolume: 0.12 });
     expect(props.beats[3].audio?.cue).toBeUndefined();
     for (const cueVolume of [-0.1, 1.1]) {

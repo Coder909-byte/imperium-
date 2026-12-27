@@ -23,7 +23,11 @@
       "narration_rain": "germania/audio/narration-rain.mp3",
       "narration_the_fourth_day": "germania/audio/narration-the-fourth-day.mp3",
       "narration_the_trumpet_trick": "germania/audio/narration-the-trumpet-trick.mp3",
-      "narration_what_stayed_in_the_ground": "germania/audio/narration-what-stayed-in-the-ground.mp3"
+      "narration_what_stayed_in_the_ground": "germania/audio/narration-what-stayed-in-the-ground.mp3",
+      "fire": "shared/audio/fire.mp3",
+      "march": "shared/audio/march.mp3",
+      "rain": "shared/audio/rain.mp3",
+      "night": "shared/audio/night.mp3"
     },
     "planes": [
       {
@@ -33,7 +37,68 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 300,
+            "rx": 420,
+            "ry": 260,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 845,
+            "y": 420,
+            "rx": 24,
+            "ry": 30,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 250,
+            "rx": 900,
+            "ry": 250,
+            "strength": 0.7,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 800,
+            "y": 60,
+            "rx": 900,
+            "ry": 60,
+            "strength": 0.4,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 845,
+            "y": 430,
+            "width": 8,
+            "size": 0.3
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 250,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 845,
+            "y": 395,
+            "width": 8,
+            "size": 0.6
+          }
+        ]
       },
       {
         "id": "wagons-in-the-forest",
@@ -42,7 +107,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sway",
+            "x": 800,
+            "y": 90,
+            "rx": 900,
+            "ry": 120,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 420,
+            "rx": 800,
+            "ry": 90,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 300,
+            "y": 250,
+            "rx": 320,
+            "ry": 200,
+            "strength": 0.4,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "leaves",
+            "x": 800,
+            "y": 80,
+            "width": 1200,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 350,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 760,
+            "y": 250,
+            "width": 200,
+            "size": 0.7
+          }
+        ]
       },
       {
         "id": "storm-in-the-trees",
@@ -51,7 +168,61 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sway",
+            "x": 800,
+            "y": 120,
+            "rx": 900,
+            "ry": 150,
+            "strength": 2.4,
+            "speed": 1.6
+          },
+          {
+            "kind": "sway",
+            "x": 250,
+            "y": 280,
+            "rx": 320,
+            "ry": 220,
+            "strength": 0.9,
+            "speed": 1.5
+          },
+          {
+            "kind": "sway",
+            "x": 1420,
+            "y": 280,
+            "rx": 280,
+            "ry": 220,
+            "strength": 0.9,
+            "speed": 1.5
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 430,
+            "rx": 900,
+            "ry": 100,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "leaves",
+            "x": 800,
+            "y": 60,
+            "width": 1400,
+            "size": 1.2
+          },
+          {
+            "kind": "splash",
+            "x": 800,
+            "y": 620,
+            "width": 900,
+            "size": 0.7
+          }
+        ]
       },
       {
         "id": "burned-wagons",
@@ -60,7 +231,91 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 740,
+            "y": 470,
+            "rx": 110,
+            "ry": 60,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 400,
+            "y": 440,
+            "rx": 70,
+            "ry": 40,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1130,
+            "y": 440,
+            "rx": 80,
+            "ry": 40,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 250,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 800,
+            "y": 120,
+            "rx": 900,
+            "ry": 140,
+            "strength": 1.2,
+            "speed": 1.4
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 740,
+            "y": 500,
+            "width": 90,
+            "size": 0.8
+          },
+          {
+            "kind": "smoke",
+            "x": 740,
+            "y": 430,
+            "width": 100,
+            "size": 2
+          },
+          {
+            "kind": "smoke",
+            "x": 400,
+            "y": 420,
+            "width": 60,
+            "size": 1.5
+          },
+          {
+            "kind": "smoke",
+            "x": 1130,
+            "y": 420,
+            "width": 60,
+            "size": 1.5
+          },
+          {
+            "kind": "embers",
+            "x": 760,
+            "y": 470,
+            "width": 250,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "fort-at-night",
@@ -69,7 +324,91 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 260,
+            "rx": 620,
+            "ry": 90,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 330,
+            "y": 262,
+            "rx": 26,
+            "ry": 34,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 655,
+            "y": 262,
+            "rx": 26,
+            "ry": 34,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 212,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 600,
+            "rx": 900,
+            "ry": 90,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 330,
+            "y": 272,
+            "width": 10,
+            "size": 0.35
+          },
+          {
+            "kind": "fire",
+            "x": 655,
+            "y": 272,
+            "width": 10,
+            "size": 0.35
+          },
+          {
+            "kind": "fire",
+            "x": 950,
+            "y": 272,
+            "width": 10,
+            "size": 0.35
+          },
+          {
+            "kind": "fire",
+            "x": 1280,
+            "y": 272,
+            "width": 10,
+            "size": 0.35
+          },
+          {
+            "kind": "splash",
+            "x": 800,
+            "y": 600,
+            "width": 1000,
+            "size": 0.6
+          }
+        ]
       },
       {
         "id": "mask-in-the-ground",
@@ -78,7 +417,64 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 343,
+            "rx": 900,
+            "ry": 340,
+            "strength": 1.1,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 330,
+            "rx": 300,
+            "ry": 260,
+            "strength": 0.3,
+            "speed": 0.4
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 560,
+            "y": 130,
+            "width": 20,
+            "size": 0.8
+          },
+          {
+            "kind": "glint",
+            "x": 430,
+            "y": 220,
+            "width": 20,
+            "size": 0.8
+          },
+          {
+            "kind": "glint",
+            "x": 1210,
+            "y": 380,
+            "width": 20,
+            "size": 0.8
+          },
+          {
+            "kind": "glint",
+            "x": 1130,
+            "y": 190,
+            "width": 20,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 250,
+            "width": 700,
+            "size": 1
+          }
+        ]
       }
     ]
   },
@@ -95,17 +491,62 @@
       "camera": {
         "from": {
           "x": -0.08,
-          "y": 0.02,
+          "y": -0.385,
           "scale": 1.02
         },
         "x": 0.06,
-        "y": -0.08,
-        "scale": 1.14,
+        "y": -0.505,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "idle",
+          "x": -259.2,
+          "y": 337.0,
+          "scale": 0.77,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430
+        },
+        {
+          "rig": "gaul_warrior",
+          "clip": "march",
+          "x": 345.6,
+          "y": 342.4,
+          "scale": 0.782,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 464.4,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 7000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "march",
+          "x": 486.0,
+          "y": 347.8,
+          "scale": 0.782,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 464.4,
+            "dy": 0.0,
+            "delayMs": 500,
+            "durationMs": 7600,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -117,14 +558,51 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.18,
+        "bedIntensity": 0.2,
         "narration": {
           "asset": "narration_friends_at_dinner",
           "durationMs": 41400,
           "transcriptSha256": "6a6bc3fd56b05b55ec8d70c083711060a49144dfe336eb3ff1140b775b8acba2"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "fire"
+      },
+      "hotspots": [
+        {
+          "id": "cups",
+          "x": 700,
+          "y": 430,
+          "title": "A citizen and a knight",
+          "text": "Arminius had served with Rome’s army and had been given Roman citizenship and the rank of knight. He knew how a legion marched. That turned out to matter."
+        },
+        {
+          "id": "warning",
+          "x": 850,
+          "y": 420,
+          "title": "He was told",
+          "text": "Another German noble, Segestes, warned Varus more than once. Tacitus has him ask to be arrested along with Arminius, so that the truth could be sorted out later."
+        }
+      ],
+      "choice": {
+        "prompt": "A nobleman tells you that your dinner guests are planning to kill you. You are Varus. What do you do?",
+        "options": [
+          {
+            "label": "Arrest everyone, sort it out later",
+            "reply": "Segestes asked for exactly this, says Tacitus, and offered to be locked up too. Varus would have lost some friends. He kept them.",
+            "happened": false
+          },
+          {
+            "label": "Tell him off for being nervous",
+            "reply": "That is what he did. Dio says he scolded people for slandering his friends, and then marched where those friends told him to.",
+            "happened": true
+          },
+          {
+            "label": "Move quietly to a stronger fort",
+            "reply": "His army was scattered in small groups that the villages had asked for. He would have had to admit that something was wrong.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -139,12 +617,12 @@
       "camera": {
         "from": {
           "x": 0.08,
-          "y": 0.02,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": -0.06,
-        "y": -0.08,
-        "scale": 1.13,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
@@ -153,7 +631,7 @@
         {
           "rig": "roman_infantry",
           "clip": "march",
-          "x": 62,
+          "x": 150,
           "y": 176,
           "scale": 0.18,
           "depth": 0.72,
@@ -167,6 +645,217 @@
               190
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 310.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 14500,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 310.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 14500,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 310.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 14500,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 172.8,
+          "y": 337.0,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 310.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 14500,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 172.8,
+          "y": 337.0,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 310.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 14500,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 172.8,
+          "y": 337.0,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 310.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 14500,
+            "then": "idle"
           }
         }
       ],
@@ -192,8 +881,89 @@
           "transcriptSha256": "68fab6a991f7ff299caa7b3470473e224dc73052019aacd2d48ba3ed86b24fd6"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "props": [
+        {
+          "id": "wagon-far",
+          "asset": "germania/wagons-in-the-forest--wagon-far.webp",
+          "x": 944.5,
+          "y": 515.4,
+          "width": 185,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.95
+          ],
+          "enter": {
+            "dx": -170,
+            "durationMs": 14000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "bob",
+            "amount": 1.2,
+            "periodMs": 540,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "wagon",
+          "asset": "germania/wagons-in-the-forest--wagon.webp",
+          "x": 663.5,
+          "y": 601.4,
+          "width": 305,
+          "depth": 0.6,
+          "pivot": [
+            0.5,
+            0.95
+          ],
+          "enter": {
+            "dx": -330,
+            "durationMs": 14000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "rock",
+            "amount": 0.9,
+            "periodMs": 700,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "toy-horse",
+          "asset": "germania/wagons-in-the-forest--toy-horse.webp",
+          "x": 1024.5,
+          "y": 582.4,
+          "width": 57,
+          "depth": 0.6,
+          "pivot": [
+            0.5,
+            0.95
+          ]
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "horse",
+          "x": 1030,
+          "y": 575,
+          "title": "Not a peacetime march",
+          "text": "Dio is clear about the women, children and servants in the column. The toy is ours. Something like it was probably on one of those wagons.",
+          "prop": "toy-horse"
+        },
+        {
+          "id": "wagon",
+          "x": 650,
+          "y": 520,
+          "title": "A column many miles long",
+          "text": "Three legions with cavalry, helpers, families and wagons could stretch for 15 kilometres or more on a narrow road. The front could be attacked before the back had set off.",
+          "prop": "wagon"
+        }
+      ]
     },
     {
       "id": "rain",
@@ -207,18 +977,100 @@
       "camera": {
         "from": {
           "x": -0.08,
-          "y": 0.03,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": 0.08,
-        "y": -0.06,
-        "scale": 1.15,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
-      "fx": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -205.2,
+          "y": 234.4,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 4,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -410.4,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 8000,
+            "then": "brace"
+          }
+        },
+        {
+          "rig": "gaul_warrior",
+          "clip": "march",
+          "x": 356.4,
+          "y": 245.2,
+          "scale": 0.323,
+          "depth": 0.55,
+          "flip": true,
+          "phase": 860,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              240,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 8000,
+            "durationMs": 6000,
+            "then": "thrust"
+          }
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "march",
+          "x": -572.4,
+          "y": 331.6,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 1290,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 9000,
+            "durationMs": 6000,
+            "then": "thrust"
+          }
+        }
+      ],
+      "fx": [
+        "rain",
+        "flash"
+      ],
       "sources": [
         {
           "label": "Cassius Dio, Roman History 56.20 — the forest, the wagons and families, the storm and the first attack.",
@@ -229,15 +1081,71 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.5,
+        "bedIntensity": 0.42,
         "narration": {
           "asset": "narration_rain",
           "durationMs": 40775,
           "transcriptSha256": "8c909de17302558a7c76ad9ba0cbee2759407838151b200bceda3b1a0db99cf9"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "rain"
+      },
+      "props": [
+        {
+          "id": "tree-420",
+          "asset": "germania/storm-in-the-trees--tree-420.webp",
+          "x": 391.2,
+          "y": 523.7,
+          "width": 858,
+          "depth": 0.5,
+          "pivot": [
+            0.02,
+            0.86
+          ],
+          "enter": {
+            "rotation": -62,
+            "delayMs": 5200,
+            "durationMs": 1500,
+            "ease": "bounce.out"
+          }
+        },
+        {
+          "id": "tree-760",
+          "asset": "germania/storm-in-the-trees--tree-760.webp",
+          "x": 736.8,
+          "y": 583.6,
+          "width": 792,
+          "depth": 0.6,
+          "pivot": [
+            0.02,
+            0.2
+          ],
+          "enter": {
+            "rotation": -88,
+            "delayMs": 10500,
+            "durationMs": 1500,
+            "ease": "bounce.out"
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "trees",
+          "x": 900,
+          "y": 380,
+          "title": "The forest helps one side",
+          "text": "Dio says the wind broke off the treetops and dropped them on the column. The Germans knew the paths and wore less. The Romans had wagons.",
+          "prop": "tree-420"
+        },
+        {
+          "id": "shields",
+          "x": 930,
+          "y": 515,
+          "title": "Heavier every hour",
+          "text": "Roman shields were made of wood and covered in leather. Dio says they soaked up the rain until they could hardly be used."
+        }
+      ]
     },
     {
       "id": "the-fourth-day",
@@ -251,18 +1159,73 @@
       "camera": {
         "from": {
           "x": 0.08,
-          "y": 0.03,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": -0.06,
-        "y": -0.08,
-        "scale": 1.14,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
-      "fx": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 226.8,
+          "y": 320.8,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 6,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              230,
+              90
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -777.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 16000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -367.2,
+          "y": 331.6,
+          "scale": 0.385,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "count": 4,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -561.6,
+            "dy": 0.0,
+            "delayMs": 900,
+            "durationMs": 15000,
+            "then": "brace"
+          }
+        }
+      ],
+      "fx": [
+        "rain"
+      ],
       "sources": [
         {
           "label": "Cassius Dio, Roman History 56.21 — the burned wagons, the fourth day and the death of Varus.",
@@ -277,15 +1240,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.34,
+        "bedIntensity": 0.36,
         "narration": {
           "asset": "narration_the_fourth_day",
           "durationMs": 45700,
           "transcriptSha256": "82e6183cd40dca4bae68c58583c8e32b072db43d105d82c1e17f23ca67e0c6be"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "rain"
+      },
+      "hotspots": [
+        {
+          "id": "wagons",
+          "x": 740,
+          "y": 480,
+          "title": "Burn what you cannot carry",
+          "text": "They kept a certain order after this, Dio says, and even reached some open ground. Then the road went back into the woods."
+        },
+        {
+          "id": "fourth",
+          "x": 1130,
+          "y": 560,
+          "title": "Varus",
+          "text": "He was already wounded and afraid of being captured. His father had killed himself after a lost battle as well. Dio calls it a terrible act, and one that could not be avoided."
+        }
+      ]
     },
     {
       "id": "the-trumpet-trick",
@@ -299,18 +1279,89 @@
       "camera": {
         "from": {
           "x": -0.06,
-          "y": 0.03,
-          "scale": 1.03
+          "y": -0.297,
+          "scale": 1.02
         },
         "x": 0.06,
-        "y": -0.1,
-        "scale": 1.14,
+        "y": -0.417,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
-      "fx": [],
+      "actors": [
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -475.2,
+          "y": 261.4,
+          "scale": 0.278,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 356.4,
+            "dy": -102.6,
+            "delayMs": 0,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -388.8,
+          "y": 278.6,
+          "scale": 0.278,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 356.4,
+            "dy": -102.6,
+            "delayMs": 900,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -302.4,
+          "y": 261.4,
+          "scale": 0.278,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 356.4,
+            "dy": -102.6,
+            "delayMs": 1800,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -216.0,
+          "y": 278.6,
+          "scale": 0.278,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1720,
+          "travel": {
+            "dx": 356.4,
+            "dy": -102.6,
+            "delayMs": 2700,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        }
+      ],
+      "fx": [
+        "rain"
+      ],
       "sources": [
         {
           "label": "Cassius Dio, Roman History 56.22 — the fort that held out and the trumpeters.",
@@ -321,15 +1372,52 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.36,
+        "bedIntensity": 0.4,
         "narration": {
           "asset": "narration_the_trumpet_trick",
           "durationMs": 41125,
           "transcriptSha256": "1c2277c918dab5e04c501dd2338eef73b5ccb1f61c37b3b10679065f5e6430fa"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "rain"
+      },
+      "props": [
+        {
+          "id": "horn",
+          "asset": "germania/fort-at-night--horn.webp",
+          "x": 800.5,
+          "y": 568.2,
+          "width": 353,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.8
+          ],
+          "idle": {
+            "kind": "sway",
+            "amount": 1.2,
+            "periodMs": 2600
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "horn",
+          "x": 820,
+          "y": 520,
+          "title": "The right tune",
+          "text": "The trumpeters played the call for a quick march. From inside the storm it sounded like a relief force on its way. It was a few men with good lungs.",
+          "prop": "horn"
+        },
+        {
+          "id": "fort",
+          "x": 800,
+          "y": 370,
+          "title": "Almost out",
+          "text": "Dio says the children cried from cold and fear and gave them away at the third guard post. Many were caught. Those who got through met soldiers coming to help."
+        }
+      ]
     },
     {
       "id": "what-stayed-in-the-ground",
@@ -380,8 +1468,48 @@
           "transcriptSha256": "06383b810bda9e54dcdcc8611c0cb55f1402acd76714ecfab4426361e65d5b1c"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "props": [
+        {
+          "id": "mask",
+          "asset": "germania/mask-in-the-ground--mask.webp",
+          "x": 822.5,
+          "y": 343.0,
+          "width": 575,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": 26,
+            "scale": 0.9,
+            "alpha": 0,
+            "delayMs": 1200,
+            "durationMs": 5200,
+            "ease": "power1.out"
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "mask",
+          "x": 800,
+          "y": 300,
+          "title": "A face from Kalkriese",
+          "text": "The real mask is iron and was once covered in silver sheet, which somebody cut off and took. It belonged to a cavalry helmet. Ours is drawn, not copied.",
+          "prop": "mask"
+        },
+        {
+          "id": "coin",
+          "x": 1130,
+          "y": 190,
+          "title": "Three letters",
+          "text": "Some coins at Kalkriese carry a stamp reading VAR, for Varus. He gave such coins to his soldiers. The other coins from the site fit a date close to the battle."
+        }
+      ]
     }
   ]
 }

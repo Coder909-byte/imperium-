@@ -23,7 +23,10 @@
       "narration_suspicious_fish": "africa_prov/audio/narration-suspicious-fish.mp3",
       "narration_the_skeleton": "africa_prov/audio/narration-the-skeleton.mp3",
       "narration_one_line_of_a_letter": "africa_prov/audio/narration-one-line-of-a-letter.mp3",
-      "narration_follow_the_money": "africa_prov/audio/narration-follow-the-money.mp3"
+      "narration_follow_the_money": "africa_prov/audio/narration-follow-the-money.mp3",
+      "sea": "shared/audio/sea.mp3",
+      "crowd": "shared/audio/crowd.mp3",
+      "night": "shared/audio/night.mp3"
     },
     "planes": [
       {
@@ -33,7 +36,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 1330,
+            "y": 355,
+            "rx": 310,
+            "ry": 66,
+            "strength": 1.1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 790,
+            "y": 275,
+            "rx": 240,
+            "ry": 30,
+            "strength": 1.1,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 1200,
+            "y": 370,
+            "width": 350,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 900,
+            "y": 140,
+            "width": 300,
+            "size": 1
+          },
+          {
+            "kind": "leaves",
+            "x": 790,
+            "y": 290,
+            "width": 200,
+            "size": 0.5
+          }
+        ]
       },
       {
         "id": "the-court",
@@ -42,7 +97,68 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 310,
+            "rx": 320,
+            "ry": 170,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 640,
+            "y": 304,
+            "rx": 20,
+            "ry": 28,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 962,
+            "y": 304,
+            "rx": 20,
+            "ry": 28,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 350,
+            "rx": 900,
+            "ry": 330,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 640,
+            "y": 312,
+            "width": 7,
+            "size": 0.3
+          },
+          {
+            "kind": "fire",
+            "x": 962,
+            "y": 312,
+            "width": 7,
+            "size": 0.3
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 250,
+            "width": 600,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "fish-on-the-table",
@@ -51,7 +167,43 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 790,
+            "y": 300,
+            "rx": 420,
+            "ry": 230,
+            "strength": 0.5,
+            "speed": 0.5
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 343,
+            "rx": 900,
+            "ry": 340,
+            "strength": 0.35,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 1000,
+            "y": 460,
+            "width": 90,
+            "size": 0.7
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 250,
+            "width": 600,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "ebony-mercury",
@@ -60,7 +212,52 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 720,
+            "y": 330,
+            "rx": 420,
+            "ry": 320,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 655,
+            "y": 352,
+            "rx": 22,
+            "ry": 34,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 900,
+            "y": 250,
+            "rx": 800,
+            "ry": 250,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 655,
+            "y": 362,
+            "width": 8,
+            "size": 0.3
+          },
+          {
+            "kind": "motes",
+            "x": 780,
+            "y": 220,
+            "width": 400,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "half-a-letter",
@@ -69,7 +266,36 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 330,
+            "rx": 520,
+            "ry": 280,
+            "strength": 0.7,
+            "speed": 0.5
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 343,
+            "rx": 900,
+            "ry": 340,
+            "strength": 0.25,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 250,
+            "width": 600,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "the-sealed-will",
@@ -78,7 +304,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 1220,
+            "y": 350,
+            "rx": 300,
+            "ry": 220,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1212,
+            "y": 340,
+            "rx": 24,
+            "ry": 36,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 750,
+            "y": 343,
+            "rx": 850,
+            "ry": 340,
+            "strength": 0.3,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 1212,
+            "y": 352,
+            "width": 8,
+            "size": 0.3
+          },
+          {
+            "kind": "glint",
+            "x": 800,
+            "y": 300,
+            "width": 40,
+            "size": 0.7
+          },
+          {
+            "kind": "motes",
+            "x": 900,
+            "y": 250,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 1212,
+            "y": 310,
+            "width": 8,
+            "size": 0.5
+          }
+        ]
       }
     ]
   },
@@ -95,17 +380,52 @@
       "camera": {
         "from": {
           "x": -0.16,
-          "y": 0.04,
+          "y": -0.177,
           "scale": 1.02
         },
         "x": 0.06,
-        "y": -0.06,
-        "scale": 1.12,
+        "y": -0.297,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -172.8,
+          "y": 259.2,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 10000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -21.6,
+          "y": 253.8,
+          "scale": 0.467,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 518.4,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 9000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -121,15 +441,104 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.16,
+        "bedIntensity": 0.3,
         "narration": {
           "asset": "narration_the_lodger",
           "durationMs": 41300,
           "transcriptSha256": "5e95de98400e6558313285771e4c60a852a0ba7a836e25892db6d6850481ede9"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "sea"
+      },
+      "props": [
+        {
+          "id": "boat-1010",
+          "asset": "africa_prov/house-by-the-sea--boat-1010.webp",
+          "x": 1005.0,
+          "y": 363.1,
+          "width": 75,
+          "depth": 0.4,
+          "pivot": [
+            0.4,
+            0.95
+          ],
+          "enter": {
+            "dx": 230,
+            "durationMs": 20000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "rock",
+            "amount": 2.4,
+            "periodMs": 3300,
+            "phaseMs": 0
+          }
+        },
+        {
+          "id": "boat-1190",
+          "asset": "africa_prov/house-by-the-sea--boat-1190.webp",
+          "x": 1185.0,
+          "y": 363.2,
+          "width": 75,
+          "depth": 0.4,
+          "pivot": [
+            0.4,
+            0.95
+          ],
+          "enter": {
+            "dx": 290,
+            "durationMs": 24000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "rock",
+            "amount": 2.4,
+            "periodMs": 3800,
+            "phaseMs": 700
+          }
+        },
+        {
+          "id": "boat-1330",
+          "asset": "africa_prov/house-by-the-sea--boat-1330.webp",
+          "x": 1325.0,
+          "y": 363.0,
+          "width": 75,
+          "depth": 0.4,
+          "pivot": [
+            0.4,
+            0.95
+          ],
+          "enter": {
+            "dx": 350,
+            "durationMs": 28000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "rock",
+            "amount": 2.4,
+            "periodMs": 4300,
+            "phaseMs": 1400
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "house",
+          "x": 400,
+          "y": 420,
+          "title": "Fourteen years a widow",
+          "text": "Pudentilla had turned down other offers. Her first husband’s father wanted her to marry another of his sons, so that her money would stay in his family."
+        },
+        {
+          "id": "boats",
+          "x": 1190,
+          "y": 330,
+          "title": "Only passing through",
+          "text": "Apuleius was on his way to Alexandria when he fell ill at Oea. If he had been healthier, or the road shorter, we would not have the only courtroom speech in Latin that survives from the Roman Empire of his day.",
+          "prop": "boat-1190"
+        }
+      ]
     },
     {
       "id": "charged-with-toothpaste",
@@ -143,17 +552,69 @@
       "camera": {
         "from": {
           "x": -0.1,
-          "y": 0.04,
+          "y": -0.385,
           "scale": 1.02
         },
         "x": 0.08,
-        "y": -0.06,
-        "scale": 1.14,
+        "y": -0.505,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -302.4,
+          "y": 326.2,
+          "scale": 0.621,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 7000,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 334.8,
+          "y": 331.6,
+          "scale": 0.621,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 464.4,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 7000,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 475.2,
+          "y": 337.0,
+          "scale": 0.621,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 464.4,
+            "dy": 0.0,
+            "delayMs": 900,
+            "durationMs": 7600,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -169,15 +630,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.24,
+        "bedIntensity": 0.26,
         "narration": {
           "asset": "narration_charged_with_toothpaste",
           "durationMs": 46925,
           "transcriptSha256": "0d865da616e132d2cef5176e707abe97497c6f0dc8666c78dd914e7225b2fec5"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "chair",
+          "x": 800,
+          "y": 340,
+          "title": "The governor listens",
+          "text": "He is usually taken to be the Maximus whom the emperor Marcus Aurelius thanks in his Meditations. Apuleius keeps telling the court how clever the governor is."
+        },
+        {
+          "id": "charge",
+          "x": 1000,
+          "y": 520,
+          "title": "Tooth powder in evidence",
+          "text": "The powder came with a short poem that Apuleius reads out again in court. He says his accusers would be better for trying some."
+        }
+      ]
     },
     {
       "id": "suspicious-fish",
@@ -213,14 +691,71 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.2,
+        "bedIntensity": 0.14,
         "narration": {
           "asset": "narration_suspicious_fish",
           "durationMs": 36875,
           "transcriptSha256": "fd2ad8140fe864e68f8c951189c60f662b618b446ab91d7a74340d1c87eed126"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "sea"
+      },
+      "props": [
+        {
+          "id": "fish",
+          "asset": "africa_prov/fish-on-the-table--fish.webp",
+          "x": 780.5,
+          "y": 330.5,
+          "width": 509,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "idle": {
+            "kind": "rock",
+            "amount": 0.5,
+            "periodMs": 4200
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "fish",
+          "x": 780,
+          "y": 300,
+          "title": "Twelve little bones",
+          "text": "Apuleius told the court exactly what he had seen inside one: twelve small bones like a pig’s knuckles, joined in a row in the belly. Not many defendants use the time for zoology.",
+          "prop": "fish"
+        },
+        {
+          "id": "shells",
+          "x": 1190,
+          "y": 560,
+          "title": "By that logic",
+          "text": "He offers the court a list of other suspicious things found on beaches: shells, seaweed, pebbles, crabs’ claws. If a fish can be a spell, he says, so can a pebble."
+        }
+      ],
+      "choice": {
+        "prompt": "They say you buy fish to make love potions. You are Apuleius. How do you answer?",
+        "options": [
+          {
+            "label": "Deny buying any fish",
+            "reply": "The fishermen could simply be called. He would have been caught in a small lie while on trial for a large crime.",
+            "happened": false
+          },
+          {
+            "label": "Say it was science",
+            "reply": "That is what he did. He had cut them up in front of witnesses, he said, and written about it in Greek and Latin. He offered to have a page read out.",
+            "happened": true
+          },
+          {
+            "label": "Say they were for dinner",
+            "reply": "It might have been believed. But then he could not have spent several pages of his speech comparing himself with Aristotle.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -235,17 +770,45 @@
       "camera": {
         "from": {
           "x": -0.08,
-          "y": 0.03,
-          "scale": 1.03
+          "y": 0.086,
+          "scale": 1.02
         },
         "x": 0.06,
-        "y": -0.04,
-        "scale": 1.17,
+        "y": -0.034,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_hood",
+          "clip": "idle",
+          "x": 356.4,
+          "y": 347.8,
+          "scale": 0.819,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -410.4,
+          "y": 353.2,
+          "scale": 0.832,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -464.4,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 7000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -257,15 +820,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.22,
+        "bedIntensity": 0.16,
         "narration": {
           "asset": "narration_the_skeleton",
           "durationMs": 44175,
           "transcriptSha256": "d4a9c0843ea83efe7782aab46a5c186cf919c9692d87c511f18d59e0c46399e3"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "mercury",
+          "x": 810,
+          "y": 280,
+          "title": "Where is the skeleton?",
+          "text": "The accusers called it a horrible corpse of a thing. Apuleius had the figure passed up to the governor, and asked if anything so well fed could be called a skeleton."
+        },
+        {
+          "id": "cloth",
+          "x": 620,
+          "y": 540,
+          "title": "The handkerchief",
+          "text": "He said the cloth held tokens from religious rites he had joined, and that no danger would make him tell outsiders about them. It is the one question in the speech he will not answer."
+        }
+      ]
     },
     {
       "id": "one-line-of-a-letter",
@@ -301,15 +881,70 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.28,
+        "bedIntensity": 0.12,
         "narration": {
           "asset": "narration_one_line_of_a_letter",
           "durationMs": 43175,
           "transcriptSha256": "bb7122c99ea7aa4ce8fde5e4f9296d0d3c2a93cb1efb69173706f4372551e32d"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "props": [
+        {
+          "id": "cloth-top",
+          "asset": "africa_prov/half-a-letter--cloth-top.webp",
+          "x": 806.5,
+          "y": 19.5,
+          "width": 881,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": 150,
+            "delayMs": 15000,
+            "durationMs": 2600,
+            "ease": "power2.inOut"
+          }
+        },
+        {
+          "id": "cloth-bottom",
+          "asset": "africa_prov/half-a-letter--cloth-bottom.webp",
+          "x": 806.5,
+          "y": 623.5,
+          "width": 931,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -170,
+            "delayMs": 15000,
+            "durationMs": 2600,
+            "ease": "power2.inOut"
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "line",
+          "x": 720,
+          "y": 290,
+          "title": "“Apuleius is a magician”",
+          "text": "The words really were in the letter. She was repeating what other people had started to say, in order to complain about it. Quoting her without the rest turned it round."
+        },
+        {
+          "id": "pen",
+          "x": 1265,
+          "y": 320,
+          "title": "Why copies matter",
+          "text": "Apuleius had arranged for the letter to be copied in front of witnesses, and the copy was checked. He could then have the whole of it read, and not the piece that was being passed around."
+        }
+      ]
     },
     {
       "id": "follow-the-money",
@@ -349,15 +984,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.16,
+        "bedIntensity": 0.14,
         "narration": {
           "asset": "narration_follow_the_money",
           "durationMs": 45050,
           "transcriptSha256": "ee3cb5a7d8c45408d7f48242ebc4c762c69d919f9a58130d897f91103d50a64a"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "seals",
+          "x": 800,
+          "y": 310,
+          "title": "Seven seals",
+          "text": "A Roman will was closed with string and the seals of its witnesses, usually seven. Apuleius points out that the seals are unbroken before he asks for it to be opened."
+        },
+        {
+          "id": "heir",
+          "x": 950,
+          "y": 260,
+          "title": "The heir was the accuser",
+          "text": "He says he had begged Pudentilla to leave her money to her son, although the son had insulted them both. Then he tells Pudens to go ahead and read it."
+        }
+      ]
     }
   ]
 }

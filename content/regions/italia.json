@@ -23,7 +23,8 @@
       "narration_across_the_boundary": "italia/audio/narration-across-the-boundary.mp3",
       "narration_ariminum": "italia/audio/narration-ariminum.mp3",
       "narration_terms_and_marching_orders": "italia/audio/narration-terms-and-marching-orders.mp3",
-      "narration_rome_empties": "italia/audio/narration-rome-empties.mp3"
+      "narration_rome_empties": "italia/audio/narration-rome-empties.mp3",
+      "river": "shared/audio/river.mp3"
     },
     "planes": [
       {
@@ -32,7 +33,68 @@
         "essential": true,
         "depth": 0.12,
         "tint": "#ffffff",
-        "role": "atmosphere"
+        "role": "atmosphere",
+        "motions": [
+          {
+            "kind": "water",
+            "x": 1050,
+            "y": 470,
+            "rx": 560,
+            "ry": 130,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 720,
+            "y": 60,
+            "rx": 430,
+            "ry": 190,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 150,
+            "y": 250,
+            "rx": 220,
+            "ry": 230,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1300,
+            "y": 240,
+            "rx": 320,
+            "ry": 140,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 1000,
+            "y": 440,
+            "width": 400,
+            "size": 1
+          },
+          {
+            "kind": "splash",
+            "x": 1240,
+            "y": 535,
+            "width": 120,
+            "size": 0.7
+          },
+          {
+            "kind": "birds",
+            "x": 750,
+            "y": 140,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "river-foreground",
@@ -49,7 +111,75 @@
         "depth": 0.15,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 560,
+            "y": 40,
+            "rx": 620,
+            "ry": 150,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "water",
+            "x": 200,
+            "y": 385,
+            "rx": 220,
+            "ry": 34,
+            "strength": 1.1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1530,
+            "y": 120,
+            "rx": 100,
+            "ry": 180,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 250,
+            "y": 540,
+            "rx": 260,
+            "ry": 110,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 1415,
+            "y": 70,
+            "width": 14,
+            "size": 1.1
+          },
+          {
+            "kind": "glint",
+            "x": 200,
+            "y": 385,
+            "width": 150,
+            "size": 0.7
+          },
+          {
+            "kind": "birds",
+            "x": 700,
+            "y": 130,
+            "width": 300,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 520,
+            "width": 500,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "courtyard",
@@ -58,7 +188,86 @@
         "depth": 0.16,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 940,
+            "y": 30,
+            "rx": 330,
+            "ry": 110,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 640,
+            "y": 360,
+            "rx": 90,
+            "ry": 180,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1330,
+            "y": 380,
+            "rx": 90,
+            "ry": 120,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 40,
+            "y": 400,
+            "rx": 90,
+            "ry": 180,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1450,
+            "y": 250,
+            "rx": 70,
+            "ry": 230,
+            "strength": 0.7,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 800,
+            "ry": 110,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 420,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "leaves",
+            "x": 1000,
+            "y": 200,
+            "width": 500,
+            "size": 0.5
+          },
+          {
+            "kind": "birds",
+            "x": 900,
+            "y": 90,
+            "width": 200,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "political-hall",
@@ -67,7 +276,36 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 980,
+            "y": 330,
+            "rx": 260,
+            "ry": 190,
+            "strength": 0.35,
+            "speed": 0.4
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 300,
+            "rx": 900,
+            "ry": 300,
+            "strength": 0.4,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 960,
+            "y": 300,
+            "width": 260,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "mustering-ground",
@@ -76,7 +314,68 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 250,
+            "y": 220,
+            "rx": 240,
+            "ry": 130,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 800,
+            "y": 610,
+            "rx": 860,
+            "ry": 90,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1540,
+            "y": 210,
+            "rx": 90,
+            "ry": 130,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "birds",
+            "x": 800,
+            "y": 130,
+            "width": 400,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 480,
+            "width": 700,
+            "size": 1
+          },
+          {
+            "kind": "leaves",
+            "x": 250,
+            "y": 200,
+            "width": 200,
+            "size": 0.5
+          }
+        ]
       },
       {
         "id": "rome-departure",
@@ -86,7 +385,77 @@
         "tint": "#ffffff",
         "role": "structure",
         "draft": true,
-        "offsetY": -35
+        "offsetY": -35,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 890,
+            "y": 60,
+            "rx": 290,
+            "ry": 130,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1230,
+            "y": 280,
+            "rx": 120,
+            "ry": 170,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 600,
+            "y": 280,
+            "rx": 60,
+            "ry": 160,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 30,
+            "y": 380,
+            "rx": 70,
+            "ry": 160,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 800,
+            "ry": 110,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "birds",
+            "x": 800,
+            "y": 130,
+            "width": 400,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 820,
+            "y": 480,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "leaves",
+            "x": 900,
+            "y": 180,
+            "width": 600,
+            "size": 0.6
+          }
+        ]
       }
     ]
   },
@@ -147,7 +516,23 @@
         },
         "cue": "cloth_movement",
         "cueVolume": 0.2
-      }
+      },
+      "hotspots": [
+        {
+          "id": "letter",
+          "x": 130,
+          "y": 385,
+          "title": "Read aloud, with difficulty",
+          "text": "Caesar says the consuls did not want his letter read to the Senate at all. The tribunes insisted. The consuls then refused to let anyone debate what it said."
+        },
+        {
+          "id": "door",
+          "x": 500,
+          "y": 390,
+          "title": "The tribunes leave",
+          "text": "Tribunes were protected by law and could veto the Senate. Antony and Cassius left in fear for their safety. That gave Caesar something better than an excuse."
+        }
+      ]
     },
     {
       "id": "the-army-he-keeps",
@@ -222,7 +607,23 @@
         },
         "cue": "cloth_movement",
         "cueVolume": 0.2
-      }
+      },
+      "hotspots": [
+        {
+          "id": "legion",
+          "x": 650,
+          "y": 440,
+          "title": "One legion",
+          "text": "At full strength a legion was about 5,000 men, and few were at full strength. Caesar had others, but they were still beyond the Alps. He moved without them."
+        },
+        {
+          "id": "speech",
+          "x": 990,
+          "y": 470,
+          "title": "His own account",
+          "text": "We know this speech from Caesar, who gave it and then wrote it down. He has the soldiers shout their answer. It is a very tidy crowd."
+        }
+      ]
     },
     {
       "id": "across-the-boundary",
@@ -263,6 +664,12 @@
               65
             ],
             "jitter": 0.08
+          },
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 14000
           }
         },
         {
@@ -293,12 +700,49 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.42,
+        "bedIntensity": 0.34,
         "narration": {
           "asset": "narration_across_the_boundary",
           "durationMs": 37750,
           "transcriptSha256": "209ea530c5571095f0dd8824dc65f0e52738fe2f790645ab35dbd2f96719456a"
+        },
+        "bed": "river"
+      },
+      "hotspots": [
+        {
+          "id": "river",
+          "x": 980,
+          "y": 450,
+          "title": "Which river?",
+          "text": "Nobody is sure. Several small rivers near Rimini have been suggested. In 1932 Mussolini’s government renamed one of them Rubicone, which settled the map and not the question."
+        },
+        {
+          "id": "die",
+          "x": 700,
+          "y": 540,
+          "title": "The famous line",
+          "text": "Suetonius has him say it in Latin: the die is cast. Plutarch has him quote a Greek play: let the die be thrown. Caesar does not mention saying anything."
         }
+      ],
+      "choice": {
+        "prompt": "Your enemies want your army disbanded and your command ended. The river is in front of you. You are Caesar. What do you do?",
+        "options": [
+          {
+            "label": "Give up the army and go home",
+            "reply": "He said he feared being put on trial as soon as he was a private citizen. Some of his opponents had promised exactly that.",
+            "happened": false
+          },
+          {
+            "label": "Cross with one legion",
+            "reply": "That is what he did, in January 49 BC, in the middle of winter and before anyone expected it. The civil war that followed lasted about four years.",
+            "happened": true
+          },
+          {
+            "label": "Wait for the other legions",
+            "reply": "They were on their way from Gaul. Waiting would have been safer. It would also have given Pompey the time to raise an army in Italy.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -339,6 +783,13 @@
               130
             ],
             "jitter": 0.08
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 64.8,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
           }
         },
         {
@@ -374,7 +825,23 @@
         },
         "cue": "cloth_movement",
         "cueVolume": 0.2
-      }
+      },
+      "hotspots": [
+        {
+          "id": "gate",
+          "x": 1190,
+          "y": 370,
+          "title": "Before breakfast",
+          "text": "In Plutarch, a few picked men with swords went ahead to take the town without noise. Caesar dined with guests that evening, then slipped out and followed."
+        },
+        {
+          "id": "town",
+          "x": 760,
+          "y": 370,
+          "title": "Why this town",
+          "text": "Two great Roman roads met at Ariminum: one led to Rome, the other north-west across the plain. Whoever held it could choose where to go next."
+        }
+      ]
     },
     {
       "id": "terms-and-marching-orders",
@@ -440,7 +907,23 @@
         },
         "cue": "cloth_movement",
         "cueVolume": 0.2
-      }
+      },
+      "hotspots": [
+        {
+          "id": "scroll",
+          "x": 110,
+          "y": 455,
+          "title": "Post from Cicero",
+          "text": "Cicero wrote to Atticus almost every day in these weeks. The letters were private, so they show him worried, annoyed and wrong. That makes them unusually useful."
+        },
+        {
+          "id": "courtyard",
+          "x": 900,
+          "y": 520,
+          "title": "Peace talks, with marching",
+          "text": "Caesar offered to give up his command if Pompey gave up his. While the messengers travelled, his men were taking more towns."
+        }
+      ]
     },
     {
       "id": "rome-empties",
@@ -492,7 +975,23 @@
         },
         "cue": "cloth_movement",
         "cueVolume": 0.2
-      }
+      },
+      "hotspots": [
+        {
+          "id": "leaving",
+          "x": 850,
+          "y": 480,
+          "title": "They left the money",
+          "text": "The consuls went so quickly that the reserve treasury was left locked in the temple of Saturn. When Caesar reached Rome he took it, over a tribune’s objection."
+        },
+        {
+          "id": "wall",
+          "x": 900,
+          "y": 270,
+          "title": "Not a siege",
+          "text": "Nobody attacked Rome. Its leaders judged that it could not be held and went south, and then across the sea to Greece. The war was fought almost everywhere else."
+        }
+      ]
     }
   ]
 }
