@@ -3725,5 +3725,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Aegyptus only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4653338751354619. SHA-256 8da502c05cb0876c0fd4b07afed1b92b60ee5fa441525309eb06af075a0c32a6. Sentence/token and output provenance: docs/reviews/aegyptus-narration-generation.json and aegyptus-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-a-message-on-a-mushroom.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Rome has been paying the Dacians every year, and the emperor Trajan does not like the bill. He marches north of the Danube against their king, Decebalus. Near a place called Tapae, Dio says, someone brings him a very large mushroom. There is writing on it, in Latin letters. The Buri and other allies advise him to turn back and keep the peace. It may be the strangest diplomatic note in Roman history. Trajan reads it and keeps going.",
+      "transcriptSha256": "0eab98171a6049ecc56c12ceb5896b104b36ca9ff403f3a359b178aef411fd12",
+      "durationMs": 36475
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.454198182984882. SHA-256 ccb94a7dae4f846bd06166321f807e2ec5edb51231379cd65b88e1da87d9f65b. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-the-emperors-clothes.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The two armies meet near Tapae. Trajan's side kills many of the enemy, and a great many of his own men are carried back wounded. The bandages run out. Dio says the emperor does not spare his own clothing. He has it cut into strips. For the soldiers who died he orders an altar, and funeral rites every year. Dio admired Trajan, and this is the kind of story told about emperors people admire. It may still be true. Somebody had to find the cloth.",
+      "transcriptSha256": "8585b25f0ce345d9dfa59ddbba98b6bca35cac8ac95ede8e25e404a5dbf9323b",
+      "durationMs": 40400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4678361038925771. SHA-256 58869a00d0d9c0f58ace62a8fd422d63d120b4bbe0588987392c9c3c13993740. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-the-king-on-the-ground.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Trajan takes one fortified mountain after another. In them he finds weapons, siege engines and a Roman standard lost in an earlier defeat. His officer Maximus captures the king's sister. Decebalus comes to Trajan, drops to the ground and throws his weapons away. He must give up his arms, his engines and the men who build them, hand back deserters and pull down his forts. The senate gives him peace. Dio says he agreed only to catch his breath.",
+      "transcriptSha256": "706b8b8de00094b409ff27917b98cfe949ed55b3274fd3af32d27eb09d7fcef3",
+      "durationMs": 38075
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.451369390771884. SHA-256 458b2283bf49236c8a453d212ab5a37776f5b7974dce34f1ba2951f27c56736a. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-the-guest-who-would-not-talk.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Decebalus collects weapons again, takes in deserters and rebuilds his forts. Rome declares war. He sends deserters to kill Trajan, and one is caught and talks. Then he invites a Roman commander, Longinus, to a meeting and seizes him. Longinus tells him nothing. The king offers to trade him for land and money. Longinus gets poison through his freedman, sends the freedman safely to Trajan with a letter, and drinks it that night. There is nobody left to trade.",
+      "transcriptSha256": "81f45354eed8921bf3d1cff0c3ef75c2a1cb04c2df5c543d05c22151aa6a9950",
+      "durationMs": 39625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4484967820517134. SHA-256 f7a6ba960c30a4ddce1c6f3fc9af26c2df8482a43d2535b654b1eab2d85ef60a. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-twenty-piers.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Trajan wants an army that can cross the Danube in any season. So he has the river bridged. Dio counts twenty stone piers, each 150 feet high and 60 wide, standing 170 feet apart in fast, deep water. He says he cannot admire it enough. By his own day only the piers are left. Hadrian, the next emperor, feared that enemies could use it to cross the other way, and he took off the top. A bridge does not care who is walking on it.",
+      "transcriptSha256": "552308c89215297cf56d51f3eaa7772fb9337494733efe65b1304ccc48aff71e",
+      "durationMs": 38950
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4368526131081938. SHA-256 99d29cf9024b041facd01c5cd23ffd0f35e40c262629c062e142fd7209c1b3cf. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/dacia/audio/narration-gold-under-the-river.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Trajan takes the king's capital. Decebalus kills himself before he can be caught, and his head goes to Rome. A cavalryman named Maximus has it carved on his gravestone that he captured the king. Dio adds a last secret. Decebalus had turned a river aside, buried his gold in its bed and let the water back. Then he killed the prisoners who dug. A companion, Bicilis, gave the place away. Historians doubt it. The games in Rome last 123 days, and Dacia becomes a province.",
+      "transcriptSha256": "1d1d2c4235dd7b0ae3c80030a5cfbb753f5e49a3ee115de06f8826435492a37a",
+      "durationMs": 43450
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Dacia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4605866335733724. SHA-256 17e1656ff893141b5fcab33bb837843102ad0c6ced08157696978577a14fd9ba. Sentence/token and output provenance: docs/reviews/dacia-narration-generation.json and dacia-narration-encoding.json. Nobody has listened to it yet."
   }
 ]

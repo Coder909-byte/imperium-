@@ -1,0 +1,62 @@
+{
+  "soundfile": "0.13.1",
+  "libsndfile": "1.2.2",
+  "codec": "MP3 VBR mono 24000Hz",
+  "compressionLevel": 0.5,
+  "recordings": [
+    {
+      "id": "a-message-on-a-mushroom",
+      "bytes": 186576,
+      "sha256": "ccb94a7dae4f846bd06166321f807e2ec5edb51231379cd65b88e1da87d9f65b",
+      "durationMs": 36475,
+      "gain": 1.454198182984882,
+      "sourcePeak": 0.5577392578125,
+      "sourceRms": 0.08251970151254653
+    },
+    {
+      "id": "the-emperors-clothes",
+      "bytes": 203328,
+      "sha256": "58869a00d0d9c0f58ace62a8fd422d63d120b4bbe0588987392c9c3c13993740",
+      "durationMs": 40400,
+      "gain": 1.4678361038925771,
+      "sourcePeak": 0.560638427734375,
+      "sourceRms": 0.08175299659258288
+    },
+    {
+      "id": "the-king-on-the-ground",
+      "bytes": 197520,
+      "sha256": "458b2283bf49236c8a453d212ab5a37776f5b7974dce34f1ba2951f27c56736a",
+      "durationMs": 38075,
+      "gain": 1.451369390771884,
+      "sourcePeak": 0.604888916015625,
+      "sourceRms": 0.0826805365766879
+    },
+    {
+      "id": "the-guest-who-would-not-talk",
+      "bytes": 202152,
+      "sha256": "f7a6ba960c30a4ddce1c6f3fc9af26c2df8482a43d2535b654b1eab2d85ef60a",
+      "durationMs": 39625,
+      "gain": 1.4484967820517134,
+      "sourcePeak": 0.595794677734375,
+      "sourceRms": 0.0828445057572215
+    },
+    {
+      "id": "twenty-piers",
+      "bytes": 203256,
+      "sha256": "99d29cf9024b041facd01c5cd23ffd0f35e40c262629c062e142fd7209c1b3cf",
+      "durationMs": 38950,
+      "gain": 1.4368526131081938,
+      "sourcePeak": 0.58868408203125,
+      "sourceRms": 0.08351587275219306
+    },
+    {
+      "id": "gold-under-the-river",
+      "bytes": 222048,
+      "sha256": "17e1656ff893141b5fcab33bb837843102ad0c6ced08157696978577a14fd9ba",
+      "durationMs": 43450,
+      "gain": 1.4605866335733724,
+      "sourcePeak": 0.58978271484375,
+      "sourceRms": 0.08215876911485635
+    }
+  ]
+}

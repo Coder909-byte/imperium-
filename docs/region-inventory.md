@@ -15,7 +15,7 @@ Era columns describe whether the province can be selected on that historical map
 | corsica | Corsica / Corsica | — | yes | yes | — | `/scene/corsica` | Unauthored; Coming soon |
 | creta | Creta / Creta et Cyrenaica | — | — | yes | yes | `/scene/creta` | Unauthored; Coming soon |
 | cyprus | Cyprus / Cyprus | — | — | yes | yes | `/scene/cyprus` | Unauthored; Coming soon |
-| dacia | Dacia / Dacia Traiana | — | — | yes | — | `/scene/dacia` | Six-beat AD 101–106 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| dacia | Dacia / Dacia Traiana | — | — | yes | — | `/scene/dacia` | Six-beat AD 101–106 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | dalmatia | Dalmatia / Illyricum | — | — | yes | — | `/scene/dalmatia` | Unauthored; Coming soon |
 | gallia | Gallia / Gallia Comata | — | — | yes | — | `/scene/gallia` | Accepted current six-beat visuals/narration and quiz; approved art, three painted provisional infantry rigs/crowds, six recordings + wind/two cues. Two placeholder planes and absent specialist roles are documented in [Gallia status](regions/gallia-status.md). |
 | germania | Germania / Germania Superior et Inferior | — | — | yes | — | `/scene/germania` | Six-beat AD 9 episode with a quiz; draft art, narration not yet recorded, owner review pending |
