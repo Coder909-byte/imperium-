@@ -10,7 +10,7 @@ Rome comes first. The rendering engine takes content as arguments, so another ci
 |---|---|---|
 | Gallia | The siege of Alesia, 52 BC | Six narrated scenes and a quiz |
 | Italia | The Rubicon crisis, January 49 BC | Six narrated scenes and a quiz |
-| Britannia | The revolt of Boudica, AD 60–61 | Six scenes and a quiz; narration not yet recorded |
+| Britannia | The revolt of Boudica, AD 60–61 | Six narrated scenes and a quiz |
 | Aegyptus | The last queen of Egypt, 30 BC | Six scenes and a quiz; narration not yet recorded |
 | Dacia | Trajan and the last king of Dacia, AD 101–106 | Six scenes and a quiz; narration not yet recorded |
 | Graecia | The fall of Corinth, 146 BC | Six scenes and a quiz; narration not yet recorded |

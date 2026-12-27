@@ -11,7 +11,7 @@ Era columns describe whether the province can be selected on that historical map
 | anatolia | Cappadocia & Pontus / Cappadocia et Pontus | — | — | yes | yes | `/scene/anatolia` | Unauthored; Coming soon |
 | armenia | Armenia / Armenia | — | — | yes | — | `/scene/armenia` | Unauthored; Coming soon |
 | asia | Asia / Provincia Asiae | — | — | yes | yes | `/scene/asia` | Six-beat Mid-50s AD episode with a quiz; draft art, narration not yet recorded, owner review pending |
-| britannia | Britannia / Britannia | — | — | yes | — | `/scene/britannia` | Six-beat AD 60–61 episode with a quiz; draft art, narration not yet recorded, owner review pending |
+| britannia | Britannia / Britannia | — | — | yes | — | `/scene/britannia` | Six-beat AD 60–61 episode with a quiz; draft art, narration recorded but not listened to, owner review pending |
 | corsica | Corsica / Corsica | — | yes | yes | — | `/scene/corsica` | Unauthored; Coming soon |
 | creta | Creta / Creta et Cyrenaica | — | — | yes | yes | `/scene/creta` | Unauthored; Coming soon |
 | cyprus | Cyprus / Cyprus | — | — | yes | yes | `/scene/cyprus` | Unauthored; Coming soon |

@@ -3233,5 +3233,251 @@
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "Surface wear from the museum photograph; earth, mask and coins drawn by script."
     }
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-the-kings-will.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Prasutagus rules the Iceni, in what is now Norfolk, as an ally of Rome. He has no son to follow him. In his will he names the emperor Nero as his heir, together with his own two daughters. Tacitus says he hoped this would keep his kingdom and his household out of harm's way. It is a careful man's bargain: give Rome a share, and Rome may leave the rest alone. Then he dies, and the Romans in Britain read the will differently.",
+      "transcriptSha256": "84a17e74159af5cfd648cae8d0ff0c82d5bdcc8b1778ba072979fdc8b36b03cb",
+      "durationMs": 35125
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4719151236203953. SHA-256 f34fff481905a9df77c522b8047e760dbf5b06e0a8a5744d8dd84a92bda8c4a4. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-what-was-taken.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Rome treats the kingdom as if it had been conquered. Centurions strip the land, Tacitus writes, and slaves strip the king's house. Leading Iceni lose estates their families had held for generations. The king's widow, Boudica, is flogged. Her daughters are raped. Dio, writing later, gives another cause: money. Grants from Claudius are called back, and Seneca demands repayment of forty million sesterces. The two accounts differ, but both begin with Romans taking what they believe they are owed.",
+      "transcriptSha256": "7d6d2c0b02f6e1638ba42141d6f299729d43bad34115378224335d4e5ba7fbe8",
+      "durationMs": 42350
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4492409046414045. SHA-256 065c1c7f9a816195aa97cb658be65830d9e1090e8b165904ddf883f1269e6d0f. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-camulodunum.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The Iceni rise, and the Trinobantes join them. Their target is Camulodunum, modern Colchester, where retired soldiers have driven local people from their homes and called them captives and slaves. A temple to the dead emperor Claudius stands over the town. There is no wall. The colonists ask for help and the procurator sends about two hundred men, badly armed. The town burns. The last defenders hold the temple for two days. A legion marching to save them loses its infantry on the road; its commander escapes with the cavalry.",
+      "transcriptSha256": "a8fa428ba2f72e751b31f85a1ad54e7b17c288e9e18f9916b1e58e3663a37a6d",
+      "durationMs": 45475
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4669085794095647. SHA-256 5edf453adfacbb6d4e3a76ea0d3fb016346429cc14e60525e9d37ee4be125dbf. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-london-is-left.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "The governor, Suetonius Paulinus, has been fighting on Mona, the island of Anglesey. He marches back through hostile country to London, a town busy with traders but never made a colony. He looks at the number of his troops and decides he cannot hold it. He will lose one town to save the province. People who can keep up may leave with his column. Those who stay, Tacitus says, because they are women, or old, or fond of the place, are killed. London burns. Verulamium, near today's St Albans, is destroyed after it.",
+      "transcriptSha256": "8dc78d15b9debaeb4bd66660f4417927c8877b40e8165eaed6da3ecbfddc9dd7",
+      "durationMs": 42850
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4474527891540838. SHA-256 e500a7955fb4fa678bd9b0eb25ce867897c247fd5cf12ed52e57c8a47dc22ae3. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-the-narrow-ground.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Suetonius picks his ground: a narrow approach with woods behind him, so that he can only be attacked from the front. He has about ten thousand men. The Britons come in far greater numbers, so sure of the result that their families watch from wagons at the edge of the field. The Romans hold, throw their javelins and push forward in a wedge. The Britons turn, and their own wagons block the way out. Tacitus reports nearly eighty thousand British dead and four hundred Roman. No one has found the battlefield, and historians doubt the count.",
+      "transcriptSha256": "fee477215dcb7a8361cd1c9db1a0b9155a7430505eaabf1ca1967d44119e5961",
+      "durationMs": 42625
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.454852869924088. SHA-256 bfb4e9739a109a62a1b500a5ead7d95ddce0d5935f7faf1d514b14042c4c3875. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/britannia/audio/narration-what-the-war-cost.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Boudica dies soon after: by poison, says Tacitus; of sickness, says Dio. Fresh troops arrive from Germany and Suetonius lays waste to every people that had rebelled or wavered. Hunger does more. The Britons had left their fields unsown. A new procurator, Julius Classicianus, writes to Rome that the fighting will not end while this governor stays. Nero sends a freedman to look into it, and in time Suetonius is told to hand over his army. The next governor picks no quarrels. Tacitus calls that laziness and says he named it peace.",
+      "transcriptSha256": "86b6cb1285b22ca9460fec706bb2e0229b70199cd5384bf24de240dd2d1dc2cb",
+      "durationMs": 45475
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Britannia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4558215473763463. SHA-256 f24b54165ce3cd90f72510968b5f4555271fac52256692bad2a3c2a9cfe68bff. Sentence/token and output provenance: docs/reviews/britannia-narration-generation.json and britannia-narration-encoding.json. Nobody has listened to it yet."
   }
 ]
