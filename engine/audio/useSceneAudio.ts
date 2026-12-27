@@ -77,9 +77,19 @@ export function useSceneAudio(region: SceneRegion, beatDirector: BeatDirector) {
     directorRef.current?.setAmbienceEnabled(next);
     activate(event);
   };
+  /** Starts sound without a click when the visitor already clicked something on
+   * this page load, such as the map. Browsers refuse it otherwise. */
+  const startIfAllowed = useCallback((): boolean => {
+    if (!navigator.userActivation?.hasBeenActive || storedFlag(MUTE_STORAGE_KEY, false)) return false;
+    directorRef.current?.activate();
+    return true;
+  }, []);
+  const pause = useCallback(() => directorRef.current?.pauseNarration(), []);
+  const resume = useCallback(() => { directorRef.current?.resumeNarration(); }, []);
+  const progress = useCallback(() => directorRef.current?.narrationProgress() ?? 0, []);
   const stop = useCallback(() => directorRef.current?.destroy(), []);
   const narrationAvailable = region.beats.some(beat => beat.audio?.narration && region.audio?.assets[beat.audio.narration.asset]);
-  return { muted, toggleMute, stop, failed, activate, narrationEnabled, ambienceEnabled, narrationStatus,
+  return { startIfAllowed, pause, resume, progress, muted, toggleMute, stop, failed, activate, narrationEnabled, ambienceEnabled, narrationStatus,
     toggleNarration, toggleAmbience, narrationAvailable, narrationPending: region.audio?.narrationPending,
     available: Object.keys(region.audio?.assets ?? {}).length > 0 };
 }

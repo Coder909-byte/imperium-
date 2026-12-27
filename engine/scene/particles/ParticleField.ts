@@ -48,7 +48,7 @@ interface Slot {
 }
 
 export interface ParticleFieldOptions {
-  config: EmitterConfig;
+  config: EmitterConfig<string>;
   /** Initial pool size — see engine/scene/deviceTier.ts's resolveParticleCount. */
   count: number;
   getBounds: () => EmitterBounds;
@@ -58,7 +58,7 @@ export interface ParticleFieldOptions {
 
 export class ParticleField {
   readonly container: ParticleContainer;
-  private readonly config: EmitterConfig;
+  private readonly config: EmitterConfig<string>;
   private readonly texture: Texture;
   private readonly getBounds: () => EmitterBounds;
   private readonly rand: () => number;

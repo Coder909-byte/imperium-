@@ -9,6 +9,61 @@ export const Narration = z.object({
   transcriptSha256: z.string().regex(/^[a-f0-9]{64}$/),
 });
 
+// Points and sizes below are pixels on the 1600x686 painting.
+const artX = z.number().min(0).max(1600);
+const artY = z.number().min(0).max(686);
+
+export const PlaneMotion = z.object({
+  kind: z.enum(["water", "fire", "sway", "sky", "crowd", "glow", "cloth", "mist", "shade", "rock"]),
+  x: artX, y: artY,
+  rx: z.number().positive().max(1600), ry: z.number().positive().max(686),
+  strength: z.number().min(0).max(3).default(1),
+  speed: z.number().min(0).max(4).default(1),
+});
+
+export const PlaneEmitter = z.object({
+  kind: z.enum(["fire", "embers", "smoke", "steam", "glint", "motes", "leaves", "birds", "splash"]),
+  x: artX, y: artY,
+  width: z.number().nonnegative().max(1600).default(30),
+  size: z.number().positive().max(4).default(1),
+});
+
+export const SceneProp = z.object({
+  id: z.string().min(1),
+  asset: z.string().endsWith(".webp"),
+  x: z.number(), y: z.number(),
+  width: z.number().positive().max(1600),
+  depth: z.number().min(0).max(1).default(0.5),
+  pivot: z.tuple([z.number(), z.number()]).default([0.5, 0.5]),
+  flip: z.boolean().default(false),
+  enter: z.object({
+    dx: z.number().default(0), dy: z.number().default(0), rotation: z.number().default(0),
+    scale: z.number().positive().default(1), alpha: z.number().min(0).max(1).default(1),
+    delayMs: z.number().nonnegative().default(0), durationMs: z.number().positive(), ease: z.string().default("power2.out"),
+  }).optional(),
+  idle: z.object({
+    kind: z.enum(["rock", "bob", "sway", "spin", "pulse"]), amount: z.number(), periodMs: z.number().positive(),
+    phaseMs: z.number().default(0),
+    // A wheel or a leg stops when the thing it carries has arrived.
+    whileMoving: z.boolean().default(false),
+  }).optional(),
+});
+
+/** Something to touch in the picture. Its words are also in the text edition. */
+export const Hotspot = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  x: artX, y: artY,
+  title: z.string().min(3).max(44),
+  text: z.string().min(60).max(320),
+  prop: z.string().optional(),
+});
+
+/** What would you have done? Never scored; exactly one option is what happened. */
+export const Choice = z.object({
+  prompt: z.string().min(20).max(180),
+  options: z.array(z.object({ label: z.string().min(2).max(60), reply: z.string().min(40).max(320), happened: z.boolean().default(false) })).min(2).max(3),
+}).refine(({ options }) => options.filter(({ happened }) => happened).length === 1, "exactly one option must be what happened");
+
 export const Beat = z.object({
   id: z.string(),
   year: z.string(), // display: "52 BC"
@@ -59,9 +114,18 @@ export const Beat = z.object({
         // deliberately (see CLAUDE.md M6 note): cheaper to add now than
         // to retrofit once M8's planes exist to interleave against.
         depth: z.number().min(0).max(1).default(0.6),
+        // Starts this far from its place, walks in, then plays `then`.
+        travel: z.object({
+          dx: z.number(), dy: z.number().default(0),
+          delayMs: z.number().nonnegative().default(0), durationMs: z.number().positive(),
+          then: z.string().optional(),
+        }).optional(),
       }),
     )
     .default([]),
+  props: z.array(SceneProp).max(10).default([]),
+  hotspots: z.array(Hotspot).max(4).default([]),
+  choice: Choice.optional(),
   audio: z
     .object({
       cue: z.string().optional(),
@@ -120,6 +184,8 @@ export const Region = z.object({
         depth: z.number().min(0).max(1),
         tint: z.string().regex(/^#[0-9a-fA-F]{6}$/),
         blur: z.number().nonnegative().default(0),
+        motions: z.array(PlaneMotion).max(8).default([]),
+        emitters: z.array(PlaneEmitter).max(8).default([]),
       }),
     ),
   }),
@@ -141,6 +207,7 @@ export const Region = z.object({
     planeIds.add(plane.id);
   });
   const beatIds = new Set<string>();
+  const hotspotIds = new Set<string>();
   for (const group of groups.values()) for (const beat of region.beats) {
     const visibleCount = group.filter((plane) => beat.visibleLayers.includes(plane.id)).length;
     if (visibleCount > 0 && visibleCount !== group.length) {
@@ -150,6 +217,11 @@ export const Region = z.object({
   region.beats.forEach((beat, index) => {
     if (beatIds.has(beat.id)) ctx.addIssue({ code: "custom", path: ["beats", index, "id"], message: `duplicate beat id "${beat.id}"` });
     beatIds.add(beat.id);
+    beat.hotspots.forEach((hotspot, position) => {
+      if (hotspotIds.has(hotspot.id)) ctx.addIssue({ code: "custom", path: ["beats", index, "hotspots", position], message: `duplicate hotspot id "${hotspot.id}"` });
+      hotspotIds.add(hotspot.id);
+      if (hotspot.prop && !beat.props.some(prop => prop.id === hotspot.prop)) ctx.addIssue({ code: "custom", path: ["beats", index, "hotspots", position], message: `unknown prop "${hotspot.prop}"` });
+    });
     beat.visibleLayers.forEach((id, layerIndex) => {
       if (!planeIds.has(id)) ctx.addIssue({ code: "custom", path: ["beats", index, "visibleLayers", layerIndex], message: `unknown plane "${id}"` });
     });
@@ -479,6 +551,8 @@ export const ManifestEntry = z.object({
     transcriptSha256: z.string().regex(/^[a-f0-9]{64}$/),
     durationMs: z.number().int().positive(),
   }).optional(),
+  // Sound computed from a seed by a script in this repo: no recording, no model.
+  procedural: z.object({ script: z.string().min(1), name: z.string().min(1), seed: z.number().int() }).optional(),
   derivation: z.object({
     kind: z.enum(["ai-assisted-atmosphere", "ai-assisted-structure-draft", "ai-assisted-character-draft"]),
     sourceFile: z.string().min(1),
@@ -487,7 +561,7 @@ export const ManifestEntry = z.object({
   // Set only after human review of the specific reproduction's rights.
   // Forge records provenance, never grants approval on the user's behalf.
   approval: z.object({
-    scope: z.enum(["asset", "atmospheric-derivative", "structural-draft", "character-draft", "generated-narration"]).default("asset"),
+    scope: z.enum(["asset", "atmospheric-derivative", "structural-draft", "character-draft", "generated-narration", "procedural-sound"]).default("asset"),
     by: z.string().min(1),
     at: z.iso.date(),
     rightsUrl: z.string().url(),

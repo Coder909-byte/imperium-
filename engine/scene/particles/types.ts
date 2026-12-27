@@ -12,14 +12,15 @@ export function isParticleFxKind(value: string): value is ParticleFxKind {
 }
 
 /** Which procedural texture (particles/textures.ts) an emitter's particles
- *  render with. Two shapes cover all six emitters — a soft dot for
+ *  render with. Two shapes cover the six frame-wide emitters — a soft dot for
  *  ambient/glow particles, a streak for fast-moving directional ones —
  *  variety comes from each config's own scale/tint/motion, not from a
  *  bespoke texture per fx kind (no raster assets, procedural only). */
-export type ParticleTextureKind = "soft-dot" | "streak";
+export type ParticleTextureKind = "soft-dot" | "streak" | "bird";
 export const PARTICLE_TEXTURE_DIMENSIONS = {
   "soft-dot": { width: 64, height: 64 },
   streak: { width: 192, height: 32 },
+  bird: { width: 64, height: 28 },
 } as const;
 
 export interface EmitterBounds {
@@ -42,8 +43,8 @@ export interface ParticleState {
   tint: number;
 }
 
-export interface EmitterConfig {
-  id: ParticleFxKind;
+export interface EmitterConfig<Id extends string = ParticleFxKind> {
+  id: Id;
   /** Particle count at high tier / full motion — halved on low tier, capped under reduced motion. */
   baseCount: number;
   textureKind: ParticleTextureKind;

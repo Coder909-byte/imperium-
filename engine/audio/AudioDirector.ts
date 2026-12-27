@@ -13,7 +13,7 @@ export const AUDIO_FADE_MS = 600;
 export const MUTE_STORAGE_KEY = "imperium:audio-muted";
 export const NARRATION_STORAGE_KEY = "imperium:narration-enabled";
 export const AMBIENCE_STORAGE_KEY = "imperium:ambience-enabled";
-export const NARRATION_DUCK_GAIN = 0.18;
+export const NARRATION_DUCK_GAIN = 0.4;
 
 /** Scene-owned sounds only. No global Howler.unload/mute: another
  * mounted consumer must not lose its audio when this scene exits. */
@@ -102,6 +102,10 @@ export class AudioDirector {
       this.playCurrent(false);
     }
   }
+
+  pauseNarration(): void { this.narration.pause(); }
+  resumeNarration(): boolean { return this.narration.resume(); }
+  narrationProgress(): number { return this.narration.progress(); }
 
   private updateAmbienceLevel(): void {
     const gain = this.narrating ? NARRATION_DUCK_GAIN : 1;

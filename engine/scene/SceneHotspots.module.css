@@ -1,0 +1,43 @@
+.layer { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+
+.point {
+  position: absolute; top: -22px; left: -22px; width: 44px; height: 44px;
+  display: grid; place-items: center; padding: 0; border: 0; background: none;
+  cursor: pointer; pointer-events: auto; font-family: inherit;
+}
+.ring {
+  position: relative; width: 16px; height: 16px; border-radius: 50%;
+  background: #f4ede0; border: 2px solid #241708; box-shadow: 0 0 0 2px #f4ede0, 0 0 14px 4px rgba(255, 214, 140, 0.75);
+}
+.ring::after {
+  content: ""; position: absolute; inset: -10px; border-radius: 50%;
+  border: 2px solid #f4ede0; animation: call 2.4s ease-out infinite;
+}
+.point[data-found="true"] .ring { background: #8c6a2f; box-shadow: 0 0 0 2px #f4ede0; }
+.point[data-found="true"] .ring::after { display: none; }
+@keyframes call { 0% { transform: scale(0.5); opacity: 1; } 80%, 100% { transform: scale(1.5); opacity: 0; } }
+
+.label {
+  position: absolute; bottom: 42px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+  padding: 0.25rem 0.55rem; background: #0a0806; border: 1px solid #6e5c3b; color: #f4ede0; font-size: 0.85rem;
+  opacity: 0; pointer-events: none;
+}
+.point:hover .label, .point:focus-visible .label { opacity: 1; }
+.point:focus-visible { outline: 2px solid #e8c78b; outline-offset: -4px; border-radius: 50%; }
+
+.note {
+  position: absolute; right: 1rem; bottom: 1rem; width: min(23rem, calc(100% - 2rem)); max-height: calc(100% - 4.5rem); overflow: auto;
+  padding: 1rem 1.1rem; background: #f4ede0; color: #241708; border: 1px solid #8c6a2f; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  pointer-events: auto; animation: arrive 0.28s ease-out;
+}
+.note h3 { margin: 0 0 0.35rem; font-size: 1.05rem; line-height: 1.25; }
+.note p { margin: 0 0 0.75rem; font-size: 0.95rem; line-height: 1.5; }
+.note button { min-height: 36px; padding: 0.3rem 0.9rem; border: 1px solid #241708; background: none; color: #241708; cursor: pointer; font-family: inherit; }
+.note button:hover { background: #e7d5b4; }
+.note button:focus-visible { outline: 2px solid #7a3b12; outline-offset: 2px; }
+@keyframes arrive { from { opacity: 0; transform: translateY(12px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ring::after { animation: none; transform: scale(1); }
+  .note { animation: none; }
+}

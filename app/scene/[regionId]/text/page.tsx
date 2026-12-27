@@ -47,6 +47,15 @@ export default async function TextEditionPage(props: PageProps<"/scene/[regionId
               <p className="shell-eyebrow">Part {index + 1} of {region.beats.length} · {beat.year}</p>
               <h2 id={`beat-${beat.id}`}>{beat.headline}</h2>
               <p className="edition-body">{beat.body}</p>
+              {beat.hotspots.length > 0 && <>
+                <h3>Look closer</h3>
+                <dl>{beat.hotspots.map(hotspot => <div key={hotspot.id}><dt>{hotspot.title}</dt><dd>{hotspot.text}</dd></div>)}</dl>
+              </>}
+              {beat.choice && <>
+                <h3>What would you do?</h3>
+                <p>{beat.choice.prompt}</p>
+                <ul>{beat.choice.options.map(option => <li key={option.label}><strong>{option.label}.</strong> {option.reply}</li>)}</ul>
+              </>}
               {beat.sources.length > 0 && <>
                 <h3>Sources</h3>
                 <ul>

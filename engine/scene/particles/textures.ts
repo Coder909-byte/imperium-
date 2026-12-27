@@ -49,7 +49,26 @@ function createStreakCanvas(): HTMLCanvasElement {
   return canvas;
 }
 
+/** A gull seen far off: two strokes meeting at the body. */
+function createBirdCanvas(): HTMLCanvasElement {
+  const { width, height } = PARTICLE_TEXTURE_DIMENSIONS.bird;
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return canvas;
+  ctx.strokeStyle = "#fff";
+  ctx.lineWidth = 4;
+  ctx.lineCap = "round";
+  ctx.beginPath();
+  ctx.moveTo(4, 14);
+  ctx.quadraticCurveTo(20, 0, 32, 20);
+  ctx.quadraticCurveTo(44, 0, 60, 14);
+  ctx.stroke();
+  return canvas;
+}
+
 export function createParticleTexture(kind: ParticleTextureKind): Texture {
-  const canvas = kind === "soft-dot" ? createSoftDotCanvas() : createStreakCanvas();
+  const canvas = kind === "soft-dot" ? createSoftDotCanvas() : kind === "bird" ? createBirdCanvas() : createStreakCanvas();
   return Texture.from(canvas);
 }

@@ -6,6 +6,8 @@
 // container/sprite transform properties.
 import { gsap } from "gsap";
 import { BlurFilter, Container, Sprite, type Texture } from "pixi.js";
+import { LivingPicture } from "../living/LivingPicture";
+import type { PlaneMotion } from "../types";
 
 // Not from the PRD — "pointer offset scales with depth" doesn't name a
 // magnitude. Tuned by eye alongside the placeholder region; expected to
@@ -35,6 +37,8 @@ export interface ParallaxPlaneOptions {
    *  still costs a render pass. */
   blur?: number;
   flipX?: boolean;
+  /** Areas of this painting that move in place. */
+  motions?: readonly PlaneMotion[];
 }
 
 export class ParallaxPlane {
@@ -45,7 +49,8 @@ export class ParallaxPlane {
    *  not to this container, so it composes independently of wherever
    *  the container itself sits. */
   readonly container: Container;
-  private readonly sprite: Sprite;
+  private readonly sprite: Sprite | LivingPicture["view"];
+  private readonly living: LivingPicture | null;
   private readonly ownsTexture: boolean;
   private visible = false;
   private fadeTween: gsap.core.Tween | null = null;
@@ -64,8 +69,13 @@ export class ParallaxPlane {
     this.depth = options.depth;
     this.ownsTexture = options.ownsTexture ?? true;
     this.flipX = options.flipX ?? false;
-    this.sprite = new Sprite(options.texture);
-    this.sprite.anchor.set(0.5);
+    this.living = options.motions?.length ? new LivingPicture(options.texture, options.motions) : null;
+    if (this.living) this.sprite = this.living.view;
+    else {
+      const sprite = new Sprite(options.texture);
+      sprite.anchor.set(0.5);
+      this.sprite = sprite;
+    }
     // ColorMatrixFilter.tint is the same RGB multiplication, but needs
     // an offscreen pass and breaks batching even for white (identity).
     // The whole-scene colour grade still belongs to PostChain's LUT.
@@ -96,7 +106,13 @@ export class ParallaxPlane {
     this.sprite.x = baseOffsetX;
   }
 
+  /** Advances moving paint. A caller that stops calling this freezes it. */
+  setTime(seconds: number): void { this.living?.setTime(seconds); }
+
+  setLowTier(low: boolean): void { this.living?.setLowTier(low); }
+
   setPointerOffset(pointerX: number, pointerY: number): void {
+    this.living?.setPointer(pointerX, pointerY);
     const offset = computeParallaxOffset(this.depth, pointerX, pointerY);
     this.sprite.x = this.baseOffsetX + offset.x;
     this.sprite.y = this.baseOffsetY + offset.y;
@@ -119,6 +135,7 @@ export class ParallaxPlane {
 
   destroy(): void {
     this.fadeTween?.kill();
+    this.living?.destroy();
     this.container.destroy({ children: true, texture: this.ownsTexture, textureSource: this.ownsTexture });
   }
 }

@@ -125,23 +125,26 @@ const embers: EmitterConfig = {
 
 const rain: EmitterConfig = {
   id: "rain",
-  baseCount: 90,
+  baseCount: 130,
   textureKind: "streak",
   spawn: (bounds, rand) => {
-    const vy = 340 + rand() * 120;
+    // Near drops are longer, faster and brighter than far ones.
+    const near = rand();
+    const vy = 720 + near * 420;
+    const vx = -vy * 0.16;
     return {
       x: (rand() - 0.5) * bounds.width,
       y: -bounds.height * 0.5 - rand() * bounds.height * 0.3,
-      vx: -18,
+      vx,
       vy,
       age: 0,
       // Roughly the time to fall past the (overscanned) frame — respawns
       // just as it exits, rather than an arbitrary fixed lifetime.
       life: (bounds.height * 1.4) / vy,
-      rotation: -0.28,
-      scale: 2.2 + rand() * 0.8,
-      alpha: 0.6 + rand() * 0.2,
-      tint: 0xbfd0e0,
+      rotation: Math.atan2(vy, vx),
+      scale: 0.42 + near * 0.5,
+      alpha: 0.18 + near * 0.3,
+      tint: 0xcfdbe6,
     };
   },
   update: (s, dt) => {
@@ -215,7 +218,7 @@ export const EMITTER_CONFIGS: Record<ParticleFxKind, EmitterConfig> = {
 // lifecycle by replaying `update` with one large dt — used only when
 // filling a pool for the first time, so a field doesn't visibly pulse
 // with every particle born (and later dying) in lockstep at t=0.
-export function spawnAtRandomAge(config: EmitterConfig, bounds: EmitterBounds, rand: () => number): ParticleState {
+export function spawnAtRandomAge(config: EmitterConfig<string>, bounds: EmitterBounds, rand: () => number): ParticleState {
   const state = config.spawn(bounds, rand);
   config.update(state, rand() * state.life, bounds);
   return state;

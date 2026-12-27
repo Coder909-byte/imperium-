@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { CaptionBody } from "./CaptionBody";
+import { SceneChoicePanel } from "./SceneChoicePanel";
 import { BeatSources } from "./BeatSources";
 import type { SceneBeat, SceneRegion } from "./types";
 import styles from "./ScenePlayer.module.css";
@@ -14,18 +16,21 @@ interface SceneCaptionsProps {
   next: () => void;
   jumpTo: (index: number) => void;
   toggleAutoplay: () => void;
+  onChoice: () => void;
+  discovered?: { found: number; total: number };
   onQuiz?: () => void;
   textHref?: string;
 }
 
-export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audio, previous, next, jumpTo, toggleAutoplay, onQuiz, textHref }: SceneCaptionsProps) {
+export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audio, previous, next, jumpTo, toggleAutoplay, onChoice, discovered, onQuiz, textHref }: SceneCaptionsProps) {
   return (
       <div className={styles.bottomBar}>
         <div className={styles.captionBlock} aria-live="polite">
           <p className={styles.eyebrow}>{beat.year}</p>
           <h2 className={styles.headline}>{beat.headline}</h2>
-          <p className={styles.body}>{beat.body}</p>
+          <CaptionBody key={beat.id} body={beat.body} speaking={audio.narrationStatus === "playing" || audio.narrationStatus === "paused"} progress={audio.progress} />
         </div>
+        {beat.choice && <SceneChoicePanel key={`choice-${beat.id}`} choice={beat.choice} onAnswer={onChoice} />}
 
         <BeatSources key={beat.id} sources={beat.sources} />
         {onQuiz && activeIndex === region.beats.length - 1 && <button type="button" className={styles.quizButton} onClick={event => { event.stopPropagation(); onQuiz(); }}>Test yourself on {region.name}</button>}
@@ -68,11 +73,11 @@ export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audi
 
           <button
             type="button"
-            className={styles.autoplayButton}
+            className={`${styles.autoplayButton} ${styles.playButton}`}
             aria-pressed={autoplay}
             onClick={toggleAutoplay}
           >
-            {autoplay ? "⏸ Autoplay" : "▶ Autoplay"}
+            {autoplay ? "❚❚ Pause" : "▶ Play"}
           </button>
           <button type="button" className={styles.autoplayButton} aria-pressed={audio.muted} onClick={audio.toggleMute}>
             {audio.muted ? "Unmute" : "Mute"}
@@ -84,6 +89,7 @@ export function SceneCaptions({ region, beat, index: activeIndex, autoplay, audi
           <button type="button" className={styles.autoplayButton} aria-pressed={audio.ambienceEnabled} onClick={audio.toggleAmbience}>
             Ambience {audio.ambienceEnabled ? "on" : "off"}
           </button>
+          {discovered && discovered.total > 0 && <span className={styles.found} data-testid="discoveries">Found {discovered.found} of {discovered.total}</span>}
           {textHref && <Link href={textHref} prefetch={false} className={styles.textLink}>Read as text</Link>}
           {audio.narrationPending && !audio.narrationAvailable && <span className={styles.sources}>Narration pending</span>}
           {audio.narrationStatus === "failed" && <span role="status" className={styles.sources}>Narration unavailable. Reading time is active; switch narration off and on to retry.</span>}

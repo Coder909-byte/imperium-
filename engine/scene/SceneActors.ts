@@ -25,6 +25,7 @@ import { bakeCrowdFrames, type BakedCrowdFrames } from "./layers/bakeCrowdFrames
 import { CrowdField } from "./layers/CrowdField";
 import { batchAdjacentActors, placeCrowdUnit } from "./layers/crowdPlacement";
 import { mulberry32 } from "./prng";
+import { Travel } from "./layers/Travel";
 import { PuppetActor } from "./layers/PuppetActor";
 import { buildPartTextureCache } from "./layers/puppetTextures";
 import { loadRig } from "./puppet/rigLoader";
@@ -60,6 +61,7 @@ export class SceneActors {
   private readonly paintedCrowds = new Map<string, BakedCrowdFrames>();
   private puppets: PuppetActor[] = [];
   private crowds: CrowdField[] = [];
+  private travels: Travel[] = [];
   private reducedMotion = false;
   private lastTickTime = performance.now();
   private destroyed = false;
@@ -71,6 +73,7 @@ export class SceneActors {
     this.lastTickTime = now;
     for (const puppet of this.puppets) puppet.tick(dtMs);
     for (const crowd of this.crowds) crowd.tick(dtMs);
+    if (!this.reducedMotion) for (const travel of this.travels) travel.tick(dtMs);
   };
 
   constructor(options: SceneActorsOptions) {
@@ -95,8 +98,13 @@ export class SceneActors {
     for (const crowd of this.crowds) crowd.destroy();
     this.puppets = [];
     this.crowds = [];
+    this.travels = [];
 
-    const placed = actors.map((actor) => ({ ...actor, x: actor.x * this.placementScale, y: actor.y * this.placementScale, scale: actor.scale * this.placementScale }));
+    const placed = actors.map((actor) => ({
+      ...actor,
+      travel: actor.travel && { ...actor.travel, dx: actor.travel.dx * this.placementScale, dy: actor.travel.dy * this.placementScale },
+      x: actor.x * this.placementScale, y: actor.y * this.placementScale, scale: actor.scale * this.placementScale,
+    }));
     for (const batch of batchAdjacentActors(placed)) {
       const actor = batch[0];
       const entry = this.rigs.get(actor.rig);
@@ -108,7 +116,16 @@ export class SceneActors {
       }
 
       if (actor.count > 1) {
-        this.crowds.push(this.buildCrowd(batch, entry));
+        const crowd = this.buildCrowd(batch, entry);
+        this.crowds.push(crowd);
+        if (actor.travel) {
+          const then = actor.travel.then;
+          const settled = then ? this.buildCrowd(batch.map((unit) => ({ ...unit, clip: then })), entry) : null;
+          if (settled) { settled.container.visible = false; this.crowds.push(settled); }
+          this.startTravel(crowd.container, actor.travel, () => {
+            if (settled) { crowd.container.visible = false; settled.container.visible = true; }
+          });
+        }
       } else {
         const puppet = new PuppetActor({
           rig: entry.rig,
@@ -124,8 +141,16 @@ export class SceneActors {
         puppet.container.zIndex = actor.depth;
         this.layersContainer.addChild(puppet.container);
         this.puppets.push(puppet);
+        const travel = actor.travel;
+        if (travel) this.startTravel(puppet.container, travel, () => { if (travel.then) puppet.setClip(travel.then); });
       }
     }
+  }
+
+  private startTravel(container: Container, travel: NonNullable<SceneActor["travel"]>, onArrive: () => void): void {
+    const mover = new Travel(container, travel, onArrive);
+    this.travels.push(mover);
+    if (this.reducedMotion) mover.finish();
   }
 
   private buildCrowd(actors: readonly SceneActor[], entry: RigEntry): CrowdField {
@@ -156,6 +181,7 @@ export class SceneActors {
     this.reducedMotion = reducedMotion;
     for (const puppet of this.puppets) puppet.setReducedMotion(reducedMotion);
     for (const crowd of this.crowds) crowd.setReducedMotion(reducedMotion);
+    if (reducedMotion) for (const travel of this.travels) travel.finish();
   }
 
   destroy(): void {
@@ -166,6 +192,7 @@ export class SceneActors {
     for (const crowd of this.crowds) crowd.destroy();
     this.puppets = [];
     this.crowds = [];
+    this.travels = [];
     // ParticleContainer retains shader bindings until renderer teardown.
     // Release atlas references here; its context teardown owns GPU disposal.
     this.paintedCrowds.clear();

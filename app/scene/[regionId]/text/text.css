@@ -6,3 +6,6 @@
 .text-edition h3 { margin-top: 22px; font-size: 14px; font-weight: 600; }
 .text-edition ul { margin-top: 8px; padding-left: 20px; list-style: disc; font-size: 14px; line-height: 1.7; color: var(--shell-muted); overflow-wrap: anywhere; }
 .text-edition .edition-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--shell-rule); }
+.text-edition dl { margin-top: 8px; font-size: 16px; line-height: 1.65; }
+.text-edition dt { margin-top: 10px; font-weight: 600; }
+.text-edition section > p:not([class]) { margin-top: 8px; font-size: 16px; line-height: 1.65; }

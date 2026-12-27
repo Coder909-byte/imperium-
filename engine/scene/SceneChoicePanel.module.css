@@ -1,0 +1,9 @@
+.panel { max-width: 60rem; padding: 0.7rem 0.9rem; border-left: 3px solid #c9a876; background: #19150f; color: #f4ede0; }
+.prompt { margin: 0 0 0.5rem; font-size: 1rem; font-weight: 600; }
+.options { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.options button { min-height: 40px; padding: 0.4rem 0.9rem; border: 1px solid #c9a876; border-radius: 4px; background: none; color: #f4ede0; font-family: inherit; font-size: 0.95rem; cursor: pointer; }
+.options button:hover { background: #33291a; }
+.options button[aria-pressed="true"] { background: #f4ede0; color: #241708; }
+.options button[data-happened="true"] { border-width: 2px; border-color: #f4ede0; }
+.options button:focus-visible { outline: 2px solid #e8c78b; outline-offset: 2px; }
+.reply { margin: 0.6rem 0 0; font-size: 0.95rem; line-height: 1.5; color: #f4ede0; }

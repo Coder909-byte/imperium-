@@ -6,7 +6,8 @@ const { sounds } = vi.hoisted(() => ({ sounds: [] as {
   play: ReturnType<typeof vi.fn>; stop: ReturnType<typeof vi.fn>; unload: ReturnType<typeof vi.fn>;
 }[] }));
 vi.mock("howler", () => ({ Howl: class {
-  play = vi.fn(); stop = vi.fn(); unload = vi.fn(); off = vi.fn();
+  play = vi.fn(() => { this.active = true; }); stop = vi.fn(() => { this.active = false; }); unload = vi.fn(); off = vi.fn();
+  active = false; pause = vi.fn(() => { this.active = false; }); playing = () => this.active; state = () => "loaded"; seek = () => 15;
   constructor(public options: typeof sounds[number]["options"]) { sounds.push(this); }
 } }));
 afterEach(() => { sounds.length = 0; vi.useRealTimers(); });
@@ -54,6 +55,23 @@ describe("one scene-owned narrator", () => {
     expect(sounds).toHaveLength(2);
     track.destroy(); track.destroy();
     expect(sounds[1].unload).toHaveBeenCalledOnce();
+  });
+
+  it("pauses mid-sentence without giving up on the recording, and carries on", () => {
+    vi.useFakeTimers();
+    const events = vi.fn();
+    const track = new NarrationTrack({ one: "/one.wav" }, events);
+    expect(track.resume()).toBe(false);
+    track.applyBeat("a", recording); track.activate(); sounds[0].options.onplay();
+    expect(track.progress()).toBe(0.5);
+    track.pause();
+    expect(events).toHaveBeenLastCalledWith("a", "paused");
+    vi.advanceTimersByTime(recording.durationMs * 10);
+    expect(events).toHaveBeenLastCalledWith("a", "paused");
+    expect(track.resume()).toBe(true);
+    expect(sounds).toHaveLength(1);
+    expect(sounds[0].play).toHaveBeenCalledTimes(2);
+    track.destroy();
   });
 
   it("falls back on missing, failed or stalled narration and releases all timers", () => {
