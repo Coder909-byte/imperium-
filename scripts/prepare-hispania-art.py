@@ -8,7 +8,7 @@ and every object are drawn by this script from Appian's words, not surveyed.
 """
 import cv2
 import numpy as np
-from scene_paint import H, W, bgr, brush, crop, fill_strokes, flames, grade, lamp, load, masonry, meadow, render, ridge, shadow, smoke, tent
+from scene_paint import H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lamp, lift, load, masonry, meadow, render, ridge, shadow, smoke, tent
 
 EARTH = [bgr("#c9a46d"), bgr("#a8834f"), bgr("#7a5c37")]
 STONE = [bgr("#cdb48a"), bgr("#ae9269"), bgr("#7f6749")]
@@ -98,13 +98,19 @@ def one_cup(rng):
         brush(image, rng, (x, 566), (x + (6 if x < 800 else -6), 336), WOOD[1], 11, 1)
         brush(image, rng, (x, 350), (x - 18, 322), WOOD[1], 8, 1)
         brush(image, rng, (x, 350), (x + 18, 322), WOOD[1], 8, 1)
+    lift(image, "boar")
     brush(image, rng, (580, 340), (1026, 340), bgr("#6d6a66"), 7, 1)
     fill_strokes(image, rng, [(704, 344), (690, 326), (700, 306), (790, 300), (850, 310), (862, 332), (840, 352), (760, 356)], [bgr("#a85f33"), bgr("#7c3f20"), bgr("#54290f")], (1, 0.1), 6, 40, 8)
+    drop(image)
+    lift(image, "kettle")
     fill_strokes(image, rng, [(1110, 566), (1092, 520), (1104, 478), (1230, 478), (1242, 520), (1224, 566)], [bgr("#d5a14a"), bgr("#9b6b27"), bgr("#5b3b14")], (0.05, 1), 6, 40, 8)
     cv2.ellipse(image, (1167, 478), (64, 13), 0, 0, 360, bgr("#2a1a0c").tolist(), -1, cv2.LINE_AA)
     cv2.ellipse(image, (1167, 474), (66, 66), 0, 190, 350, bgr("#8d6a30").tolist(), 6, cv2.LINE_AA)
+    drop(image)
+    lift(image, "cup")
     fill_strokes(image, rng, [(420, 566), (408, 502), (482, 502), (470, 566)], [bgr("#c08852"), bgr("#7b4a27")], (0, 1), 5, 30, 8)
     cv2.ellipse(image, (445, 502), (37, 9), 0, 0, 360, bgr("#2c190c").tolist(), -1, cv2.LINE_AA)
+    drop(image)
     return grade(image, rng, "#ffeed6", 0.82, 0.95)
 
 
@@ -139,6 +145,7 @@ def bladed_river(rng):
     for y, left, right, size in ((420, 300, 1300, 0.7), (510, 210, 1390, 1.05)):
         for x in (left, right):
             brush(image, rng, (x, y), (190 if x < 800 else 1410, 470), bgr("#c4aa78"), 5 * size, 1)
+        lift(image, "beams-far" if y == 420 else "beams-near")
         steps = 4
         width = (right - left) / steps
         for i in range(steps):
@@ -150,6 +157,7 @@ def bladed_river(rng):
                 lean = rng.uniform(-10, 10)
                 fill_strokes(image, rng, [(x - 6 * size, y + sag - 12 * size), (x + lean, y + sag - 58 * size), (x + 7 * size, y + sag - 12 * size)], [bgr("#e3e6e0"), bgr("#8b9393")], (lean, -40), 3, 22, 8)
                 fill_strokes(image, rng, [(x + 12, y + sag + 12 * size), (x + 16 + lean, y + sag + 44 * size), (x + 24, y + sag + 12 * size)], [bgr("#aab1ae"), bgr("#626a6a")], (lean, 40), 3, 18, 8)
+        drop(image)
     return grade(image, rng, "#fff0db", 0.84, 0.92)
 
 

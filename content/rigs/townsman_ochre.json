@@ -1,0 +1,288 @@
+{
+  "id": "townsman_ochre",
+  "draft": true,
+  "parts": [
+    {
+      "id": "body",
+      "texture": "shared/townspeople/townsman_ochre/body.webp",
+      "size": [
+        210,
+        322
+      ],
+      "pivot": [
+        105.0,
+        176
+      ],
+      "parent": null,
+      "rest": {
+        "x": 0,
+        "y": -180
+      },
+      "zOrder": 3
+    },
+    {
+      "id": "head",
+      "texture": "shared/townspeople/townsman_ochre/head.webp",
+      "size": [
+        88,
+        95
+      ],
+      "pivot": [
+        42.24,
+        90
+      ],
+      "parent": "body",
+      "rest": {
+        "x": 6,
+        "y": -164
+      },
+      "zOrder": 4
+    },
+    {
+      "id": "leg_near",
+      "texture": "gallia/gallic-infantry/leg_near.webp",
+      "size": [
+        79,
+        190
+      ],
+      "pivot": [
+        36,
+        5
+      ],
+      "parent": "body",
+      "rest": {
+        "x": 16,
+        "y": -5
+      },
+      "zOrder": 2
+    },
+    {
+      "id": "leg_far",
+      "texture": "gallia/gallic-infantry/leg_far.webp",
+      "size": [
+        112,
+        190
+      ],
+      "pivot": [
+        40,
+        5
+      ],
+      "parent": "body",
+      "rest": {
+        "x": -36,
+        "y": -5
+      },
+      "zOrder": 1
+    }
+  ],
+  "clips": [
+    {
+      "id": "idle",
+      "durationMs": 3900,
+      "loop": true,
+      "midlineExemptParts": [
+        "leg_near",
+        "leg_far"
+      ],
+      "tracks": {
+        "body": [
+          {
+            "t": 0,
+            "rot": -0.5,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.5,
+            "rot": 0.7,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 1,
+            "rot": -0.5,
+            "ease": "sine.inOut"
+          }
+        ],
+        "head": [
+          {
+            "t": 0,
+            "rot": -1.5,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.35,
+            "rot": 2.5,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.7,
+            "rot": -0.5,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 1,
+            "rot": -1.5,
+            "ease": "sine.inOut"
+          }
+        ]
+      }
+    },
+    {
+      "id": "talk",
+      "durationMs": 2100,
+      "loop": true,
+      "midlineExemptParts": [
+        "leg_near",
+        "leg_far"
+      ],
+      "tracks": {
+        "body": [
+          {
+            "t": 0,
+            "rot": -1,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.4,
+            "rot": 1.6,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.7,
+            "rot": -0.4,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 1,
+            "rot": -1,
+            "ease": "sine.inOut"
+          }
+        ],
+        "head": [
+          {
+            "t": 0,
+            "rot": -3,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.25,
+            "rot": 4,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.5,
+            "rot": -2,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.75,
+            "rot": 5,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 1,
+            "rot": -3,
+            "ease": "sine.inOut"
+          }
+        ]
+      }
+    },
+    {
+      "id": "march",
+      "durationMs": 1240,
+      "loop": true,
+      "midlineExemptParts": [
+        "leg_near",
+        "leg_far"
+      ],
+      "locomotion": true,
+      "symmetricPairs": [
+        [
+          "leg_near",
+          "leg_far"
+        ]
+      ],
+      "tracks": {
+        "leg_near": [
+          {
+            "t": 0,
+            "rot": -13,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.5,
+            "rot": 8,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 1,
+            "rot": -13,
+            "ease": "sine.inOut"
+          }
+        ],
+        "leg_far": [
+          {
+            "t": 0,
+            "rot": 13,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.5,
+            "rot": -8,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 1,
+            "rot": 13,
+            "ease": "sine.inOut"
+          }
+        ],
+        "body": [
+          {
+            "t": 0,
+            "rot": 0.6,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.25,
+            "rot": 1.2,
+            "ease": "sine.inOut",
+            "dy": -5
+          },
+          {
+            "t": 0.5,
+            "rot": 0.6,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.75,
+            "rot": 1.2,
+            "ease": "sine.inOut",
+            "dy": -5
+          },
+          {
+            "t": 1,
+            "rot": 0.6,
+            "ease": "sine.inOut"
+          }
+        ],
+        "head": [
+          {
+            "t": 0,
+            "rot": -1,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 0.5,
+            "rot": 1,
+            "ease": "sine.inOut"
+          },
+          {
+            "t": 1,
+            "rot": -1,
+            "ease": "sine.inOut"
+          }
+        ]
+      }
+    }
+  ]
+}

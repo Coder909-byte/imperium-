@@ -9,7 +9,7 @@ script from Josephus's description. It is not a survey of Masada.
 """
 import cv2
 import numpy as np
-from scene_paint import CART, H, W, bgr, brush, crop, fill_strokes, flames, grade, load, masonry, noise, remove, render, ridge, shadow, smoke, tent
+from scene_paint import CART, H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lift, load, masonry, noise, relight, remove, render, ridge, shadow, smoke, tent
 
 ROCK = [bgr("#dba66c"), bgr("#b77f4c"), bgr("#7d5231")]
 WALL = [bgr("#efe0bf"), bgr("#d3bd94"), bgr("#a08a66")]
@@ -110,6 +110,7 @@ def siege_ramp(rng):
         brush(image, rng, a + (4, 8), a + (rng.uniform(40, 80), 40 + 44 * (1 - t)), WOOD[1], 6, 0.75)
     # The iron-plated tower near the top, with the ram's roof below it.
     foot, x = 214, 806
+    lift(image, "tower")
     shadow(image, x + 10, foot + 8, 90, 10, 0.5)
     fill_strokes(image, rng, [(x - 50, foot + 14), (x - 40, 26), (x + 40, 26), (x + 50, foot - 22)], [bgr("#8f969a"), bgr("#6a7175"), bgr("#474d51")], (0, 1), 6, 46, 7)
     for y in np.arange(56, foot, 32):
@@ -120,6 +121,7 @@ def siege_ramp(rng):
         fill_strokes(image, rng, [(x + 6, y + 18), (x + 6, y - 4), (x + 30, y - 4), (x + 30, y + 18)], [bgr("#15120f")], (0, 1), 4, 16, 8)
     fill_strokes(image, rng, [(600, 300), (616, 250), (752, 188), (764, 226)], [bgr("#a07548"), bgr("#5d4026")], (1, -0.45), 6, 50, 7)
     fill_strokes(image, rng, [(612, 262), (628, 232), (744, 180), (756, 200)], [bgr("#7f5a37"), bgr("#4c331e")], (0.3, 1), 5, 24, 7)
+    drop(image)
     return grade(image, rng, "#fff0d8", 0.84, 0.95)
 
 
@@ -156,6 +158,7 @@ def ten_lots(rng):
     for index, (x, y) in enumerate(places):
         turn = rng.uniform(0, 6.28)
         shape = [(x + r * np.cos(turn + t), y + r * 0.72 * np.sin(turn + t)) for t, r in zip(np.linspace(0, 5.4, 6), rng.uniform(40, 58, 6))]
+        lift(image, f"lot-{index}")
         shadow(image, x + 7, y + 16, 54, 30, 0.6)
         clay = bgr("#c97f50") * rng.uniform(0.85, 1.15)
         fill_strokes(image, rng, shape, [clay * 1.12, clay * 0.75], (0.8, 0.5), 5, 34, 8)
@@ -167,12 +170,13 @@ def ten_lots(rng):
             brush(image, rng, (left, y - rng.uniform(6, 12)), (left + rng.uniform(-3, 6), y + rng.uniform(4, 11)), bgr("#1d120c"), 3, 0.95)
             if rng.random() < 0.6:
                 brush(image, rng, (left - 2, y - 7), (left + 8, y - 8), bgr("#1d120c"), 2.6, 0.95)
+        drop(image)
     shadow(image, 1304, 372, 70, 26, 0.6)
     fill_strokes(image, rng, [(1246, 362), (1262, 336), (1320, 330), (1366, 344), (1350, 376), (1280, 386)], [bgr("#b56f42"), bgr("#653720")], (1, 0.1), 5, 30, 8)
     light = np.zeros((H, W), np.float32)
     cv2.circle(light, (1240, 330), 260, 1.0, -1)
     light = cv2.GaussianBlur(light, (0, 0), 230)[..., None]
-    image = image * (0.42 + 1.3 * light) * (1 + light * (bgr("#ffd49a") - 0.6) * 0.6)
+    image = relight(image, lambda paint: paint * (0.42 + 1.3 * light) * (1 + light * (bgr("#ffd49a") - 0.6) * 0.6))
     flames(image, rng, 1250, 350, 18, 54, 18)
     return grade(image, rng, "#ffe9cc", 0.78, 0.95)
 

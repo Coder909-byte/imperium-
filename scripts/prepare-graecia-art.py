@@ -9,7 +9,7 @@ by this script. No real site is surveyed here.
 """
 import cv2
 import numpy as np
-from scene_paint import CART, H, W, bgr, brush, crop, fill_strokes, flames, grade, load, meadow, noise, remove, render, ridge, shadow, smoke, tent
+from scene_paint import CART, H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lift, load, meadow, noise, remove, render, ridge, shadow, smoke, tent
 
 STONE = [bgr("#e0cda6"), bgr("#bda57c"), bgr("#7d6a4f")]
 
@@ -192,6 +192,7 @@ def painting_on_the_ground(rng):
     cv2.fillPoly(mask, [np.round(panel * 16).astype(np.int32)], 1.0, cv2.LINE_AA, 4)
     image[:] = image * (1 - mask[..., None]) + laid * mask[..., None]
     for x, y, r, pips in ((880, 420, 24, 5), (960, 452, 26, 2), (820, 470, 25, 6)):
+        lift(image, f"die-{pips}")
         shadow(image, x + 6, y + r * 0.9, r * 1.4, 7, 0.6)
         fill_strokes(image, rng, [(x - r, y + r * 0.7), (x - r, y - r * 0.5), (x + r, y - r * 0.5), (x + r, y + r * 0.7)], [bgr("#f0e2c4"), bgr("#c8b48e")], (0, 1), 4, 20, 8)
         fill_strokes(image, rng, [(x - r, y - r * 0.5), (x - r * 0.5, y - r * 1.05), (x + r * 1.45, y - r * 1.05), (x + r, y - r * 0.5)], [bgr("#fff3d8")], (1, 0), 4, 20, 8)
@@ -199,6 +200,7 @@ def painting_on_the_ground(rng):
         spots = {2: [(-1, -1), (1, 1)], 5: [(-1, -1), (1, 1), (0, 0), (-1, 1), (1, -1)], 6: [(-1, -1), (-1, 0), (-1, 1), (1, -1), (1, 0), (1, 1)]}[pips]
         for px, py in spots:
             cv2.circle(image, (int(x + px * r * 0.5), int(y + r * 0.1 + py * r * 0.36)), 3, bgr("#2b1d12").tolist(), -1, cv2.LINE_AA)
+        drop(image)
     fill_strokes(image, rng, [(1010, 372), (1000, 326), (1050, 322), (1046, 370)], [bgr("#b56a3c"), bgr("#70391d")], (0, 1), 4, 20, 8)
     cv2.ellipse(image, (1025, 325), (25, 7), 0, 0, 360, bgr("#2c1610").tolist(), -1, cv2.LINE_AA)
     return grade(image, rng, "#fff0da", 0.84, 0.95)

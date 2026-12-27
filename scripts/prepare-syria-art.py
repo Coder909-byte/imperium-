@@ -8,7 +8,7 @@ Palmyra's columns, the siege, the camel and the river are drawn by this script.
 """
 import cv2
 import numpy as np
-from scene_paint import CART, H, W, bgr, brush, crop, fill_strokes, flames, grade, load, masonry, remove, render, ridge, shadow, smoke
+from scene_paint import CART, H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lift, load, masonry, relight, remove, render, ridge, shadow, smoke
 
 SAND = [bgr("#f0d5a2"), bgr("#d6b27c"), bgr("#a07a4c")]
 WOOD = [bgr("#8a6440"), bgr("#5a3d25"), bgr("#3a2717")]
@@ -97,12 +97,17 @@ def false_emperor(rng):
     image[street:] = floor
     for depth in (0.12, 0.34, 0.62):
         brush(image, rng, (0, street + 216 * depth), (W, street + 216 * depth), bgr("#22243a"), 3, 0.5)
+    lift(image, "cart")
     shadow(image, 800, 574, 250, 18, 0.7)
     fill_strokes(image, rng, [(600, 540), (612, 500), (990, 500), (1002, 540)], WOOD, (1, 0), 6, 80, 7)
+    drop(image)
     for x in (650, 950):
+        lift(image, "wheel" if x == 650 else "wheel-far")
         cv2.circle(image, (x, 540), 44, bgr("#241509").tolist(), 9, cv2.LINE_AA)
         for t in np.linspace(0, np.pi, 5)[:-1]:
             brush(image, rng, (x - 42 * np.cos(t), 540 - 42 * np.sin(t)), (x + 42 * np.cos(t), 540 + 42 * np.sin(t)), WOOD[0], 5, 1)
+        drop(image)
+    lift(image, "cloak")
     brush(image, rng, (800, 504), (800, 250), WOOD[1], 11, 1)
     brush(image, rng, (740, 300), (860, 300), WOOD[1], 9, 1)
     fill_strokes(image, rng, [(722, 318), (742, 292), (784, 274), (816, 274), (858, 292), (878, 318), (886, 400), (926, 502), (674, 502), (714, 400)], [bgr("#7f2a72"), bgr("#a2458c"), bgr("#4c1645")], (0.12, 1), 8, 90, 8)
@@ -112,6 +117,7 @@ def false_emperor(rng):
     for t in np.linspace(np.pi * 0.95, np.pi * 0.05, 11):
         x, y = 800 + 34 * np.cos(t), 250 - 20 * np.sin(t)
         fill_strokes(image, rng, [(x - 9, y + 5), (x, y - 14), (x + 9, y + 5)], [bgr("#e2bb58"), bgr("#a57b2c")], (0, 1), 3, 10, 8)
+    drop(image)
     for x, y in ((330, 400), (470, 424), (1130, 424), (1280, 400), (180, 420), (1430, 420)):
         brush(image, rng, (x, y + 4), (x + 5, 566), WOOD[1], 8, 1)
         flames(image, rng, x, y, 26, 62, 26)
@@ -165,12 +171,14 @@ def insult_on_the_wall(rng):
         fill_strokes(image, rng, [(x - 11, 330), (x - 11, 266), (x + 11, 266), (x + 11, 330)], [bgr("#2b1a0d")], (0, 1), 5, 24, 8)
     # One arrow, still rising, aimed at the gap where the voice came from.
     a, b = np.array([540.0, 566.0]), np.array([770.0, 330.0])
+    lift(image, "arrow")
     brush(image, rng, a, b, bgr("#f1dfb4"), 6, 1)
     fill_strokes(image, rng, [b + (-9, -3), b + (24, -26), b + (5, 10)], [bgr("#d8dddd"), bgr("#7d8688")], (1, -1), 3, 16, 9)
     for t in (0.0, 0.05, 0.1):
         p = a + (b - a) * t
         brush(image, rng, p, p + (-24, 4), bgr("#a3342b"), 5, 1)
         brush(image, rng, p, p + (-2, 26), bgr("#a3342b"), 5, 1)
+    drop(image)
     return grade(image, rng, "#fff1da", 0.86, 0.95)
 
 
@@ -189,9 +197,11 @@ def camel_at_the_river(rng):
     fill_strokes(image, rng, [(980, 402), (1010, 440), (1330, 440), (1376, 396), (1300, 418), (1060, 420)], WOOD, (1, 0), 6, 60, 7)
     brush(image, rng, (1120, 418), (1190, 366), WOOD[0], 5, 1)
     hide, dark = [bgr("#d8a869"), bgr("#b98549"), bgr("#7c5429")], bgr("#4a2f17")
-    shadow(image, 560, 584, 230, 18, 0.65)
     for x, lean in ((452, -4), (492, 6), (640, -5), (676, 6)):
+        lift(image, f"camel-leg-{x}")
         fill_strokes(image, rng, [(x - 13, 440), (x - 8 + lean, 516), (x - 11 + lean, 582), (x + 13 + lean, 582), (x + 8 + lean, 516), (x + 15, 440)], hide, (0, 1), 5, 46, 8)
+        drop(image)
+    lift(image, "camel")
     body = [(420, 410), (452, 372), (500, 366), (536, 312), (578, 300), (612, 330), (640, 368), (690, 384), (708, 420), (680, 466), (560, 480), (452, 466)]
     fill_strokes(image, rng, body, hide, (1, 0.15), 7, 54, 8)
     neck = [(676, 440), (690, 384), (724, 404), (760, 372), (770, 296), (764, 262), (796, 260), (806, 318), (798, 392), (756, 446), (706, 462)]
@@ -205,8 +215,13 @@ def camel_at_the_river(rng):
     brush(image, rng, (494, 404), (532, 448), bgr("#dcb457"), 5, 1); brush(image, rng, (532, 448), (600, 448), bgr("#dcb457"), 5, 1); brush(image, rng, (600, 448), (646, 404), bgr("#dcb457"), 5, 1)
     for a, b in (((788, 288), (700, 380)), ((770, 286), (800, 292)), ((800, 292), (806, 250))):
         brush(image, rng, a, b, bgr("#b5472f"), 4, 1)
-    grey = image.mean(axis=2, keepdims=True)
-    image = (grey + (image - grey) * 0.72) * bgr("#a3b2d6")
+    drop(image)
+
+    def moonlight(paint):
+        grey = paint.mean(axis=2, keepdims=True)
+        return (grey + (paint - grey) * 0.72) * bgr("#a3b2d6")
+
+    image = relight(image, moonlight)
     for x, y in rng.random((90, 2)) * (W, 170):
         cv2.circle(image, (int(x), int(y)), 1, (np.array([0.8, 0.78, 0.72]) * rng.uniform(0.4, 1)).tolist(), -1, cv2.LINE_AA)
     return grade(image, rng, "#ffffff", 0.74, 1.0)

@@ -9,7 +9,7 @@ real site is surveyed here.
 """
 import cv2
 import numpy as np
-from scene_paint import CART, H, W, bgr, brush, crop, fill_strokes, flames, grade, load, meadow, noise, remove, render, ridge, shadow, smoke, tent
+from scene_paint import CART, H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lift, load, meadow, noise, relight, remove, render, ridge, shadow, smoke, tent
 
 
 def fir(image, rng, x, y, height, tone=1.0):
@@ -31,6 +31,7 @@ def mountain_pass(rng):
         away = abs(x - 800) / 800
         fir(image, rng, x, 470 + 60 * away + rng.uniform(-10, 14), 90 + 190 * away * rng.uniform(0.7, 1.1), 0.75 + 0.4 * (1 - away))
     x, y = 960, 636
+    lift(image, "mushroom")
     shadow(image, x + 10, y, 90, 15, 0.7)
     fill_strokes(image, rng, [(x - 26, y), (x - 20, y - 112), (x + 22, y - 112), (x + 30, y)], [bgr("#efe0c2"), bgr("#cdb48c"), bgr("#8d7654")], (0.03, 1), 5, 40, 7)
     dome = [(x + 112 * np.cos(t), y - 104 - 88 * np.sin(t)) for t in np.linspace(0, np.pi, 30)]
@@ -44,6 +45,7 @@ def mountain_pass(rng):
             brush(image, rng, (left, y + row), (left + rng.uniform(1, 7), y + row + rng.uniform(7, 11)), bgr("#2f1a0e"), 2.4, 0.95)
             if rng.random() < 0.55:
                 brush(image, rng, (left + 7, y + row), (left + 4, y + row + 10), bgr("#2f1a0e"), 2, 0.95)
+    drop(image)
     return grade(image, rng, "#fff3e2", 0.82, 0.95)
 
 
@@ -136,14 +138,16 @@ def captive_hut(rng):
     fill_strokes(image, rng, [(620, 462), (640, 440), (770, 440), (764, 462)], [bgr("#ead9b4"), bgr("#c7b186")], (1, 0), 4, 40, 7)
     for y in (446, 452, 457):
         brush(image, rng, (650, y), (rng.uniform(730, 756), y), bgr("#3c2a18"), 1.8, 0.8)
+    lift(image, "goblet")
     silver = [bgr("#dcd6c6"), bgr("#97938a"), bgr("#55524c")]
     fill_strokes(image, rng, [(846, 456), (858, 448), (858, 424), (838, 404), (836, 374), (896, 374), (894, 404), (874, 424), (874, 448), (888, 456)], silver, (0, 1), 4, 22, 9)
     cv2.ellipse(image, (866, 375), (29, 7), 0, 0, 360, bgr("#2c2119").tolist(), -1, cv2.LINE_AA)
+    drop(image)
     fill_strokes(image, rng, [(560, 450), (556, 436), (600, 434), (618, 442), (600, 452)], [bgr("#a5673d"), bgr("#6b3e22")], (1, 0), 4, 20, 8)
     light = np.zeros((H, W), np.float32)
     cv2.circle(light, (612, 420), 150, 1.0, -1)
     light = cv2.GaussianBlur(light, (0, 0), 170)[..., None]
-    image = image * (0.62 + 1.9 * light) * (1 - light * 0.2 + light * bgr("#ffcf8a") * 0.3)
+    image = relight(image, lambda paint: paint * (0.62 + 1.9 * light) * (1 - light * 0.2 + light * bgr("#ffcf8a") * 0.3))
     image[96:286, 966:1184] *= 1.7
     flames(image, rng, 614, 440, 13, 40, 14)
     return grade(image, rng, "#ffe9cc", 0.64, 0.95)

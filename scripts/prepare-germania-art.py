@@ -8,7 +8,7 @@ a museum photograph. Trees, wagons, fort, tent and finds are drawn here.
 """
 import cv2
 import numpy as np
-from scene_paint import H, W, bgr, brush, crop, fill_strokes, flames, grade, lamp, load, meadow, noise, render, ridge, shadow, smoke
+from scene_paint import H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lamp, lift, load, meadow, noise, relight, render, ridge, shadow, smoke
 
 WOOD = [bgr("#8a6440"), bgr("#5d4029"), bgr("#38261a")]
 BARK = [bgr("#6f6252"), bgr("#463c31"), bgr("#28221c")]
@@ -122,12 +122,18 @@ def wagons_in_the_forest(rng):
             wide = 185 + (y - 470) * 1.25
             brush(image, rng, (795 + side * wide, y), (795 + side * (wide + 9), y + 8), bgr("#46382a"), 5 + (y - 470) * 0.05, 0.7)
     wagon(image, rng, 640, 470, 46)
+    lift(image, "wagon-far")
     wagon(image, rng, 930, 486, 62, 1.0, ("#a3563c", "#8d8168", "#c0a066"))
+    drop(image)
+    lift(image, "wagon")
     wagon(image, rng, 640, 552, 104, 1.0, ("#8d8168", "#5f6f73", "#a3563c"))
+    drop(image)
     # A child's toy horse on wheels, dropped in the ruts.
+    lift(image, "toy-horse")
     fill_strokes(image, rng, [(998, 572), (1002, 552), (1030, 550), (1036, 534), (1050, 536), (1046, 556), (1044, 572)], [bgr("#c08a52"), bgr("#84562e")], (1, 0.1), 4, 18, 9)
     for x in (1004, 1040):
         cv2.circle(image, (x, 577), 7, WOOD[2].tolist(), -1, cv2.LINE_AA)
+    drop(image)
     return grade(image, rng, "#fbf4e2", 0.84, 0.9)
 
 
@@ -140,6 +146,7 @@ def storm_in_the_trees(rng):
         a = np.array([x, foot], float)
         b = a + long * np.array([np.cos(turn), -np.sin(turn)])
         up = np.array([np.sin(turn), np.cos(turn)]) * wide / 2
+        lift(image, f"tree-{x}")
         shadow(image, x + long * 0.42, foot + 14, long * 0.45, 18, 0.5)
         fill_strokes(image, rng, [a - up, a + up, b + up * 0.5, b - up * 0.5], BARK, b - a, 6, 90, 8)
         for _ in range(16):
@@ -150,6 +157,7 @@ def storm_in_the_trees(rng):
             brush(image, rng, p, p + rng.uniform(-26, 26, 2), bgr("#46583a") * rng.uniform(0.6, 1.2), 5, 0.9)
         for _ in range(9):
             brush(image, rng, a, a + (-rng.uniform(10, 46), rng.uniform(-22, 22)), bgr("#b08d5d"), 5, 1)
+        drop(image)
     for x, y, turn in ((520, 566, 0.5), (930, 520, -0.4), (1090, 570, 0.2)):
         box = cv2.boxPoints(((x, y), (56, 92), np.degrees(turn) + 70))
         shadow(image, x + 6, y + 18, 58, 14, 0.5)
@@ -208,12 +216,14 @@ def fort_at_night(rng):
     fill_strokes(image, rng, [(816, 452), (816, 318), (858, 334), (858, 470)], [bgr("#6d543b"), bgr("#46341f")], (0, 1), 5, 50, 8)
     # The curved horn of a Roman trumpeter, larger than life in the grass.
     loop = [(800 + 118 * np.cos(t), 512 - 64 * np.sin(t)) for t in np.linspace(-0.35, np.pi * 1.45, 34)]
+    lift(image, "horn")
     shadow(image, 800, 574, 170, 14, 0.55)
     for index, (a, b) in enumerate(zip(loop, loop[1:])):
         brush(image, rng, a, b, BRONZE[1], 17 - index * 0.32, 1)
         brush(image, rng, np.array(a) - (0, 4), np.array(b) - (0, 4), BRONZE[0] * 1.15, 6 - index * 0.1, 0.95)
     fill_strokes(image, rng, [(900, 524), (924, 542), (972, 590), (882, 592)], BRONZE, (1, 1), 6, 40, 9)
     brush(image, rng, (700, 478), (912, 552), WOOD[1], 8, 1)
+    drop(image)
     for _ in range(900):
         x, y, reach = rng.uniform(-60, W), rng.uniform(-30, H), rng.uniform(16, 40)
         brush(image, rng, (x, y), (x - reach * 0.4, y + reach), bgr("#9fb0cc"), 1.4, 0.22)
@@ -233,6 +243,7 @@ def mask_in_the_ground(rng):
     face = [(800 + 132 * np.cos(a) * (1 - 0.13 * np.sin(a)), 316 + 186 * np.sin(a)) for a in t]
     pit = [(800 + 236 * np.cos(a), 330 + 246 * np.sin(a)) for a in t]
     fill_strokes(image, rng, pit, [bgr("#4a3422"), bgr("#33231a")], lambda p: (-(p[1] - 330), p[0] - 800), 9, 60, 7)
+    lift(image, "mask")
     shadow(image, 822, 344, 146, 190, 0.6)
     fill_strokes(image, rng, face, [bgr("#b9bdb4"), bgr("#8f918a"), bgr("#5f5d57")], lambda p: ((p[1] - 316) * 0.4, 100), 7, 44, 9)
     for _ in range(80):
@@ -251,6 +262,7 @@ def mask_in_the_ground(rng):
     brush(image, rng, (762, 410), (838, 410), dark, 8, 1)
     brush(image, rng, (770, 424), (830, 424), light, 6, 0.5)
     brush(image, rng, (704, 226), (900, 226), bgr("#d7d9cf"), 6, 0.55)
+    drop(image)
     for x, y, metal in ((430, 220, SILVER), (500, 420, SILVER), (380, 500, BRONZE), (560, 550, SILVER), (1130, 190, BRONZE), (1210, 380, SILVER), (1080, 520, SILVER), (1300, 520, BRONZE), (560, 130, BRONZE)):
         shadow(image, x + 5, y + 8, 31, 24, 0.6)
         ring = [(x + 28 * np.cos(a), y + 25 * np.sin(a)) for a in np.linspace(0, 2 * np.pi, 22)]
@@ -260,7 +272,7 @@ def mask_in_the_ground(rng):
     light_mask = np.zeros((H, W), np.float32)
     cv2.circle(light_mask, (780, 290), 340, 1.0, -1)
     light_mask = cv2.GaussianBlur(cv2.resize(light_mask, (W // 4, H // 4)), (0, 0), 55)
-    image *= 0.62 + 0.6 * cv2.resize(light_mask, (W, H))[..., None]
+    image = relight(image, lambda paint: paint * (0.62 + 0.6 * cv2.resize(light_mask, (W, H))[..., None]))
     return grade(image, rng, "#fff2df", 0.8, 0.95)
 
 

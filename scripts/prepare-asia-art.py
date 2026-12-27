@@ -8,7 +8,7 @@ sources. The temple, workshop, theatre and crowd are drawn by this script.
 """
 import cv2
 import numpy as np
-from scene_paint import CART, H, W, bgr, brush, crop, fill_strokes, flames, grade, load, masonry, noise, remove, render, ridge, shadow
+from scene_paint import CART, H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lift, load, masonry, noise, remove, render, ridge, shadow, relight
 
 MARBLE = [bgr("#f3ead6"), bgr("#dccfb2"), bgr("#ab9b7d")]
 SILVER = [bgr("#f0f3f2"), bgr("#b4bfc3"), bgr("#6d7a82")]
@@ -99,7 +99,9 @@ def silver_workshop(rng):
     wear = crop(load("room"), 280, 1020, 300).mean(axis=2, keepdims=True)
     image *= np.clip(1 + (wear - wear.mean()) * 0.8, 0.7, 1.3)
     brush(image, rng, (-10, 442), (W + 10, 442), bgr("#c79a62"), 6, 0.8)
+    lift(image, "silver-shrine")
     shrine(image, rng, 800, 552, 290)
+    drop(image)
     for x, y, tall in ((500, 540, 130), (1086, 536, 120)):
         shrine(image, rng, x, y, tall)
     # Hammer, scraps of sheet silver, and the small furnace that lights the room.
@@ -115,7 +117,7 @@ def silver_workshop(rng):
     glow = np.zeros((H, W), np.float32)
     cv2.circle(glow, (1000, 400), 420, 1.0, -1)
     glow = cv2.GaussianBlur(cv2.resize(glow, (W // 4, H // 4)), (0, 0), 60)
-    image *= 0.55 + 0.75 * cv2.resize(glow, (W, H))[..., None]
+    image = relight(image, lambda paint: paint * (0.55 + 0.75 * cv2.resize(glow, (W, H))[..., None]))
     return grade(image, rng, "#ffefd6", 0.78, 0.95)
 
 
@@ -193,6 +195,7 @@ def the_clerk_speaks(rng):
     shadow(image, 800, 590, 330, 24, 0.5)
     masonry(image, rng, [(560, 640), (560, 500), (1040, 500), (1040, 640)], MARBLE, 42, 120, "#8c7c60")
     fill_strokes(image, rng, [(540, 506), (560, 478), (1040, 478), (1060, 506)], MARBLE, (1, 0), 5, 90, 8)
+    lift(image, "clerk")
     shadow(image, 812, 482, 56, 7, 0.6)
     robe = [(766, 484), (770, 380), (780, 322), (800, 304), (826, 308), (842, 336), (848, 400), (850, 484)]
     fill_strokes(image, rng, robe, [bgr("#f7f0de"), bgr("#e4d8bd"), bgr("#b3a486")], (0.12, 1), 5, 54, 9)
@@ -205,6 +208,7 @@ def the_clerk_speaks(rng):
     fill_strokes(image, rng, [(794, 308), (794, 292), (812, 292), (812, 308)], [bgr("#a87350")], (0, 1), 4, 14, 9)
     cv2.ellipse(image, (803, 272), (17, 22), 0, 0, 360, bgr("#b57e58").tolist(), -1, cv2.LINE_AA)
     fill_strokes(image, rng, [(784, 268), (788, 250), (804, 245), (820, 252), (821, 264), (806, 258)], [bgr("#5a4634"), bgr("#3a2b1e")], (1, 0.1), 4, 14, 9)
+    drop(image)
     return grade(image, rng, "#fff0da", 0.9, 0.95)
 
 

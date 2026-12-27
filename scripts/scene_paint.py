@@ -135,7 +135,49 @@ def smoke(image, rng, x, y, width, height, colour="#2b2623", strength=0.8, lean=
     image[:] = image * (1 - mask[..., None]) + np.clip(light, 0, 1) * mask[..., None]
 
 
+class Parts:
+    """Objects lifted off the painting so the scene can move them.
+
+    A scene is painted twice from one seed, with each lifted object laid once on
+    black and once on white. The difference is its exact transparency, and the
+    painting itself comes out without it.
+    """
+    ground = None      # 0.0 or 1.0 while painting, None when nothing is lifted
+    on_black = {}
+    done = {}          # name -> [colour, alpha]
+    finish = None
+    _saved = None
+
+
+def lift(image, name):
+    if Parts.ground is None:
+        return
+    Parts._saved = (name, image.copy())
+    image[:] = Parts.ground
+
+
+def drop(image):
+    if Parts.ground is None:
+        return
+    name, before = Parts._saved
+    if Parts.ground == 0.0:
+        Parts.on_black[name] = image.copy()
+    else:
+        black = Parts.on_black[name]
+        alpha = np.clip(1 - (image - black).mean(axis=2, keepdims=True), 0, 1)
+        Parts.done[name] = [np.clip(black / np.maximum(alpha, 1e-3), 0, 1), alpha]
+    image[:] = before
+
+
+def relight(image, change):
+    """Apply a late change of light to the painting and to its lifted parts."""
+    for part in Parts.done.values():
+        part[0] = change(part[0])
+    return change(image)
+
+
 def grade(image, rng, tint="#ffffff", gamma=1.0, saturation=1.0):
+    Parts.finish = (tint, gamma, saturation)
     image = np.clip(image, 0, 1) ** gamma
     grey = image.mean(axis=2, keepdims=True)
     image = (grey + (image - grey) * saturation) * bgr(tint)
@@ -215,6 +257,23 @@ def render(planes, seed):
     for index, (name, paint) in enumerate(planes.items()):
         if len(sys.argv) > 2 and name not in sys.argv[2:]:
             continue
-        result = paint(np.random.default_rng(seed + index))
+        Parts.on_black, Parts.done = {}, {}
+        for Parts.ground in (0.0, 1.0):
+            result = paint(np.random.default_rng(seed + index))
         cv2.imwrite(str(output / f"{name}.png"), np.round(result * 255).astype(np.uint8))
+        for part, (colour, alpha) in Parts.done.items():
+            save_part(output / f"{name}--{part}.png", colour, alpha)
         print(name, flush=True)
+
+
+def save_part(path, colour, alpha):
+    """Crop a lifted object, grade it like its painting, and note where it sat."""
+    tint, gamma, saturation = Parts.finish
+    colour = np.clip(colour, 0, 1) ** gamma
+    grey = colour.mean(axis=2, keepdims=True)
+    colour = np.clip((grey + (colour - grey) * saturation) * bgr(tint), 0, 1)
+    ys, xs = np.where(alpha[..., 0] > 0.03)
+    x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
+    cut = np.dstack([colour, alpha])[y0:y1, x0:x1]
+    cv2.imwrite(str(path), np.round(cut * 255).astype(np.uint8))
+    path.with_suffix(".txt").write_text(f"{x0} {y0} {x1 - x0} {y1 - y0}\n")
