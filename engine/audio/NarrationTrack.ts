@@ -1,7 +1,7 @@
 import { Howl } from "howler";
 
 export interface BeatNarration { asset: string; durationMs: number }
-export type NarrationStatus = "fallback" | "loading" | "playing" | "ended" | "failed";
+export type NarrationStatus = "fallback" | "loading" | "playing" | "paused" | "ended" | "failed";
 export const NARRATION_LOAD_TIMEOUT_MS = 8000;
 
 /** One disposable Howl per beat visit. Unloading also removes queued
@@ -38,6 +38,28 @@ export class NarrationTrack {
     this.enabled = enabled;
     this.cancel();
     this.start();
+  }
+
+  /** Holds the voice mid-sentence. The lost-end guard waits with it. */
+  pause(): void {
+    if (this.destroyed || !this.sound?.playing()) return;
+    this.sound.pause();
+    clearTimeout(this.timer);
+    this.onStatus(this.beatId, "paused");
+  }
+
+  /** Picks up where pause() stopped. False when nothing was waiting. */
+  resume(): boolean {
+    if (this.destroyed || !this.sound || this.sound.state() !== "loaded" || this.sound.playing()) return false;
+    this.sound.play();
+    return true;
+  }
+
+  /** Share of the current recording already spoken, 0 to 1. */
+  progress(): number {
+    if (!this.sound || !this.recording) return 0;
+    const at: unknown = this.sound.seek();
+    return typeof at === "number" ? Math.min(1, (at * 1000) / this.recording.durationMs) : 0;
   }
 
   private start(): void {

@@ -23,7 +23,11 @@
       "narration_the_king_on_the_ground": "dacia/audio/narration-the-king-on-the-ground.mp3",
       "narration_the_guest_who_would_not_talk": "dacia/audio/narration-the-guest-who-would-not-talk.mp3",
       "narration_twenty_piers": "dacia/audio/narration-twenty-piers.mp3",
-      "narration_gold_under_the_river": "dacia/audio/narration-gold-under-the-river.mp3"
+      "narration_gold_under_the_river": "dacia/audio/narration-gold-under-the-river.mp3",
+      "march": "shared/audio/march.mp3",
+      "fire": "shared/audio/fire.mp3",
+      "night": "shared/audio/night.mp3",
+      "river": "shared/audio/river.mp3"
     },
     "planes": [
       {
@@ -33,7 +37,61 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sway",
+            "x": 250,
+            "y": 400,
+            "rx": 280,
+            "ry": 150,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1340,
+            "y": 400,
+            "rx": 280,
+            "ry": 150,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 430,
+            "rx": 700,
+            "ry": 70,
+            "strength": 0.9,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "leaves",
+            "x": 1000,
+            "y": 300,
+            "width": 700,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 700,
+            "y": 560,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "field-hospital",
@@ -42,7 +100,68 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "cloth",
+            "x": 870,
+            "y": 525,
+            "rx": 280,
+            "ry": 55,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1425,
+            "y": 490,
+            "rx": 50,
+            "ry": 60,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 800,
+            "y": 380,
+            "rx": 860,
+            "ry": 70,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 1425,
+            "y": 512,
+            "width": 34,
+            "size": 0.7
+          },
+          {
+            "kind": "embers",
+            "x": 1425,
+            "y": 500,
+            "width": 40,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 1425,
+            "y": 470,
+            "width": 30,
+            "size": 1.3
+          }
+        ]
       },
       {
         "id": "roman-camp",
@@ -51,7 +170,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 400,
+            "rx": 850,
+            "ry": 60,
+            "strength": 0.6,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 850,
+            "ry": 130,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 560,
+            "y": 400,
+            "width": 30,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 1110,
+            "y": 400,
+            "width": 30,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 540,
+            "width": 400,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "captive-hut",
@@ -60,7 +231,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 640,
+            "y": 440,
+            "rx": 330,
+            "ry": 200,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 606,
+            "y": 430,
+            "rx": 26,
+            "ry": 34,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 1070,
+            "y": 190,
+            "rx": 130,
+            "ry": 110,
+            "strength": 0.9,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 604,
+            "y": 446,
+            "width": 8,
+            "size": 0.28
+          },
+          {
+            "kind": "motes",
+            "x": 640,
+            "y": 350,
+            "width": 260,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 606,
+            "y": 405,
+            "width": 8,
+            "size": 0.5
+          }
+        ]
       },
       {
         "id": "great-bridge",
@@ -69,7 +292,73 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 800,
+            "y": 540,
+            "rx": 860,
+            "ry": 160,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 150,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 900,
+            "y": 350,
+            "rx": 800,
+            "ry": 50,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 800,
+            "y": 520,
+            "width": 600,
+            "size": 1
+          },
+          {
+            "kind": "splash",
+            "x": 300,
+            "y": 575,
+            "width": 60,
+            "size": 0.8
+          },
+          {
+            "kind": "splash",
+            "x": 525,
+            "y": 540,
+            "width": 50,
+            "size": 0.7
+          },
+          {
+            "kind": "splash",
+            "x": 720,
+            "y": 515,
+            "width": 40,
+            "size": 0.6
+          },
+          {
+            "kind": "birds",
+            "x": 1000,
+            "y": 110,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "hidden-river",
@@ -78,7 +367,84 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 860,
+            "y": 150,
+            "rx": 170,
+            "ry": 90,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "water",
+            "x": 850,
+            "y": 580,
+            "rx": 470,
+            "ry": 120,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 162,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 200,
+            "y": 390,
+            "rx": 280,
+            "ry": 120,
+            "strength": 0.7,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1450,
+            "y": 390,
+            "rx": 250,
+            "ry": 120,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 800,
+            "y": 176,
+            "width": 50,
+            "size": 0.8
+          },
+          {
+            "kind": "embers",
+            "x": 860,
+            "y": 160,
+            "width": 200,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 930,
+            "y": 130,
+            "width": 60,
+            "size": 1.6
+          },
+          {
+            "kind": "glint",
+            "x": 830,
+            "y": 580,
+            "width": 240,
+            "size": 1
+          }
+        ]
       }
     ]
   },
@@ -95,17 +461,61 @@
       "camera": {
         "from": {
           "x": -0.14,
-          "y": -0.02,
+          "y": -0.493,
           "scale": 1.02
         },
         "x": -0.04,
-        "y": -0.3,
-        "scale": 1.16,
+        "y": -0.613,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -259.2,
+          "y": 277.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 8,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -561.6,
+            "dy": 43.2,
+            "delayMs": 0,
+            "durationMs": 11000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 378.0,
+          "y": 310.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 356.4,
+            "dy": 0.0,
+            "delayMs": 500,
+            "durationMs": 6000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -120,15 +530,59 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.22,
+        "bedIntensity": 0.16,
         "narration": {
           "asset": "narration_a_message_on_a_mushroom",
           "durationMs": 36475,
           "transcriptSha256": "0eab98171a6049ecc56c12ceb5896b104b36ca9ff403f3a359b178aef411fd12"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "props": [
+        {
+          "id": "mushroom",
+          "asset": "dacia/mountain-pass--mushroom.webp",
+          "x": 960.5,
+          "y": 649.4,
+          "width": 229,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.93
+          ],
+          "enter": {
+            "scale": 0.12,
+            "rotation": -14,
+            "delayMs": 900,
+            "durationMs": 1600,
+            "ease": "back.out"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 0.8,
+            "periodMs": 4300
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "mushroom",
+          "x": 960,
+          "y": 480,
+          "title": "Written in Latin",
+          "text": "Dio says the message was in Latin letters and came from the Buri and other allies. He does not say how they fitted it on. We have drawn the mushroom far too big, so that you can see it at all.",
+          "prop": "mushroom"
+        },
+        {
+          "id": "pass",
+          "x": 700,
+          "y": 430,
+          "title": "Why march at all",
+          "text": "Rome had been paying the Dacians a yearly sum. Trajan added up what it cost, saw the king growing stronger on the money, and went north."
+        }
+      ]
     },
     {
       "id": "the-emperors-clothes",
@@ -142,12 +596,12 @@
       "camera": {
         "from": {
           "x": 0.12,
-          "y": -0.1,
-          "scale": 1.03
+          "y": -0.119,
+          "scale": 1.02
         },
         "x": -0.1,
-        "y": -0.2,
-        "scale": 1.1,
+        "y": -0.239,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
@@ -155,7 +609,7 @@
       "actors": [
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": -560,
           "y": 235,
           "scale": 0.2,
@@ -170,11 +624,18 @@
               90
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -410.4,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 8500,
+            "then": "idle"
           }
         },
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": 390,
           "y": 250,
           "scale": 0.2,
@@ -189,6 +650,13 @@
               90
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": 388.8,
+            "dy": 0.0,
+            "delayMs": 900,
+            "durationMs": 8500,
+            "then": "idle"
           }
         }
       ],
@@ -206,15 +674,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.3,
+        "bedIntensity": 0.22,
         "narration": {
           "asset": "narration_the_emperors_clothes",
           "durationMs": 40400,
           "transcriptSha256": "8585b25f0ce345d9dfa59ddbba98b6bca35cac8ac95ede8e25e404a5dbf9323b"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "fire"
+      },
+      "hotspots": [
+        {
+          "id": "bandages",
+          "x": 860,
+          "y": 525,
+          "title": "The emperor’s wardrobe",
+          "text": "The purple strips on the line are ours. Dio only says that Trajan did not spare his own clothes. He does not say how many bandages one emperor makes."
+        },
+        {
+          "id": "altar",
+          "x": 1425,
+          "y": 560,
+          "title": "An altar for the dead",
+          "text": "Trajan ordered an altar for the men who had died, with rites to be held there every year. The famous monument at Adamclisi is often linked with these wars, but not certainly with this battle."
+        }
+      ]
     },
     {
       "id": "the-king-on-the-ground",
@@ -241,7 +726,7 @@
       "actors": [
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": -330,
           "y": 185,
           "scale": 0.18,
@@ -256,11 +741,18 @@
               100
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -356.4,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 9000,
+            "then": "idle"
           }
         },
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": 330,
           "y": 185,
           "scale": 0.18,
@@ -275,6 +767,132 @@
               100
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": 356.4,
+            "dy": 0.0,
+            "delayMs": 500,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -10.8,
+          "y": 169.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 21.6,
+            "dy": -64.8,
+            "delayMs": 2500,
+            "durationMs": 7000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -10.8,
+          "y": 169.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 21.6,
+            "dy": -64.8,
+            "delayMs": 2500,
+            "durationMs": 7000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -10.8,
+          "y": 169.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 21.6,
+            "dy": -64.8,
+            "delayMs": 2500,
+            "durationMs": 7000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -10.8,
+          "y": 169.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 21.6,
+            "dy": -64.8,
+            "delayMs": 2500,
+            "durationMs": 7000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -10.8,
+          "y": 169.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 21.6,
+            "dy": -64.8,
+            "delayMs": 2500,
+            "durationMs": 7000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -10.8,
+          "y": 169.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 21.6,
+            "dy": -64.8,
+            "delayMs": 2500,
+            "durationMs": 7000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -10.8,
+          "y": 169.6,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 21.6,
+            "dy": -64.8,
+            "delayMs": 2500,
+            "durationMs": 7000,
+            "then": "idle"
           }
         }
       ],
@@ -292,15 +910,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.28,
+        "bedIntensity": 0.14,
         "narration": {
           "asset": "narration_the_king_on_the_ground",
           "durationMs": 38075,
           "transcriptSha256": "706b8b8de00094b409ff27917b98cfe949ed55b3274fd3af32d27eb09d7fcef3"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "weapons",
+          "x": 800,
+          "y": 560,
+          "title": "Everything on the ground",
+          "text": "The terms were hard: hand over weapons, siege engines, the engineers and all deserters, and pull down the forts. Decebalus agreed to all of it. He kept very little of it."
+        },
+        {
+          "id": "towers",
+          "x": 910,
+          "y": 390,
+          "title": "The lost standard",
+          "text": "In the mountain forts Trajan found a Roman standard taken from an earlier army. For a legion, that was about the most embarrassing thing there was to lose."
+        }
+      ]
     },
     {
       "id": "the-guest-who-would-not-talk",
@@ -314,17 +949,45 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": -0.05,
+          "y": -0.385,
           "scale": 1.02
         },
         "x": 0.02,
-        "y": -0.2,
-        "scale": 1.12,
+        "y": -0.505,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_blue",
+          "clip": "idle",
+          "x": 226.8,
+          "y": 337.0,
+          "scale": 0.819,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -410.4,
+          "y": 347.8,
+          "scale": 0.807,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 8000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -343,14 +1006,66 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.16,
+        "bedIntensity": 0.18,
         "narration": {
           "asset": "narration_the_guest_who_would_not_talk",
           "durationMs": 39625,
           "transcriptSha256": "81f45354eed8921bf3d1cff0c3ef75c2a1cb04c2df5c543d05c22151aa6a9950"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "props": [
+        {
+          "id": "goblet",
+          "asset": "dacia/captive-hut--goblet.webp",
+          "x": 866.5,
+          "y": 413.5,
+          "width": 65,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "cup",
+          "x": 866,
+          "y": 420,
+          "title": "The way out",
+          "text": "Longinus had agreed to nothing and could not be rescued. The poison took away the only thing Decebalus had to bargain with.",
+          "prop": "goblet"
+        },
+        {
+          "id": "letter",
+          "x": 705,
+          "y": 447,
+          "title": "A letter for Trajan",
+          "text": "He promised to help win peace and wrote to Trajan, so that the king would let his freedman carry the letter. That got the freedman safely away before the night."
+        }
+      ],
+      "choice": {
+        "prompt": "Decebalus offers to swap you for land and money. You are Longinus, and you know Trajan’s plans. What do you do?",
+        "options": [
+          {
+            "label": "Talk, and hope for mercy",
+            "reply": "Dio says he was questioned about Trajan’s plans in public and gave nothing away. Talking might have saved him. It would have cost the army more.",
+            "happened": false
+          },
+          {
+            "label": "Wait to be exchanged",
+            "reply": "Trajan answered carefully, as if Longinus mattered neither too much nor too little. That could have gone on for a long time.",
+            "happened": false
+          },
+          {
+            "label": "End the bargaining yourself",
+            "reply": "That is what he did. He got his freedman out of reach first, and then drank the poison at night.",
+            "happened": true
+          }
+        ]
       }
     },
     {
@@ -375,7 +1090,168 @@
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -540.0,
+          "y": -172.8,
+          "scale": 0.154,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 0,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -442.8,
+          "y": -159.8,
+          "scale": 0.146,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 310,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -345.6,
+          "y": -148.0,
+          "scale": 0.142,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 620,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -248.4,
+          "y": -135.0,
+          "scale": 0.134,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 930,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -151.2,
+          "y": -123.1,
+          "scale": 0.129,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 1240,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -54.0,
+          "y": -110.2,
+          "scale": 0.122,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 1550,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 43.2,
+          "y": -98.3,
+          "scale": 0.117,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 1860,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 140.4,
+          "y": -85.3,
+          "scale": 0.109,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 2170,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 237.6,
+          "y": -73.4,
+          "scale": 0.104,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 2480,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 334.8,
+          "y": -60.5,
+          "scale": 0.097,
+          "depth": 0.6,
+          "flip": false,
+          "phase": 2790,
+          "travel": {
+            "dx": -356.4,
+            "dy": -45.4,
+            "delayMs": 0,
+            "durationMs": 17000
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -390,15 +1266,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.34,
+        "bedIntensity": 0.3,
         "narration": {
           "asset": "narration_twenty_piers",
           "durationMs": 38950,
           "transcriptSha256": "552308c89215297cf56d51f3eaa7772fb9337494733efe65b1304ccc48aff71e"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "river"
+      },
+      "hotspots": [
+        {
+          "id": "piers",
+          "x": 525,
+          "y": 430,
+          "title": "Bigger than it was",
+          "text": "Dio’s piers are 150 feet high above the foundations. The river is deep there, but historians think he or his copy was too generous. Remains of the piers survived into modern times."
+        },
+        {
+          "id": "deck",
+          "x": 900,
+          "y": 240,
+          "title": "The top comes off",
+          "text": "Hadrian removed the wooden top because an army could cross it in either direction. The builder was Apollodorus of Damascus. Later writers say Hadrian had him killed, which many historians doubt."
+        }
+      ]
     },
     {
       "id": "gold-under-the-river",
@@ -412,17 +1305,61 @@
       "camera": {
         "from": {
           "x": 0.0,
-          "y": 0.06,
+          "y": 0.194,
           "scale": 1.02
         },
         "x": -0.02,
-        "y": -0.34,
-        "scale": 1.14,
+        "y": 0.074,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -302.4,
+          "y": 172.8,
+          "scale": 0.286,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 6,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 32.4,
+            "delayMs": 0,
+            "durationMs": 10000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 199.8,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 280.8,
+            "dy": 0.0,
+            "delayMs": 1500,
+            "durationMs": 8000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -445,15 +1382,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.3,
+        "bedIntensity": 0.28,
         "narration": {
           "asset": "narration_gold_under_the_river",
           "durationMs": 43450,
           "transcriptSha256": "1d1d2c4235dd7b0ae3c80030a5cfbb753f5e49a3ee115de06f8826435492a37a"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "river"
+      },
+      "hotspots": [
+        {
+          "id": "gold",
+          "x": 840,
+          "y": 585,
+          "title": "Gold under a river",
+          "text": "Dio says the river was turned aside, the treasure buried in its bed, and the water let back. The same trick turns up in stories about other kings, which is one reason people doubt it."
+        },
+        {
+          "id": "fort",
+          "x": 860,
+          "y": 200,
+          "title": "The end of Decebalus",
+          "text": "He killed himself before the cavalry reached him. A gravestone found in Greece belongs to Tiberius Claudius Maximus, who claims there to have taken his head to Trajan."
+        }
+      ]
     }
   ]
 }

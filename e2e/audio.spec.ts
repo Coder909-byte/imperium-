@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 import { Region, Rig } from "../content/schema";
 import gallia from "../content/regions/gallia.json";
 import legionary from "../content/rigs/legionary.json";

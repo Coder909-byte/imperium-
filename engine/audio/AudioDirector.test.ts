@@ -29,8 +29,8 @@ describe("scene audio lifecycle", () => {
     const narrator = instances.find(sound => sound.options.src[0] === "/voice.wav")!;
     const wind = instances.find(sound => sound.options.src[0] === assets.wind)!;
     const cue = instances.find(sound => sound.options.src[0] === assets.horn)!;
-    expect(wind.fade).toHaveBeenLastCalledWith(0.5, 0.09, AUDIO_FADE_MS);
-    expect(cue.volume).toHaveBeenLastCalledWith(0.2 * 0.18);
+    expect(wind.fade).toHaveBeenLastCalledWith(0.5, 0.2, AUDIO_FADE_MS);
+    expect(cue.volume).toHaveBeenLastCalledWith(0.2 * 0.4);
     director.setAmbienceEnabled(false);
     expect(wind.mute).toHaveBeenLastCalledWith(true);
     expect(narrator.stop).not.toHaveBeenCalled();

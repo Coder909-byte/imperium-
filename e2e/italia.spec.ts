@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 import { readFileSync } from "node:fs";
 import { Region } from "../content/schema";
 import { LOCAL_PROGRESS_KEY } from "../lib/quiz/localProgress";

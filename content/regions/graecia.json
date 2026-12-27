@@ -23,7 +23,10 @@
       "narration_freedom_by_quota": "graecia/audio/narration-freedom-by-quota.mp3",
       "narration_five_hundred_shields": "graecia/audio/narration-five-hundred-shields.mp3",
       "narration_the_gates_are_open": "graecia/audio/narration-the-gates-are-open.mp3",
-      "narration_dice_on_a_painting": "graecia/audio/narration-dice-on-a-painting.mp3"
+      "narration_dice_on_a_painting": "graecia/audio/narration-dice-on-a-painting.mp3",
+      "crowd": "shared/audio/crowd.mp3",
+      "march": "shared/audio/march.mp3",
+      "fire": "shared/audio/fire.mp3"
     },
     "planes": [
       {
@@ -33,7 +36,77 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "crowd",
+            "x": 950,
+            "y": 540,
+            "rx": 520,
+            "ry": 70,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "water",
+            "x": 1010,
+            "y": 330,
+            "rx": 320,
+            "ry": 130,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 540,
+            "y": 600,
+            "rx": 200,
+            "ry": 80,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 300,
+            "y": 170,
+            "rx": 280,
+            "ry": 130,
+            "strength": 0.5,
+            "speed": 1
+          },
+          {
+            "kind": "crowd",
+            "x": 330,
+            "y": 480,
+            "rx": 260,
+            "ry": 80,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 1000,
+            "y": 400,
+            "width": 260,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 400,
+            "y": 190,
+            "width": 40,
+            "size": 1.1
+          },
+          {
+            "kind": "birds",
+            "x": 1000,
+            "y": 60,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "money-table",
@@ -42,7 +115,52 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 900,
+            "ry": 130,
+            "strength": 0.7,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 760,
+            "y": 390,
+            "rx": 300,
+            "ry": 120,
+            "strength": 0.3,
+            "speed": 0.5
+          },
+          {
+            "kind": "sway",
+            "x": 250,
+            "y": 440,
+            "rx": 200,
+            "ry": 50,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 870,
+            "y": 395,
+            "width": 90,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 250,
+            "width": 500,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "freed-and-armed",
@@ -51,7 +169,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 350,
+            "rx": 700,
+            "ry": 150,
+            "strength": 0.7,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 640,
+            "rx": 900,
+            "ry": 60,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 500,
+            "y": 190,
+            "width": 220,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 560,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 1200,
+            "y": 110,
+            "width": 200,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "isthmus",
@@ -60,7 +230,68 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 800,
+            "y": 325,
+            "rx": 860,
+            "ry": 45,
+            "strength": 1.1,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "water",
+            "x": 110,
+            "y": 430,
+            "rx": 200,
+            "ry": 60,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "water",
+            "x": 1520,
+            "y": 430,
+            "rx": 180,
+            "ry": 60,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 800,
+            "y": 330,
+            "width": 600,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 820,
+            "y": 430,
+            "width": 120,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 500,
+            "y": 120,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "open-gate",
@@ -69,7 +300,91 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 800,
+            "y": 450,
+            "rx": 70,
+            "ry": 110,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 340,
+            "y": 300,
+            "rx": 80,
+            "ry": 80,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1125,
+            "y": 300,
+            "rx": 80,
+            "ry": 80,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1335,
+            "y": 300,
+            "rx": 70,
+            "ry": 80,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 150,
+            "rx": 900,
+            "ry": 200,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 800,
+            "y": 500,
+            "width": 50,
+            "size": 0.9
+          },
+          {
+            "kind": "embers",
+            "x": 800,
+            "y": 330,
+            "width": 900,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 340,
+            "y": 260,
+            "width": 60,
+            "size": 1.8
+          },
+          {
+            "kind": "smoke",
+            "x": 1130,
+            "y": 260,
+            "width": 60,
+            "size": 1.8
+          },
+          {
+            "kind": "smoke",
+            "x": 1335,
+            "y": 260,
+            "width": 60,
+            "size": 1.8
+          }
+        ]
       },
       {
         "id": "painting-on-the-ground",
@@ -78,7 +393,50 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 343,
+            "rx": 900,
+            "ry": 340,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 400,
+            "rx": 380,
+            "ry": 220,
+            "strength": 0.25,
+            "speed": 0.5
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 980,
+            "y": 250,
+            "width": 250,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 300,
+            "width": 600,
+            "size": 1
+          },
+          {
+            "kind": "leaves",
+            "x": 700,
+            "y": 60,
+            "width": 600,
+            "size": 0.7
+          }
+        ]
       }
     ]
   },
@@ -121,15 +479,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.22,
+        "bedIntensity": 0.28,
         "narration": {
           "asset": "narration_an_order_in_corinth",
           "durationMs": 40000,
           "transcriptSha256": "a0760f5f2425bc64a23ac73bcb9ff4547a7e05a9e19f908db852645468274ddd"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "envoy",
+          "x": 650,
+          "y": 440,
+          "title": "He did not finish",
+          "text": "Orestes was still reading when the leaders walked out and called a public meeting. The order took three large cities, and more, out of their League."
+        },
+        {
+          "id": "crowd",
+          "x": 1050,
+          "y": 540,
+          "title": "Picked out by their shoes",
+          "text": "People were seized for having a Spartan name, a Spartan haircut or the wrong sandals. Some had only come to Corinth on business."
+        }
+      ]
     },
     {
       "id": "nobody-pays",
@@ -143,17 +518,62 @@
       "camera": {
         "from": {
           "x": -0.12,
-          "y": 0.04,
-          "scale": 1.03
+          "y": -0.453,
+          "scale": 1.02
         },
         "x": 0.06,
-        "y": -0.12,
-        "scale": 1.14,
+        "y": -0.573,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -345.6,
+          "y": 331.6,
+          "scale": 0.819,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "talk",
+          "x": 356.4,
+          "y": 337.0,
+          "scale": 0.807,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 529.2,
+          "y": 347.8,
+          "scale": 0.794,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 388.8,
+            "dy": 0.0,
+            "delayMs": 900,
+            "durationMs": 8500,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -169,15 +589,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.18,
+        "bedIntensity": 0.14,
         "narration": {
           "asset": "narration_nobody_pays",
           "durationMs": 40775,
           "transcriptSha256": "d389d1a37cdfe3b94988f2580159c5b4b0ea28b514cc722472c5426341783bfc"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "coins",
+          "x": 850,
+          "y": 400,
+          "title": "A popular war",
+          "text": "No debts collected and nobody jailed for owing: that was the offer. Polybius says it was how Critolaus won over the crowd. The people who were owed money are not quoted."
+        },
+        {
+          "id": "tablets",
+          "x": 650,
+          "y": 395,
+          "title": "Writing it down",
+          "text": "Debts were kept on wooden tablets coated in wax. Stopping collection did not wipe the wax. It only meant that everyone would find out later who still owed what."
+        }
+      ]
     },
     {
       "id": "freedom-by-quota",
@@ -191,17 +628,103 @@
       "camera": {
         "from": {
           "x": 0.12,
-          "y": 0.05,
-          "scale": 1.03
+          "y": -0.561,
+          "scale": 1.02
         },
         "x": -0.08,
-        "y": -0.22,
-        "scale": 1.13,
+        "y": -0.681,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -302.4,
+          "y": 320.8,
+          "scale": 0.497,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -151.2,
+          "y": 304.6,
+          "scale": 0.484,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 9400,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -432.0,
+          "y": 310.0,
+          "scale": 0.497,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 1290,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 700,
+            "durationMs": 9800,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "gaul_warrior",
+          "clip": "march",
+          "x": 302.4,
+          "y": 320.8,
+          "scale": 0.509,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1720,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 8000,
+            "then": "raise"
+          }
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "march",
+          "x": 453.6,
+          "y": 304.6,
+          "scale": 0.497,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 2150,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 8600,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -221,15 +744,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.26,
+        "bedIntensity": 0.16,
         "narration": {
           "asset": "narration_freedom_by_quota",
           "durationMs": 41325,
           "transcriptSha256": "bcf26ecf90edee3b429c6116acef6392dfde018241ed8a23fd984006ba36c952"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "chains",
+          "x": 900,
+          "y": 560,
+          "title": "Free, with a condition",
+          "text": "The shackles are drawn open, but freedom came with a shield. Polybius says the quota for each town was set almost at random, without asking how many slaves it had."
+        },
+        {
+          "id": "spears",
+          "x": 480,
+          "y": 330,
+          "title": "Paid for by whom",
+          "text": "The rich were ordered to contribute, and women gave up their own and their children’s jewellery. Polybius thought the whole thing was panic dressed as policy."
+        }
+      ]
     },
     {
       "id": "five-hundred-shields",
@@ -271,6 +811,12 @@
               100
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -604.8,
+            "dy": 10.8,
+            "delayMs": 0,
+            "durationMs": 14000
           }
         },
         {
@@ -290,6 +836,12 @@
               100
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -604.8,
+            "dy": 10.8,
+            "delayMs": 0,
+            "durationMs": 14000
           }
         }
       ],
@@ -304,15 +856,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.42,
+        "bedIntensity": 0.26,
         "narration": {
           "asset": "narration_five_hundred_shields",
           "durationMs": 45775,
           "transcriptSha256": "7e950d03055eb5e39a980d96fbf1dfee7e26bfdafbf86035a075351a9a49e546"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "camp",
+          "x": 820,
+          "y": 440,
+          "title": "Five hundred shields",
+          "text": "A careless outpost, a night attack, and the Achaeans went home with 500 shields. It was enough to persuade them that they could win the next one in daylight."
+        },
+        {
+          "id": "charge",
+          "x": 1080,
+          "y": 540,
+          "title": "A thousand from the side",
+          "text": "The infantry held on after its cavalry had run. Pausanias says a picked thousand Romans hit it in the flank and broke it. The battle was near the Isthmus, close to Corinth."
+        }
+      ]
     },
     {
       "id": "the-gates-are-open",
@@ -326,17 +895,70 @@
       "camera": {
         "from": {
           "x": 0.0,
-          "y": 0.1,
-          "scale": 1.03
+          "y": -0.527,
+          "scale": 1.02
         },
         "x": 0.02,
-        "y": -0.14,
-        "scale": 1.18,
+        "y": -0.647,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -302.4,
+          "y": 288.4,
+          "scale": 0.323,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 10,
+          "formation": {
+            "columns": 5,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -604.8,
+            "dy": 21.6,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "brace"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 313.2,
+          "y": 299.2,
+          "scale": 0.323,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "count": 8,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              190,
+              100
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 604.8,
+            "dy": 21.6,
+            "delayMs": 500,
+            "durationMs": 12000,
+            "then": "brace"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -348,14 +970,51 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.36,
+        "bedIntensity": 0.4,
         "narration": {
           "asset": "narration_the_gates_are_open",
           "durationMs": 37750,
           "transcriptSha256": "6de2daa3e3f048e583b2a877abb13bf119d07013b46bf29ff4279d1e00e492a0"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "fire"
+      },
+      "hotspots": [
+        {
+          "id": "gate",
+          "x": 800,
+          "y": 400,
+          "title": "Too easy",
+          "text": "Mummius saw open gates and suspected an ambush. He waited until the third day after the battle. The people who had left during those nights were the lucky ones."
+        },
+        {
+          "id": "wall",
+          "x": 1230,
+          "y": 440,
+          "title": "The same year",
+          "text": "Corinth was burned in 146 BC, the year Rome also destroyed Carthage. The site then lay mostly empty until Julius Caesar sent new settlers about a century later."
+        }
+      ],
+      "choice": {
+        "prompt": "You are Mummius. Corinth’s gates are standing open and no one is on the walls. What do you do?",
+        "options": [
+          {
+            "label": "March straight in",
+            "reply": "Most of the people had already gone, so it would have worked. From outside, an empty wall and a clever trap look exactly alike.",
+            "happened": false
+          },
+          {
+            "label": "Wait and watch",
+            "reply": "That is what he did, for fear of an ambush. He went in on the third day after the battle, and burned the city.",
+            "happened": true
+          },
+          {
+            "label": "Offer terms again",
+            "reply": "Rome had offered terms several times before the battle and been refused. No offer made after it is recorded.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -396,15 +1055,95 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.2,
+        "bedIntensity": 0.1,
         "narration": {
           "asset": "narration_dice_on_a_painting",
           "durationMs": 39050,
           "transcriptSha256": "4f0d6a315a8b581ca268bd0282340df0a7612096846096c62d57ab276d152210"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "props": [
+        {
+          "id": "die-6",
+          "asset": "graecia/painting-on-the-ground--die-6.webp",
+          "x": 826.5,
+          "y": 474.0,
+          "width": 79,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -430,
+            "dy": 230,
+            "rotation": -900,
+            "delayMs": 1600,
+            "durationMs": 1500,
+            "ease": "power3.out"
+          }
+        },
+        {
+          "id": "die-5",
+          "asset": "graecia/painting-on-the-ground--die-5.webp",
+          "x": 886.5,
+          "y": 424.0,
+          "width": 75,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -520,
+            "dy": 260,
+            "rotation": -1080,
+            "delayMs": 1500,
+            "durationMs": 1700,
+            "ease": "power3.out"
+          }
+        },
+        {
+          "id": "die-2",
+          "asset": "graecia/painting-on-the-ground--die-2.webp",
+          "x": 966.5,
+          "y": 456.0,
+          "width": 81,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -400,
+            "dy": 260,
+            "rotation": -720,
+            "delayMs": 1750,
+            "durationMs": 1500,
+            "ease": "power3.out"
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "dice",
+          "x": 880,
+          "y": 430,
+          "title": "Used as a table",
+          "text": "Polybius says he saw it himself: soldiers playing on paintings thrown on the ground. He names two of them, the Dionysus by Aristeides and a Heracles in agony.",
+          "prop": "die-5"
+        },
+        {
+          "id": "painting",
+          "x": 560,
+          "y": 280,
+          "title": "Our stand-in",
+          "text": "No painting by Aristeides survives. This one is drawn over a Roman wall painting, to show the size of the insult and not the picture that was insulted."
+        }
+      ]
     }
   ]
 }

@@ -9,7 +9,7 @@ couch and all night lighting are drawn by this script.
 """
 import cv2
 import numpy as np
-from scene_paint import H, W, bgr, brush, crop, fill_strokes, grade, lamp, load, noise, render, shadow, smoke
+from scene_paint import H, W, bgr, brush, crop, drop, fill_strokes, grade, lamp, lift, load, noise, render, shadow, smoke
 
 
 def vertical(top, bottom):
@@ -67,8 +67,12 @@ def fleet(rng):
             brush(image, rng, (x, y + rng.uniform(-3, 3)), (x + reach, y + rng.uniform(-3, 3) * (1 + near)), bgr("#d9c9ae") * rng.uniform(0.75, 1) if crest else base * rng.uniform(0.75, 1.15), 3 + 8 * near * (0.4 if crest else 1), 0.8)
     for x, y, length, facing in ((250, 410, 150, 1), (470, 404, 130, 1), (1150, 404, 130, -1), (1370, 410, 150, -1), (820, 402, 110, 1)):
         galley(image, rng, x, y, length, facing, sail="#8e3b2c" if facing < 0 else "#c7b48e")
+    lift(image, "galley-pale")
     galley(image, rng, 380, 520, 460, 1, sail="#cdb98f")
+    drop(image)
+    lift(image, "galley-red")
     galley(image, rng, 1210, 540, 480, -1, sail="#8a3527")
+    drop(image)
     return grade(image, rng, "#fbeeda", 0.95, 0.9)
 
 
@@ -96,11 +100,13 @@ def monument(rng):
     fill_strokes(image, rng, [(716, 356), (712, 334), (918, 334), (914, 356)], [bgr("#dab47e"), bgr("#8a6444")], (1, 0), 6, 50, 6)
     fill_strokes(image, rng, [(764, 244), (766, 150), (866, 150), (868, 244)], [bgr("#1b110b")], (0, 1), 7, 30, 7)
     lamp(image, 846, 226, 6, 0.9)
+    lift(image, "bundle")
     for x in (788, 812, 836):
         path = [(x + 3 * np.sin(t * 5 + x), 240 + 262 * t) for t in np.linspace(0, 1, 9)]
         for a, b in zip(path, path[1:]):
             brush(image, rng, a, b, bgr("#e0c48e"), 3, 0.95)
     fill_strokes(image, rng, [(762, 500), (770, 484), (862, 482), (872, 498), (858, 514), (776, 516)], [bgr("#b9a27c"), bgr("#6d5840")], (1, 0.03), 5, 34, 7)
+    drop(image)
     return grade(image, rng, "#ffeeda", 0.92, 0.95)
 
 

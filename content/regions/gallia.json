@@ -24,7 +24,27 @@
         "tint": "#ffffff",
         "blur": 0,
         "role": "atmosphere",
-        "lowTierGroup": "painted-atmosphere"
+        "lowTierGroup": "painted-atmosphere",
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 200,
+            "rx": 1100,
+            "ry": 260,
+            "strength": 1.1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "birds",
+            "x": 1000,
+            "y": 170,
+            "width": 400,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "far_ridge",
@@ -51,7 +71,18 @@
         "tint": "#ffffff",
         "blur": 0,
         "role": "atmosphere",
-        "lowTierGroup": "painted-atmosphere"
+        "lowTierGroup": "painted-atmosphere",
+        "motions": [
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 480,
+            "rx": 900,
+            "ry": 200,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ]
       },
       {
         "id": "inner_wall",
@@ -86,7 +117,27 @@
         "depth": 0.9,
         "tint": "#ffffff",
         "blur": 0,
-        "role": "atmosphere"
+        "role": "atmosphere",
+        "motions": [
+          {
+            "kind": "sway",
+            "x": 400,
+            "y": 560,
+            "rx": 500,
+            "ry": 160,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1200,
+            "y": 560,
+            "rx": 500,
+            "ry": 160,
+            "strength": 1,
+            "speed": 1
+          }
+        ]
       }
     ],
     "audioAssets": {
@@ -98,7 +149,8 @@
       "narration_second_wall": "gallia/audio/narration-second-wall.mp3",
       "narration_the_mandubii": "gallia/audio/narration-the-mandubii.mp3",
       "narration_two_battles": "gallia/audio/narration-two-battles.mp3",
-      "narration_rides_out_alone": "gallia/audio/narration-rides-out-alone.mp3"
+      "narration_rides_out_alone": "gallia/audio/narration-rides-out-alone.mp3",
+      "march": "shared/audio/march.mp3"
     },
     "narrationPending": false
   },
@@ -147,6 +199,12 @@
               85
             ],
             "jitter": 0.2
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -166,6 +224,12 @@
               85
             ],
             "jitter": 0.2
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -185,6 +249,64 @@
               85
             ],
             "jitter": 0.2
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
+          }
+        },
+        {
+          "rig": "gaul_warrior",
+          "clip": "march",
+          "x": 21.6,
+          "y": 212.8,
+          "scale": 0.238,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "count": 6,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              130
+            ],
+            "jitter": 0.4
+          },
+          "travel": {
+            "dx": -280.8,
+            "dy": 129.6,
+            "delayMs": 0,
+            "durationMs": 17000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "gaul_warrior_blue",
+          "clip": "march",
+          "x": 172.8,
+          "y": 234.4,
+          "scale": 0.248,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "count": 4,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              130
+            ],
+            "jitter": 0.4
+          },
+          "travel": {
+            "dx": -280.8,
+            "dy": 129.6,
+            "delayMs": 0,
+            "durationMs": 17500,
+            "then": "idle"
           }
         }
       ],
@@ -212,6 +334,22 @@
         {
           "label": "Caesar, Bellum Gallicum VII.71 — eighty thousand men; cavalry sent out to raise Gaul",
           "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0002"
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "fort",
+          "x": 720,
+          "y": 392,
+          "title": "A hill chosen on purpose",
+          "text": "Alesia was high, steep and between two rivers. Most historians place it at Alise-Sainte-Reine in Burgundy, where Roman siege ditches have been dug up."
+        },
+        {
+          "id": "riders",
+          "x": 1080,
+          "y": 400,
+          "title": "Sent for help",
+          "text": "Before the ring closed, Vercingetorix sent his cavalry away by night, each man to his own people, to bring back everyone who could carry a weapon."
         }
       ]
     },
@@ -259,6 +397,12 @@
               85
             ],
             "jitter": 0.2
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -278,6 +422,12 @@
               85
             ],
             "jitter": 0.2
+          },
+          "travel": {
+            "dx": 110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -315,14 +465,15 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.45,
+        "bedIntensity": 0.2,
         "cue": "timber_work",
         "cueVolume": 0.18,
         "narration": {
           "asset": "narration_eighteen_kilometres",
           "durationMs": 33900,
           "transcriptSha256": "a85997ee85559809699a26fadc8eb4fa7b8ec4dd70439226e8b9820c45b2ffd7"
-        }
+        },
+        "bed": "march"
       },
       "sources": [
         {
@@ -336,6 +487,22 @@
         {
           "label": "Caesar, Bellum Gallicum VII.73 — branches, the pits the soldiers called lilies, the iron hooks",
           "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0002"
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "wall",
+          "x": 800,
+          "y": 420,
+          "title": "Lilies, stakes and spurs",
+          "text": "Caesar gives the soldiers’ names for the traps. “Lilies” were pits with a sharp stake, set in a pattern like the five on a die. “Spurs” were iron hooks in the grass."
+        },
+        {
+          "id": "count",
+          "x": 1100,
+          "y": 330,
+          "title": "Counting the miles",
+          "text": "Caesar gives eleven miles for the inner ring and fourteen for the outer. Archaeologists have found the lines. They were not as even as he makes them sound."
         }
       ]
     },
@@ -384,6 +551,12 @@
               85
             ],
             "jitter": 0.2
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -403,6 +576,12 @@
               85
             ],
             "jitter": 0.2
+          },
+          "travel": {
+            "dx": 110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -422,6 +601,12 @@
               100
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -441,6 +626,12 @@
               100
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -460,6 +651,12 @@
               100
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": 110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -479,6 +676,12 @@
               100
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": 110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         }
       ],
@@ -499,7 +702,43 @@
           "label": "Caesar, Bellum Gallicum VII.75–76 — the relief army's muster and Caesar's count of it",
           "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0002"
         }
-      ]
+      ],
+      "hotspots": [
+        {
+          "id": "outer",
+          "x": 800,
+          "y": 430,
+          "title": "Two ways to face",
+          "text": "The same army now guarded one wall looking in and another looking out. Caesar told each man to have thirty days of food ready, for himself and his animals."
+        },
+        {
+          "id": "number",
+          "x": 430,
+          "y": 405,
+          "title": "How many were coming",
+          "text": "Caesar lists the peoples and adds them up to about a quarter of a million on foot and 8,000 on horses. It is his own count, of an army he defeated."
+        }
+      ],
+      "choice": {
+        "prompt": "You are besieging a fort, and an army far larger than yours is coming to break the siege. You are Caesar. What do you do?",
+        "options": [
+          {
+            "label": "Lift the siege and march away",
+            "reply": "He would have had Vercingetorix behind him and the relief army in front, and the whole of Gaul would have seen him leave.",
+            "happened": false
+          },
+          {
+            "label": "Attack the hill before they arrive",
+            "reply": "He had judged at the start that the hill could not be taken by assault. It had not got any lower.",
+            "happened": false
+          },
+          {
+            "label": "Build a second wall, facing out",
+            "reply": "That is what he did. Men stood back to back between the two rings. It was held, in one place only just.",
+            "happened": true
+          }
+        ]
+      }
     },
     {
       "id": "the-mandubii",
@@ -579,6 +818,75 @@
           "flip": false,
           "phase": 477,
           "depth": 0.6
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -259.2,
+          "y": 225.7,
+          "scale": 0.218,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": -10.8,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -108.0,
+          "y": 245.2,
+          "scale": 0.228,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 453.6,
+            "dy": -10.8,
+            "delayMs": 300,
+            "durationMs": 12500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 43.2,
+          "y": 229.0,
+          "scale": 0.218,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              300,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": -10.8,
+            "delayMs": 700,
+            "durationMs": 13000,
+            "then": "idle"
+          }
         }
       ],
       "audio": {
@@ -593,6 +901,15 @@
         {
           "label": "Caesar, Bellum Gallicum VII.78 — the expulsion of the Mandubii",
           "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0002"
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "between",
+          "x": 800,
+          "y": 480,
+          "title": "Between two armies",
+          "text": "These people had taken Vercingetorix in. Caesar says they begged with tears to be taken as slaves and fed. He put guards on the wall and had them turned away."
         }
       ]
     },
@@ -649,6 +966,12 @@
               90
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -668,6 +991,12 @@
               90
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -763,6 +1092,12 @@
               90
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -782,6 +1117,12 @@
               90
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": -110,
+            "dy": 0,
+            "delayMs": 0,
+            "durationMs": 24000
           }
         },
         {
@@ -841,12 +1182,13 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.85,
+        "bedIntensity": 0.4,
         "narration": {
           "asset": "narration_two_battles",
           "durationMs": 34425,
           "transcriptSha256": "6abdc8c29c1d3f6edcdd249516e7f872ce4a238dd6ec143fcd077b1ebfb5fbec"
-        }
+        },
+        "bed": "march"
       },
       "sources": [
         {
@@ -856,6 +1198,22 @@
         {
           "label": "Caesar, Bellum Gallicum VII.86–88 — Labienus sent to the breach; Caesar's cloak seen by both sides",
           "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0002"
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "cloak",
+          "x": 800,
+          "y": 450,
+          "title": "The red cloak",
+          "text": "Caesar writes that his arrival was known from the colour of the cloak he wore in battle. He is telling us that he meant to be seen, and that it worked."
+        },
+        {
+          "id": "slope",
+          "x": 480,
+          "y": 420,
+          "title": "The weak place",
+          "text": "The hill on the north side was too wide to be taken inside the ring, so the camp there sat on a slope, with the attackers above it. Vercassivellaunus had scouted it."
         }
       ]
     },
@@ -929,6 +1287,23 @@
           "flip": true,
           "phase": 192,
           "depth": 0.6
+        },
+        {
+          "rig": "gaul_warrior",
+          "clip": "march",
+          "x": 0.0,
+          "y": 221.4,
+          "scale": 0.189,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
         }
       ],
       "audio": {
@@ -951,6 +1326,15 @@
         },
         {
           "label": "Cassius Dio 43.19 — Vercingetorix led in the triumph of 46 BC and put to death"
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "arms",
+          "x": 800,
+          "y": 450,
+          "title": "One sentence or a scene",
+          "text": "Caesar: the leaders are brought out, Vercingetorix is handed over, the weapons are thrown down. Plutarch adds the horse, the armour and the silence."
         }
       ]
     }

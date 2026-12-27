@@ -8,8 +8,9 @@
 |---|---|
 | Story | Six beats, 460–496 characters each, with linked sources and a "Reading the scene" note on every beat. |
 | Scenery | Six different backdrops at 1600×686, marked as drafts. |
-| Figures | No rigs. The crowds and the clerk are painted into the pictures and do not move. |
-| Sound | Italia's wind and the existing cloth cue, unchanged. |
+| Figures | The clerk and the crowds are painted, and now move. Townspeople drawn for the project appear in beats one, two, three, four and six. |
+| Movement and things to do | 2026-12-27, not reviewed by the owner: moving pictures and figures, 12 points to look closer at, and an unscored question in beat five ([ADR 023](../adr/023-living-scenes.md)). |
+| Sound | Italia's wind and the existing cloth cue, unchanged. Calculated background loops: crowd, fire, night. |
 | Narration | Six recordings in the existing stock voice, 1,220,592 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. |
 

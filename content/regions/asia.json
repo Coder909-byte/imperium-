@@ -23,7 +23,10 @@
       "narration_everyone_runs_the_same_way": "asia/audio/narration-everyone-runs-the-same-way.mp3",
       "narration_two_hours": "asia/audio/narration-two-hours.mp3",
       "narration_the_man_who_knew_the_rules": "asia/audio/narration-the-man-who-knew-the-rules.mp3",
-      "narration_everybody_goes_home": "asia/audio/narration-everybody-goes-home.mp3"
+      "narration_everybody_goes_home": "asia/audio/narration-everybody-goes-home.mp3",
+      "crowd": "shared/audio/crowd.mp3",
+      "fire": "shared/audio/fire.mp3",
+      "night": "shared/audio/night.mp3"
     },
     "planes": [
       {
@@ -33,7 +36,95 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "crowd",
+            "x": 800,
+            "y": 480,
+            "rx": 560,
+            "ry": 40,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 1440,
+            "y": 60,
+            "rx": 230,
+            "ry": 150,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 160,
+            "y": 60,
+            "rx": 230,
+            "ry": 150,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 210,
+            "y": 475,
+            "rx": 90,
+            "ry": 25,
+            "strength": 0.5,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 470,
+            "y": 475,
+            "rx": 90,
+            "ry": 25,
+            "strength": 0.5,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 1130,
+            "y": 475,
+            "rx": 90,
+            "ry": 25,
+            "strength": 0.5,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 1390,
+            "y": 475,
+            "rx": 90,
+            "ry": 25,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 800,
+            "y": 240,
+            "width": 30,
+            "size": 1.2
+          },
+          {
+            "kind": "birds",
+            "x": 500,
+            "y": 90,
+            "width": 300,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 560,
+            "width": 700,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "silver-workshop",
@@ -42,7 +133,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 1320,
+            "y": 500,
+            "rx": 56,
+            "ry": 56,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 1320,
+            "y": 470,
+            "rx": 340,
+            "ry": 220,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 700,
+            "y": 120,
+            "rx": 800,
+            "ry": 160,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 1320,
+            "y": 530,
+            "width": 40,
+            "size": 0.7
+          },
+          {
+            "kind": "embers",
+            "x": 1320,
+            "y": 490,
+            "width": 50,
+            "size": 1
+          },
+          {
+            "kind": "glint",
+            "x": 800,
+            "y": 400,
+            "width": 130,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 900,
+            "y": 250,
+            "width": 600,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "rush-to-the-theatre",
@@ -51,7 +201,61 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "crowd",
+            "x": 860,
+            "y": 490,
+            "rx": 340,
+            "ry": 100,
+            "strength": 1.7,
+            "speed": 1
+          },
+          {
+            "kind": "crowd",
+            "x": 820,
+            "y": 320,
+            "rx": 300,
+            "ry": 120,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 162,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 90,
+            "y": 480,
+            "rx": 130,
+            "ry": 90,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 540,
+            "width": 700,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 800,
+            "y": 60,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "two-hours-of-shouting",
@@ -60,7 +264,45 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "crowd",
+            "x": 800,
+            "y": 300,
+            "rx": 900,
+            "ry": 310,
+            "strength": 1.1,
+            "speed": 1.2
+          },
+          {
+            "kind": "crowd",
+            "x": 870,
+            "y": 530,
+            "rx": 260,
+            "ry": 60,
+            "strength": 1.7,
+            "speed": 1.3
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 300,
+            "rx": 900,
+            "ry": 300,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 400,
+            "width": 900,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "the-clerk-speaks",
@@ -69,7 +311,36 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "crowd",
+            "x": 800,
+            "y": 280,
+            "rx": 860,
+            "ry": 290,
+            "strength": 0.7,
+            "speed": 0.5
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 300,
+            "rx": 900,
+            "ry": 300,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 250,
+            "width": 800,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "the-empty-theatre",
@@ -78,7 +349,68 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 340,
+            "rx": 900,
+            "ry": 330,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 890,
+            "y": 330,
+            "rx": 60,
+            "ry": 24,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 1240,
+            "y": 425,
+            "rx": 60,
+            "ry": 24,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 560,
+            "y": 545,
+            "rx": 60,
+            "ry": 24,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "leaves",
+            "x": 800,
+            "y": 420,
+            "width": 900,
+            "size": 0.6
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 300,
+            "width": 800,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 300,
+            "y": 60,
+            "width": 300,
+            "size": 1
+          }
+        ]
       }
     ]
   },
@@ -95,17 +427,69 @@
       "camera": {
         "from": {
           "x": -0.12,
-          "y": 0.05,
+          "y": -0.008,
           "scale": 1.02
         },
         "x": 0.1,
-        "y": -0.06,
-        "scale": 1.12,
+        "y": -0.128,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -151.2,
+          "y": 221.4,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -604.8,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 11000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 162.0,
+          "y": 232.2,
+          "scale": 0.417,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 10500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 64.8,
+          "y": 221.4,
+          "scale": 0.405,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 1290,
+          "travel": {
+            "dx": -669.6,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 13000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -125,15 +509,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.18,
+        "bedIntensity": 0.28,
         "narration": {
           "asset": "narration_the_goddess_pays_the_rent",
           "durationMs": 39275,
           "transcriptSha256": "c1465b6ee8b5943c516cffb1ebbdcb72fd37fc51275448096e08ed77d195fd75"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "temple",
+          "x": 800,
+          "y": 300,
+          "title": "One of the seven wonders",
+          "text": "The temple of Artemis was on the ancient lists of wonders. Today one column stands on the site, put together from pieces, usually with a stork’s nest on top."
+        },
+        {
+          "id": "stall",
+          "x": 470,
+          "y": 520,
+          "title": "Small enough to pack",
+          "text": "Acts says the silversmiths made silver shrines and earned a great deal from them. No silver one has been found. Small models in baked clay have survived."
+        }
+      ]
     },
     {
       "id": "a-meeting-about-business",
@@ -147,17 +548,62 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": 0.03,
-          "scale": 1.03
+          "y": -0.453,
+          "scale": 1.02
         },
         "x": -0.08,
-        "y": -0.06,
-        "scale": 1.15,
+        "y": -0.573,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -507.6,
+          "y": 337.0,
+          "scale": 0.794,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -432.0,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 6000,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "idle",
+          "x": 356.4,
+          "y": 347.8,
+          "scale": 0.782,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 723.6,
+          "y": 347.8,
+          "scale": 0.794,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 324.0,
+            "dy": 0.0,
+            "delayMs": 900,
+            "durationMs": 7000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -173,15 +619,47 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.24,
+        "bedIntensity": 0.26,
         "narration": {
           "asset": "narration_a_meeting_about_business",
           "durationMs": 40950,
           "transcriptSha256": "d048534e6cdca2a5ff5c8bfdf6dad992e31e6d0f59664f1288742ceb0b5a6fc2"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "fire"
+      },
+      "props": [
+        {
+          "id": "silver-shrine",
+          "asset": "asia/silver-workshop--silver-shrine.webp",
+          "x": 823.5,
+          "y": 582.1,
+          "width": 309,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.97
+          ]
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "shrine-2",
+          "x": 800,
+          "y": 420,
+          "title": "Money first, goddess second",
+          "text": "In Acts, Demetrius begins with income and gets to Artemis at the end. It is the income that brings the other trades into the room.",
+          "prop": "silver-shrine"
+        },
+        {
+          "id": "shelf",
+          "x": 900,
+          "y": 150,
+          "title": "Not gods at all",
+          "text": "Paul was a tentmaker and paid his own way. His message was that nothing made by hand is a god. That is a hard thing to hear from a shelf of twenty-two of them."
+        }
+      ]
     },
     {
       "id": "everyone-runs-the-same-way",
@@ -195,18 +673,123 @@
       "camera": {
         "from": {
           "x": -0.08,
-          "y": 0.05,
+          "y": -0.601,
           "scale": 1.02
         },
         "x": 0.06,
-        "y": -0.08,
-        "scale": 1.16,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
-      "fx": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -399.6,
+          "y": 320.8,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -756.0,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -280.8,
+          "y": 337.0,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -799.2,
+            "dy": 0.0,
+            "delayMs": 350,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -162.0,
+          "y": 320.8,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 1290,
+          "travel": {
+            "dx": -842.4,
+            "dy": 0.0,
+            "delayMs": 700,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 356.4,
+          "y": 326.2,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1720,
+          "travel": {
+            "dx": 691.2,
+            "dy": 0.0,
+            "delayMs": 1050,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 475.2,
+          "y": 337.0,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 2150,
+          "travel": {
+            "dx": 648.0,
+            "dy": 0.0,
+            "delayMs": 1400,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 226.8,
+          "y": 337.0,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 2580,
+          "travel": {
+            "dx": 734.4,
+            "dy": 0.0,
+            "delayMs": 1750,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        }
+      ],
+      "fx": [
+        "dust"
+      ],
       "sources": [
         {
           "label": "Acts of the Apostles 19:29–34 — the rush to the theatre, the friends who stopped Paul, and the two hours of shouting.",
@@ -221,15 +804,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.4,
+        "bedIntensity": 0.44,
         "narration": {
           "asset": "narration_everyone_runs_the_same_way",
           "durationMs": 36675,
           "transcriptSha256": "70530cab0f9771aa7f8c512c74bb09b610c05b9e93fd83f736047601f89d033e"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "crowd",
+          "x": 860,
+          "y": 480,
+          "title": "Dragged along",
+          "text": "Gaius and Aristarchus were Paul’s travelling companions from Macedonia. They were grabbed on the way. Acts does not say who recognised them, or how they felt about the theatre."
+        },
+        {
+          "id": "officials",
+          "x": 1240,
+          "y": 420,
+          "title": "Friends in high places",
+          "text": "The officials who warned Paul are called Asiarchs, leading men of the province. Whatever the crowd thought, some of the most important people in Ephesus wanted him safe."
+        }
+      ]
     },
     {
       "id": "two-hours",
@@ -243,17 +843,35 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": 0.05,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": -0.08,
-        "y": -0.08,
-        "scale": 1.17,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 0.0,
+          "y": 331.6,
+          "scale": 0.497,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 6500,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -269,15 +887,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.5,
+        "bedIntensity": 0.6,
         "narration": {
           "asset": "narration_two_hours",
           "durationMs": 38225,
           "transcriptSha256": "ae0fd1b2a12a4748731d367ccd69fec79ea2be9e52e6c069dcf1e6dac9f4f1d0"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "seats",
+          "x": 800,
+          "y": 250,
+          "title": "Loud enough to test",
+          "text": "The theatre at Ephesus still stands, and it is one of the largest from the ancient world. Two hours is about the length of a football match, with extra time, and one chant."
+        },
+        {
+          "id": "alexander",
+          "x": 800,
+          "y": 560,
+          "title": "Nobody finds out",
+          "text": "Alexander raised his hand like a man about to speak. Perhaps he wanted to say that the Jews of the city had nothing to do with Paul. Acts leaves him standing there."
+        }
+      ]
     },
     {
       "id": "the-man-who-knew-the-rules",
@@ -317,14 +952,71 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.26,
+        "bedIntensity": 0.14,
         "narration": {
           "asset": "narration_the_man_who_knew_the_rules",
           "durationMs": 43250,
           "transcriptSha256": "b6a75a85b138055449c7f197e8160918f1ede789bc5200bd152c11f9a555f5bf"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "props": [
+        {
+          "id": "clerk",
+          "asset": "asia/the-clerk-speaks--clerk.webp",
+          "x": 810.0,
+          "y": 488.4,
+          "width": 180,
+          "depth": 0.6,
+          "pivot": [
+            0.45,
+            0.97
+          ],
+          "idle": {
+            "kind": "sway",
+            "amount": 1.3,
+            "periodMs": 3100
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "clerk",
+          "x": 800,
+          "y": 380,
+          "title": "Agree, then disagree",
+          "text": "He praises Artemis first, so nobody can shout him down for it. Then come the courts, the governors, the regular assembly, and last of all the Romans.",
+          "prop": "clerk"
+        },
+        {
+          "id": "charge",
+          "x": 860,
+          "y": 540,
+          "title": "The word that worked",
+          "text": "The clerk was the city’s chief official, and he would have to explain the day to the governor. Rome could take away a city’s freedom to run itself for less than this."
+        }
+      ],
+      "choice": {
+        "prompt": "Thousands of people have been shouting for two hours. You are the town clerk. How do you end it?",
+        "options": [
+          {
+            "label": "Send for soldiers",
+            "reply": "There was no legion in the province. Calling for Roman help would also have proved the very thing he was afraid of.",
+            "happened": false
+          },
+          {
+            "label": "Arrest Paul’s friends",
+            "reply": "It would have pleased the crowd. He told them plainly that the two men had robbed no temple and insulted no goddess.",
+            "happened": false
+          },
+          {
+            "label": "Agree with them, then mention Rome",
+            "reply": "That is what he did. He said nobody doubted Artemis, pointed to the courts, and warned them of a charge of rioting. They went home.",
+            "happened": true
+          }
+        ]
       }
     },
     {
@@ -339,17 +1031,52 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": 0.04,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": -0.06,
-        "y": -0.1,
-        "scale": 1.14,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": -507.6,
+          "y": 331.6,
+          "scale": 0.484,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 16000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 421.2,
+          "y": 337.0,
+          "scale": 0.484,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 900,
+            "durationMs": 13000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -369,15 +1096,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.12,
+        "bedIntensity": 0.16,
         "narration": {
           "asset": "narration_everybody_goes_home",
           "durationMs": 41400,
           "transcriptSha256": "c3824cd61a2ea760e6fdbd20ae98ab610d4e73559eead2224bc469e6ea6c2a52"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "shrine",
+          "x": 810,
+          "y": 510,
+          "title": "Left on the stage",
+          "text": "We put this one here. The real shrines went on selling: the temple stood for about two hundred more years, until raiders burned it in the AD 260s."
+        },
+        {
+          "id": "book",
+          "x": 430,
+          "y": 400,
+          "title": "One side of the story",
+          "text": "Acts was written by an admirer of Paul. The silversmiths left no account. An inscription from Ephesus does mention a guild of silversmiths, so the trade was real."
+        }
+      ]
     }
   ]
 }

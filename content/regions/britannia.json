@@ -23,7 +23,11 @@
       "narration_camulodunum": "britannia/audio/narration-camulodunum.mp3",
       "narration_london_is_left": "britannia/audio/narration-london-is-left.mp3",
       "narration_the_narrow_ground": "britannia/audio/narration-the-narrow-ground.mp3",
-      "narration_what_the_war_cost": "britannia/audio/narration-what-the-war-cost.mp3"
+      "narration_what_the_war_cost": "britannia/audio/narration-what-the-war-cost.mp3",
+      "river": "shared/audio/river.mp3",
+      "night": "shared/audio/night.mp3",
+      "fire": "shared/audio/fire.mp3",
+      "march": "shared/audio/march.mp3"
     },
     "planes": [
       {
@@ -33,7 +37,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sway",
+            "x": 690,
+            "y": 310,
+            "rx": 130,
+            "ry": 120,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 212,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 480,
+            "y": 310,
+            "rx": 90,
+            "ry": 80,
+            "strength": 1.1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 270,
+            "y": 290,
+            "width": 10,
+            "size": 0.6
+          },
+          {
+            "kind": "smoke",
+            "x": 880,
+            "y": 310,
+            "width": 8,
+            "size": 0.5
+          },
+          {
+            "kind": "birds",
+            "x": 1050,
+            "y": 140,
+            "width": 300,
+            "size": 1
+          },
+          {
+            "kind": "leaves",
+            "x": 700,
+            "y": 260,
+            "width": 200,
+            "size": 0.6
+          }
+        ]
       },
       {
         "id": "plundered-house",
@@ -42,7 +105,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 212,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 800,
+            "y": 575,
+            "rx": 90,
+            "ry": 26,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1560,
+            "y": 300,
+            "rx": 80,
+            "ry": 150,
+            "strength": 0.9,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 1410,
+            "y": 240,
+            "width": 40,
+            "size": 1.6
+          },
+          {
+            "kind": "smoke",
+            "x": 520,
+            "y": 70,
+            "width": 30,
+            "size": 1.2
+          },
+          {
+            "kind": "embers",
+            "x": 1390,
+            "y": 270,
+            "width": 40,
+            "size": 0.6
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 540,
+            "width": 500,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "colony",
@@ -51,7 +173,91 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 430,
+            "y": 370,
+            "rx": 140,
+            "ry": 130,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1300,
+            "y": 340,
+            "rx": 140,
+            "ry": 140,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1170,
+            "y": 430,
+            "rx": 90,
+            "ry": 80,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 105,
+            "y": 360,
+            "rx": 60,
+            "ry": 50,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 80,
+            "rx": 900,
+            "ry": 130,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 430,
+            "y": 390,
+            "width": 120,
+            "size": 1.1
+          },
+          {
+            "kind": "fire",
+            "x": 1310,
+            "y": 380,
+            "width": 120,
+            "size": 1.1
+          },
+          {
+            "kind": "smoke",
+            "x": 430,
+            "y": 270,
+            "width": 100,
+            "size": 2
+          },
+          {
+            "kind": "smoke",
+            "x": 1310,
+            "y": 230,
+            "width": 100,
+            "size": 2
+          },
+          {
+            "kind": "embers",
+            "x": 860,
+            "y": 380,
+            "width": 900,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "london",
@@ -60,7 +266,100 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 950,
+            "y": 330,
+            "rx": 90,
+            "ry": 100,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1260,
+            "y": 330,
+            "rx": 100,
+            "ry": 110,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "water",
+            "x": 1150,
+            "y": 560,
+            "rx": 470,
+            "ry": 110,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1100,
+            "y": 380,
+            "rx": 60,
+            "ry": 60,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1420,
+            "y": 370,
+            "rx": 70,
+            "ry": 60,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 400,
+            "y": 250,
+            "rx": 360,
+            "ry": 220,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 950,
+            "y": 345,
+            "width": 80,
+            "size": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1265,
+            "y": 350,
+            "width": 90,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 950,
+            "y": 240,
+            "width": 90,
+            "size": 2
+          },
+          {
+            "kind": "smoke",
+            "x": 1260,
+            "y": 220,
+            "width": 90,
+            "size": 2
+          },
+          {
+            "kind": "glint",
+            "x": 1150,
+            "y": 540,
+            "width": 350,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "narrow-ground",
@@ -69,7 +368,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sway",
+            "x": 250,
+            "y": 230,
+            "rx": 280,
+            "ry": 230,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1330,
+            "y": 230,
+            "rx": 280,
+            "ry": 230,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 188,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "leaves",
+            "x": 800,
+            "y": 200,
+            "width": 1200,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 480,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 800,
+            "y": 120,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "burned-land",
@@ -78,7 +429,75 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 225,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 470,
+            "rx": 900,
+            "ry": 120,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 890,
+            "y": 270,
+            "rx": 110,
+            "ry": 110,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1100,
+            "y": 270,
+            "rx": 80,
+            "ry": 80,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 1310,
+            "y": 400,
+            "width": 40,
+            "size": 1.8
+          },
+          {
+            "kind": "smoke",
+            "x": 420,
+            "y": 390,
+            "width": 40,
+            "size": 1.4
+          },
+          {
+            "kind": "birds",
+            "x": 700,
+            "y": 150,
+            "width": 400,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 540,
+            "width": 600,
+            "size": 0.7
+          }
+        ]
       }
     ]
   },
@@ -95,46 +514,80 @@
       "camera": {
         "from": {
           "x": -0.14,
-          "y": 0.04,
-          "scale": 1.04
+          "y": -0.109,
+          "scale": 1.02
         },
         "x": 0.12,
-        "y": 0.08,
-        "scale": 1.1,
+        "y": -0.229,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
       "actors": [
         {
-          "rig": "britannia_boudica",
-          "clip": "idle",
-          "x": 60,
-          "y": 190,
-          "scale": 0.3,
-          "depth": 0.75,
-          "flip": false,
-          "phase": 0
-        },
-        {
           "rig": "gaul_warrior_blue",
           "clip": "idle",
-          "x": -120,
-          "y": 165,
-          "scale": 0.2,
-          "depth": 0.66,
+          "x": -162.0,
+          "y": 218.2,
+          "scale": 0.248,
+          "depth": 0.7,
           "flip": false,
-          "phase": 0
+          "phase": 430
         },
         {
           "rig": "gaul_warrior",
           "clip": "idle",
-          "x": -185,
-          "y": 170,
-          "scale": 0.2,
-          "depth": 0.66,
+          "x": -226.8,
+          "y": 225.7,
+          "scale": 0.253,
+          "depth": 0.7,
           "flip": false,
-          "phase": 900
+          "phase": 860
+        },
+        {
+          "rig": "britannia_boudica",
+          "clip": "idle",
+          "x": 59.4,
+          "y": 194.4,
+          "scale": 0.348,
+          "depth": 0.75,
+          "flip": false,
+          "phase": 1290
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 226.8,
+          "y": 232.2,
+          "scale": 0.298,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1720,
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 334.8,
+          "y": 248.4,
+          "scale": 0.303,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 2150,
+          "travel": {
+            "dx": 561.6,
+            "dy": 0.0,
+            "delayMs": 500,
+            "durationMs": 12500,
+            "then": "idle"
+          }
         }
       ],
       "fx": [],
@@ -148,15 +601,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.18,
+        "bedIntensity": 0.1,
         "narration": {
           "asset": "narration_the_kings_will",
           "durationMs": 35125,
           "transcriptSha256": "84a17e74159af5cfd648cae8d0ff0c82d5bdcc8b1778ba072979fdc8b36b03cb"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "river"
+      },
+      "hotspots": [
+        {
+          "id": "house",
+          "x": 270,
+          "y": 420,
+          "title": "Rich enough to notice",
+          "text": "Large hoards of gold and silver coins and torcs have been found in Iceni country. Prasutagus had something to leave, and Rome had already lent money to people like him."
+        },
+        {
+          "id": "road",
+          "x": 690,
+          "y": 520,
+          "title": "Half and half",
+          "text": "Naming the emperor in a will was a known way to protect the rest of it. It worked when the emperor’s officials were content with a share."
+        }
+      ]
     },
     {
       "id": "what-was-taken",
@@ -183,33 +653,54 @@
       "actors": [
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": 150,
           "y": 185,
           "scale": 0.24,
           "depth": 0.7,
           "flip": true,
-          "phase": 0
+          "phase": 0,
+          "travel": {
+            "dx": 475.2,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 8000,
+            "then": "idle"
+          }
         },
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": 232,
           "y": 178,
           "scale": 0.23,
           "depth": 0.69,
           "flip": true,
-          "phase": 800
+          "phase": 800,
+          "travel": {
+            "dx": 475.2,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 8600,
+            "then": "idle"
+          }
         },
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": 330,
           "y": 182,
           "scale": 0.23,
           "depth": 0.69,
           "flip": false,
-          "phase": 1500
+          "phase": 1500,
+          "travel": {
+            "dx": 475.2,
+            "dy": 0.0,
+            "delayMs": 700,
+            "durationMs": 9200,
+            "then": "idle"
+          }
         }
       ],
       "fx": [],
@@ -227,15 +718,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.2,
+        "bedIntensity": 0.12,
         "narration": {
           "asset": "narration_what_was_taken",
           "durationMs": 42350,
           "transcriptSha256": "7d6d2c0b02f6e1638ba42141d6f299729d43bad34115378224335d4e5ba7fbe8"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "chest",
+          "x": 665,
+          "y": 540,
+          "title": "Taken by whom",
+          "text": "Tacitus is precise: soldiers took the kingdom, and slaves of the emperor’s finance office took the house. It was plunder, but it had a department."
+        },
+        {
+          "id": "loan",
+          "x": 1000,
+          "y": 470,
+          "title": "Forty million",
+          "text": "That is Dio’s figure for the money Seneca had lent in Britain and wanted back at once. Seneca also wrote essays on why wealth does not matter."
+        }
+      ]
     },
     {
       "id": "camulodunum",
@@ -249,11 +757,11 @@
       "camera": {
         "from": {
           "x": -0.12,
-          "y": 0.02,
+          "y": 0.033,
           "scale": 1.12
         },
         "x": 0.1,
-        "y": 0.08,
+        "y": -0.087,
         "scale": 1.04,
         "durationMode": "dwell",
         "durationMs": 24000,
@@ -277,6 +785,12 @@
               130
             ],
             "jitter": 0.4
+          },
+          "travel": {
+            "dx": -561.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000
           }
         },
         {
@@ -296,6 +810,12 @@
               130
             ],
             "jitter": 0.4
+          },
+          "travel": {
+            "dx": -561.6,
+            "dy": 0.0,
+            "delayMs": 500,
+            "durationMs": 12000
           }
         }
       ],
@@ -317,15 +837,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.4,
+        "bedIntensity": 0.42,
         "narration": {
           "asset": "narration_camulodunum",
           "durationMs": 45475,
           "transcriptSha256": "a8fa428ba2f72e751b31f85a1ad54e7b17c288e9e18f9916b1e58e3663a37a6d"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "fire"
+      },
+      "hotspots": [
+        {
+          "id": "temple",
+          "x": 860,
+          "y": 300,
+          "title": "Two days inside",
+          "text": "The last defenders shut themselves in the temple of Claudius. Its great stone base survived. Colchester Castle was built on top of it a thousand years later."
+        },
+        {
+          "id": "street",
+          "x": 620,
+          "y": 560,
+          "title": "No wall",
+          "text": "Tacitus says the settlers had been told to think about what was pleasant before what was useful. So there was a theatre and a council house, and no ditch."
+        }
+      ]
     },
     {
       "id": "london-is-left",
@@ -339,17 +876,94 @@
       "camera": {
         "from": {
           "x": 0.14,
-          "y": 0.02,
-          "scale": 1.04
+          "y": -0.278,
+          "scale": 1.02
         },
         "x": -0.12,
-        "y": 0.06,
-        "scale": 1.12,
+        "y": -0.398,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -194.4,
+          "y": 267.9,
+          "scale": 0.323,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "count": 6,
+          "formation": {
+            "columns": 6,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 15000
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 226.8,
+          "y": 273.3,
+          "scale": 0.303,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 16000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 313.2,
+          "y": 267.9,
+          "scale": 0.308,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 16400,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 410.4,
+          "y": 275.4,
+          "scale": 0.303,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1720,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 16800,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [
         "smoke",
         "embers"
@@ -373,7 +987,44 @@
           "asset": "narration_london_is_left",
           "durationMs": 42850,
           "transcriptSha256": "8dc78d15b9debaeb4bd66660f4417927c8877b40e8165eaed6da3ecbfddc9dd7"
+        },
+        "bed": "fire"
+      },
+      "hotspots": [
+        {
+          "id": "ash",
+          "x": 1100,
+          "y": 440,
+          "title": "A red line under London",
+          "text": "Under the City of London there is a layer of burnt clay and ash from about AD 60. Builders still dig through it. It is what is left of this fire."
+        },
+        {
+          "id": "column",
+          "x": 760,
+          "y": 620,
+          "title": "Keep up or stay",
+          "text": "The column took those who could march. Tacitus lists who stayed: women, the old, and people who were fond of the place. He says none of them were kept as prisoners."
         }
+      ],
+      "choice": {
+        "prompt": "You have a small army and London has no wall. Boudica is coming. You are the governor. What do you do?",
+        "options": [
+          {
+            "label": "Stand and defend it",
+            "reply": "He looked at his numbers, and at what had happened to the legion that rushed to Camulodunum, and decided he would lose the town and the army.",
+            "happened": false
+          },
+          {
+            "label": "Leave, with whoever can keep up",
+            "reply": "That is what he did. Tacitus says he was not moved by people’s tears. The ones who stayed were killed, and London burned.",
+            "happened": true
+          },
+          {
+            "label": "Send everyone away by river",
+            "reply": "Some may have got out that way. Our sources do not mention any plan for it, and there was very little time.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -388,11 +1039,11 @@
       "camera": {
         "from": {
           "x": -0.1,
-          "y": 0.12,
+          "y": 0.154,
           "scale": 1.12
         },
         "x": 0.1,
-        "y": 0.06,
+        "y": 0.034,
         "scale": 1.03,
         "durationMode": "dwell",
         "durationMs": 24000,
@@ -454,6 +1105,12 @@
               100
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 11000
           }
         },
         {
@@ -473,6 +1130,12 @@
               100
             ],
             "jitter": 0.3
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 11000
           }
         },
         {
@@ -503,15 +1166,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.42,
+        "bedIntensity": 0.36,
         "narration": {
           "asset": "narration_the_narrow_ground",
           "durationMs": 42625,
           "transcriptSha256": "fee477215dcb7a8361cd1c9db1a0b9155a7430505eaabf1ca1967d44119e5961"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "wedge",
+          "x": 480,
+          "y": 500,
+          "title": "Wait, then throw",
+          "text": "Tacitus says the Romans stood still until the Britons were close, threw their javelins, and then pushed out in a wedge. The wood behind meant that nobody could get round them."
+        },
+        {
+          "id": "wagons",
+          "x": 1080,
+          "y": 470,
+          "title": "The best seats",
+          "text": "The families had come to watch from wagons parked along the back of the field. When the Britons turned to run, the wagons were in the way."
+        }
+      ]
     },
     {
       "id": "what-the-war-cost",
@@ -525,12 +1205,12 @@
       "camera": {
         "from": {
           "x": 0.12,
-          "y": 0.06,
-          "scale": 1.04
+          "y": -0.561,
+          "scale": 1.02
         },
         "x": -0.1,
-        "y": 0.1,
-        "scale": 1.12,
+        "y": -0.681,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
@@ -553,6 +1233,114 @@
               110
             ],
             "jitter": 0.15
+          },
+          "travel": {
+            "dx": -518.4,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 13000
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 313.2,
+          "y": 320.8,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 800,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 313.2,
+          "y": 320.8,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 800,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 313.2,
+          "y": 320.8,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 800,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 313.2,
+          "y": 320.8,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 800,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 313.2,
+          "y": 320.8,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 800,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 313.2,
+          "y": 320.8,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 800,
+            "durationMs": 14000,
+            "then": "idle"
           }
         }
       ],
@@ -577,15 +1365,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.24,
+        "bedIntensity": 0.12,
         "narration": {
           "asset": "narration_what_the_war_cost",
           "durationMs": 45475,
           "transcriptSha256": "86b6cb1285b22ca9460fec706bb2e0229b70199cd5384bf24de240dd2d1dc2cb"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "field",
+          "x": 800,
+          "y": 560,
+          "title": "Nothing planted",
+          "text": "Tacitus says the Britons had called everybody of every age to the war and left the fields unsown, expecting to live on Roman supplies."
+        },
+        {
+          "id": "letter",
+          "x": 1300,
+          "y": 430,
+          "title": "A Roman who objected",
+          "text": "Classicianus wrote that the governor was fighting people who would have surrendered to somebody else. His tombstone was found in London, and is in the British Museum."
+        }
+      ]
     }
   ]
 }

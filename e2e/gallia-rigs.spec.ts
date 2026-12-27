@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 
 test("painted infantry rigs load every clip, scrub cleanly and retain a clean numerical lint report", async ({ page }, testInfo) => {
   test.setTimeout(120_000);

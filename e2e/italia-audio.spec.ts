@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 import { installAudioProbe, audioState } from "./audio-probe";
 import italia from "../content/regions/italia.json";
 
@@ -44,7 +44,7 @@ test("failed Italia narration preserves prose and advances with reading-time fal
   await page.getByRole("heading", { name: italia.beats[0].headline, exact: true }).click();
   await expect(player).toHaveAttribute("data-narration-state", "failed");
   await expect(page.getByText(italia.beats[0].body, { exact: true })).toBeVisible();
-  await page.getByRole("button", { name: "▶ Autoplay", exact: true }).click();
+  await page.getByRole("button", { name: "▶ Play", exact: true }).click();
   await expect(page.getByRole("tab", { name: /^Go to beat 2:/ })).toHaveAttribute("aria-current", "true", { timeout: 50_000 });
   await expect(player).toHaveAttribute("data-narration-state", "playing");
   await page.keyboard.press("Escape");

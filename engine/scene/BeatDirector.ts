@@ -14,6 +14,9 @@ import type { NarrationStatus } from "../audio/NarrationTrack";
 
 export const NARRATION_END_HOLD_MS = 1000;
 
+/** A question needs longer on screen than a finished sentence does. */
+export const CHOICE_HOLD_MS = 9000;
+
 export interface BeatDirectorSnapshot {
   index: number;
   autoplay: boolean;
@@ -24,6 +27,7 @@ export class BeatDirector {
   private snapshot: BeatDirectorSnapshot;
   private readonly listeners = new Set<() => void>();
   private dwellTimer: ReturnType<typeof setTimeout> | null = null;
+  private held = false;
   private narrationStatus: NarrationStatus = "fallback";
 
   constructor(beats: readonly SceneBeat[], startIndex = 0) {
@@ -58,6 +62,14 @@ export class BeatDirector {
   setAutoplay(autoplay: boolean): void {
     if (autoplay === this.snapshot.autoplay) return;
     this.applySnapshot({ autoplay });
+  }
+
+  /** Keeps autoplay on this beat while the reader has something open. */
+  setHeld(held: boolean): void {
+    if (held === this.held) return;
+    this.held = held;
+    this.clearDwellTimer();
+    if (this.snapshot.autoplay) this.armDwellTimer();
   }
 
   setNarrationStatus(beatId: string, status: NarrationStatus): void {
@@ -96,9 +108,9 @@ export class BeatDirector {
   }
 
   private armDwellTimer(): void {
-    if (this.narrationStatus === "loading" || this.narrationStatus === "playing") return;
+    if (this.held || this.narrationStatus === "loading" || this.narrationStatus === "playing" || this.narrationStatus === "paused") return;
     const beat = this.beats[this.snapshot.index];
-    const dwellMs = this.narrationStatus === "ended" ? NARRATION_END_HOLD_MS : computeAutoplayDwellMs(beat.body);
+    const dwellMs = this.narrationStatus === "ended" ? (beat.choice ? CHOICE_HOLD_MS : NARRATION_END_HOLD_MS) : computeAutoplayDwellMs(beat.body);
     this.dwellTimer = setTimeout(() => {
       // At the last beat there's nowhere left to advance to — stop
       // autoplay instead of silently doing nothing forever.

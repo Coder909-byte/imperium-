@@ -1,7 +1,8 @@
 import { Container, Texture } from "pixi.js";
 import { SceneActors } from "./SceneActors";
 import type { FrameTicker } from "./deviceTier";
-import type { ScenePlane, RigDef } from "./types";
+import type { SceneBeat, ScenePlane, RigDef } from "./types";
+import { SceneLife } from "./living/SceneLife";
 import { ParallaxPlane } from "./layers/ParallaxPlane";
 import { computePlaceholderBand } from "./layers/placeholderBand";
 import { createPlaceholderTexture } from "./layers/placeholderTexture";
@@ -15,14 +16,16 @@ export class SceneLayers {
   readonly container = new Container();
   readonly planes = new Map<string, ParallaxPlane>();
   actors: SceneActors | undefined;
+  life: SceneLife | undefined;
   private textures = new Map<string, Texture>();
   private destroyed = false;
   private debugArt = false;
 
-  async init(defs: readonly ScenePlane[], rigs: readonly RigDef[], ticker: FrameTicker, debugArt = false): Promise<void> {
+  async init(defs: readonly ScenePlane[], rigs: readonly RigDef[], ticker: FrameTicker, debugArt = false, beats: readonly SceneBeat[] = []): Promise<void> {
     this.debugArt = debugArt;
     const urls = new Set([
       ...defs.flatMap((plane) => (plane.compositeSources ?? [plane]).flatMap((source) => source.assetUrl ? [source.assetUrl] : [])),
+      ...beats.flatMap((beat) => (beat.props ?? []).map((prop) => prop.assetUrl)),
       ...rigs.flatMap((rig) => rig.parts.map((part) => part.texture).filter((texture) => texture.startsWith("/assets/"))),
     ]);
     this.textures = await loadTextures(urls);
@@ -32,6 +35,7 @@ export class SceneLayers {
       this.addPlane(def, index, defs.some((plane) => plane.assetUrl));
     });
     this.actors = new SceneActors({ layersContainer: this.container, ticker, rigDefs: rigs, textures: this.textures });
+    this.life = new SceneLife({ layersContainer: this.container, ticker, planes: this.planes, defs, textures: this.textures });
   }
 
   /** Reuses decoded sources when the frame monitor downgrades a high
@@ -71,6 +75,7 @@ export class SceneLayers {
   destroy(): void {
     this.destroyed = true;
     this.actors?.destroy();
+    this.life?.destroy();
     for (const plane of this.planes.values()) plane.destroy();
     this.planes.clear();
     destroyTextures(this.textures);

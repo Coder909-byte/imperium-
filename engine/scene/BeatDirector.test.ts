@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { BeatDirector, NARRATION_END_HOLD_MS } from "./BeatDirector";
+import { BeatDirector, CHOICE_HOLD_MS, NARRATION_END_HOLD_MS } from "./BeatDirector";
 import type { SceneBeat } from "./types";
 
 function makeBeat(id: string, wordCount: number): SceneBeat {
@@ -186,5 +186,35 @@ describe("BeatDirector autoplay dwell", () => {
     director.destroy();
     vi.advanceTimersByTime(10000);
     expect(director.getSnapshot().index).toBe(0);
+  });
+
+  describe("while the reader is busy", () => {
+    beforeEach(() => vi.useFakeTimers());
+    afterEach(() => vi.useRealTimers());
+
+    it("does not turn the page while something is open, then carries on", () => {
+      const director = new BeatDirector([makeBeat("a", 10), makeBeat("b", 10)]);
+      director.setAutoplay(true);
+      director.setHeld(true);
+      vi.advanceTimersByTime(120_000);
+      expect(director.getSnapshot().index).toBe(0);
+      director.setHeld(false);
+      vi.advanceTimersByTime(120_000);
+      expect(director.getSnapshot().index).toBe(1);
+    });
+
+    it("waits for a paused voice and leaves longer for a question", () => {
+      const asked = { ...makeBeat("a", 10), choice: { prompt: "?", options: [] } };
+      const director = new BeatDirector([asked, makeBeat("b", 10)]);
+      director.setAutoplay(true);
+      director.setNarrationStatus("a", "paused");
+      vi.advanceTimersByTime(120_000);
+      expect(director.getSnapshot().index).toBe(0);
+      director.setNarrationStatus("a", "ended");
+      vi.advanceTimersByTime(CHOICE_HOLD_MS - 1);
+      expect(director.getSnapshot().index).toBe(0);
+      vi.advanceTimersByTime(1);
+      expect(director.getSnapshot().index).toBe(1);
+    });
   });
 });

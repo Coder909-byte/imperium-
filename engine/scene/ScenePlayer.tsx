@@ -6,13 +6,13 @@
 // callback so this component doesn't know "/atlas" exists, matching the
 // engine's generalise-to-other-civilisations goal. No content imports:
 // `region` arrives already adapted to engine/scene/types.ts's shapes.
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { BeatDirector } from "./BeatDirector";
 import { useSceneAudio } from "../audio/useSceneAudio";
 import { SceneCaptions } from "./SceneCaptions";
 import { SceneResume } from "./SceneResume";
 import { SceneArtDiagnostics } from "./SceneArtDiagnostics";
-import { cameraForBeat, LAYER_REVEAL_MS } from "./beatTiming";
+import { cameraForBeat, LAYER_REVEAL_MS, storyMinutes } from "./beatTiming";
 import { SCENE_SPACE } from "./sceneSpace";
 import { Camera } from "./Camera";
 import { detectStartingTier, readNavigatorSignals, type DeviceTier } from "./deviceTier";
@@ -20,6 +20,11 @@ import type { SceneActors } from "./SceneActors";
 import { SceneLayers } from "./SceneLayers";
 import { SceneRenderer } from "./SceneRenderer";
 import { SceneEffects } from "./SceneEffects";
+import type { SceneLife } from "./living/SceneLife";
+import { SceneHotspots } from "./SceneHotspots";
+import { ScenePlayButton } from "./ScenePlayButton";
+import { usePointerParallax, useSceneKeys } from "./useSceneInput";
+import { useDiscoveries } from "./useDiscoveries";
 import type { ParallaxPlane } from "./layers/ParallaxPlane";
 import { selectScenePlanesForTier, selectVisiblePlanes } from "./layers/selectActivePlanes";
 import type { SceneRegion } from "./types";
@@ -54,6 +59,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
   const cameraRef = useRef<Camera | null>(null);
   const effectsRef = useRef<SceneEffects | null>(null);
   const actorsRef = useRef<SceneActors | null>(null);
+  const lifeRef = useRef<SceneLife | null>(null);
   const planesRef = useRef<Map<string, ParallaxPlane>>(new Map());
   const hasAppliedBeatRef = useRef(false);
   const [tier, setTier] = useState<DeviceTier>(forcedTier ?? "high");
@@ -66,6 +72,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
   const [beatDirector] = useState(() => new BeatDirector(region.beats, region.beats.findIndex(({ id }) => id === initialBeatId)));
 
   const [engineReady, setEngineReady] = useState(false);
+  const [readyRenderer, setReadyRenderer] = useState<SceneRenderer | null>(null);
   const [renderError, setRenderError] = useState<string | null>(null);
   // Lazy initializer, not an effect — mirrors AtlasMap.tsx: reducedMotion
   // only gates imperative Pixi/GSAP behaviour here, never which DOM
@@ -79,7 +86,13 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
   const beat = region.beats[beatState.index];
   useEffect(() => { onBeatChange?.(beat.id); }, [onBeatChange, beat.id]);
   const audio = useSceneAudio(region, beatDirector);
-  const { stop: stopAudio } = audio;
+  const { stop: stopAudio, startIfAllowed, pause: pauseVoice, resume: resumeVoice } = audio;
+  const { found, discover } = useDiscoveries(region.id);
+  const [started, setStarted] = useState(false);
+  const setPlaying = (playing: boolean) => {
+    if (playing) { setStarted(true); resumeVoice(); } else pauseVoice();
+    beatDirector.setAutoplay(playing);
+  };
   const narrationFailed = audio.narrationStatus === "failed";
   useEffect(() => { if (narrationFailed) onProblem?.("narration"); }, [narrationFailed, onProblem]);
   useEffect(() => { if (audio.failed) onProblem?.("ambience"); }, [audio.failed, onProblem]);
@@ -93,6 +106,8 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
   }, []);
 
   useEffect(() => () => beatDirector.destroy(), [beatDirector]);
+
+  const holdAutoplay = useCallback((held: boolean) => beatDirector.setHeld(held), [beatDirector]);
 
   // Mounts the Pixi engine. Safe under React StrictMode's dev-only
   // mount->cleanup->mount: SceneRenderer.init() checks its own status
@@ -133,11 +148,12 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
       const initialTierGuess = forcedTier ?? detectStartingTier(readNavigatorSignals());
       const planeDefs = selectScenePlanesForTier(region.planes, initialTierGuess, region.beats);
       setRenderedPlanes(planeDefs);
-      await layers.init(planeDefs, region.rigs, renderer.getTicker(), debugArt);
+      await layers.init(planeDefs, region.rigs, renderer.getTicker(), debugArt, region.beats);
       if (cancelled) { layers.destroy(); return; }
       renderer.cameraContainer.addChild(layers.container);
       planesRef.current = layers.planes;
       actorsRef.current = layers.actors ?? null;
+      lifeRef.current = layers.life ?? null;
 
       const effects = new SceneEffects({
         stage: renderer.getStage(),
@@ -150,6 +166,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
       if (forcedChainEnabled !== undefined) effects.setChainEnabled(forcedChainEnabled);
       effectsRef.current = effects;
       setTier(effects.deviceTier.getSnapshot().tier);
+      layers.life?.setTier(effects.deviceTier.getSnapshot().tier);
 
       // Includes approved image loading as well as graph construction.
       performance.mark("imperium:scene-graph-built");
@@ -160,6 +177,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
       unsubscribeTier = effects.deviceTier.subscribe(() => {
         const snapshot = effects.deviceTier.getSnapshot();
         setTier(snapshot.tier);
+        layers.life?.setTier(snapshot.tier);
         if (snapshot.tier !== "low") return;
         const lowDefs = selectScenePlanesForTier(region.planes, "low", region.beats);
         layers.applyLowTier(lowDefs);
@@ -169,7 +187,14 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
         setRenderedPlanes(lowDefs);
       });
 
+      setReadyRenderer(renderer);
       setEngineReady(true);
+      // A visitor who clicked the map has already allowed sound, so the story
+      // starts by itself once its picture is up. Everyone else gets the button.
+      if (startIfAllowed()) {
+        setStarted(true);
+        if (!window.matchMedia(REDUCED_MOTION_QUERY).matches) beatDirector.setAutoplay(true);
+      }
     }).catch((cause: unknown) => {
       layers.destroy();
       cameraRef.current?.destroy();
@@ -189,10 +214,12 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
       effectsRef.current = null;
       layers.destroy();
       actorsRef.current = null;
+      lifeRef.current = null;
       planesRef.current = new Map();
       renderer.destroy();
       rendererRef.current = null;
       hasAppliedBeatRef.current = false;
+      setReadyRenderer(null);
       setEngineReady(false);
     };
     // region/forcedTier/forcedLut/forcedChainEnabled are treated as stable
@@ -209,8 +236,10 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
     cameraRef.current?.setReducedMotion(reducedMotion);
     effectsRef.current?.setReducedMotion(reducedMotion);
     actorsRef.current?.setReducedMotion(reducedMotion);
+    lifeRef.current?.setReducedMotion(reducedMotion);
     if (reducedMotion) {
       for (const plane of planesRef.current.values()) plane.setPointerOffset(0, 0);
+      lifeRef.current?.setPointer(0, 0);
     }
   }, [reducedMotion, engineReady]);
 
@@ -242,6 +271,7 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
     for (const [id, plane] of planesRef.current) {
       plane.setVisible(visible.has(id), fadeMs);
     }
+    lifeRef.current?.applyBeat(beat, visible);
     if (!hasAppliedBeatRef.current) renderer.afterNextRender(() => performance.mark("imperium:scene-presented"));
     hasAppliedBeatRef.current = true;
   }, [engineReady, beat, reducedMotion, region]);
@@ -254,42 +284,14 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
     effectsRef.current?.setLutPreset(forcedLut);
   }, [engineReady, forcedLut]);
 
-  // Pointer parallax — skipped entirely under reduced motion (PRD §12),
-  // not just zeroed, so no listener cost is paid either.
-  useEffect(() => {
-    if (reducedMotion) return;
-    const hostEl = containerRef.current;
-    if (!hostEl) return;
-    function handlePointerMove(event: PointerEvent) {
-      const rect = hostEl!.getBoundingClientRect();
-      if (rect.width === 0 || rect.height === 0) return;
-      const nx = ((event.clientX - rect.left) / rect.width) * 2 - 1;
-      const ny = ((event.clientY - rect.top) / rect.height) * 2 - 1;
-      for (const plane of planesRef.current.values()) plane.setPointerOffset(nx, ny);
-    }
-    hostEl.addEventListener("pointermove", handlePointerMove);
-    return () => hostEl.removeEventListener("pointermove", handlePointerMove);
-  }, [reducedMotion]);
+  const movePictures = useCallback((nx: number, ny: number) => {
+    for (const plane of planesRef.current.values()) plane.setPointerOffset(nx, ny);
+    lifeRef.current?.setPointer(nx, ny);
+  }, []);
+  usePointerParallax(containerRef, !reducedMotion, movePictures);
+  useSceneKeys({ next: () => beatDirector.next(), previous: () => beatDirector.previous(), activate: audio.activate, exit: exitScene });
 
-  useEffect(() => {
-    function handleKeyDown(event: KeyboardEvent) {
-      if (event.key === "ArrowRight") {
-        event.preventDefault();
-        beatDirector.next();
-        audio.activate(event);
-      } else if (event.key === "ArrowLeft") {
-        event.preventDefault();
-        beatDirector.previous();
-        audio.activate(event);
-      } else if (event.key === "Escape") {
-        event.preventDefault();
-        stopAudio();
-        onExit();
-      }
-    }
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [beatDirector, onExit, stopAudio, audio]);
+  const allHotspots = region.beats.flatMap(({ hotspots }) => hotspots ?? []);
 
   return (
     <div
@@ -303,7 +305,12 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
       data-narration-state={audio.narrationStatus}
       data-visible-planes={selectVisiblePlanes(renderedPlanes, tier, beat.visibleLayers).flatMap((plane) => (plane.compositeSources ?? [plane]).map((source) => source.id)).join(",")}
     >
-      <div ref={containerRef} className={styles.canvasHost} />
+      <div className={styles.stage}>
+        <div ref={containerRef} className={styles.canvasHost} />
+        {engineReady && <SceneHotspots key={beat.id} hotspots={beat.hotspots ?? []} renderer={readyRenderer} found={found} onHold={holdAutoplay}
+          onOpen={hotspot => { discover(hotspot.id); lifeRef.current?.react(hotspot.x, hotspot.y, hotspot.prop); }} />}
+        {engineReady && !started && beatState.index === 0 && <ScenePlayButton narrated={audio.narrationAvailable && !audio.muted} minutes={storyMinutes(region.beats)} onPlay={() => setPlaying(true)} />}
+      </div>
       {renderError && <p role="alert" className={styles.renderError}>{renderError}</p>}
       <div className={styles.topBar} />
       {(region.planes.some((plane) => !plane.assetUrl || plane.draft) || region.rigs.some((rig) => rig.draft || rig.parts.some((part) => !part.texture.startsWith("/assets/")))
@@ -317,7 +324,8 @@ export function ScenePlayer({ region, onExit, onQuiz, onBeatChange, onProblem, t
       <SceneCaptions region={region} beat={beat} index={beatState.index} autoplay={beatState.autoplay} audio={audio} textHref={textHref}
         onQuiz={onQuiz ? () => { stopAudio(); onQuiz(); } : undefined}
         previous={() => beatDirector.previous()} next={() => beatDirector.next()} jumpTo={(index) => beatDirector.jumpTo(index)}
-        toggleAutoplay={() => beatDirector.setAutoplay(!beatState.autoplay)} />
+        onChoice={() => setStarted(true)} discovered={{ found: allHotspots.filter(({ id }) => found.has(id)).length, total: allHotspots.length }}
+        toggleAutoplay={() => setPlaying(!beatState.autoplay)} />
       {debugArt && <SceneArtDiagnostics region={region} beat={beat} planes={renderedPlanes} />}
     </div>
   );

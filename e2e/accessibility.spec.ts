@@ -1,5 +1,5 @@
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page } from "./direct-visit";
 
 // Automated rules catch roughly the mechanical half of WCAG. They do not
 // replace a screen-reader pass; docs/m11-launch-scope.md tracks that.

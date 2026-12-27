@@ -12,11 +12,19 @@ const isolatedRegion = () => {
   region.scene.planes.forEach((plane) => { plane.placeholder = true; });
   region.scene.audioAssets = {};
   region.scene.audioPlaceholder = true;
-  region.beats.forEach((beat) => { delete beat.audio.cue; delete beat.audio.cueVolume; delete beat.audio.narration; });
+  region.beats.forEach((beat) => { delete beat.audio.cue; delete beat.audio.cueVolume; delete beat.audio.narration; delete beat.audio.bed; beat.props = []; });
   return region;
 };
 
 describe("approved asset boundary", () => {
+  it("lets project-made sound through only under its own scope and an honest licence line", () => {
+    const sound = ManifestEntry.parse({ ...approved, file: "public/assets/shared/audio/rain.mp3", licence: "Project-made procedural sound",
+      procedural: { script: "scripts/synthesize-ambience.py", name: "rain", seed: 1 }, approval: { ...approved.approval, scope: "procedural-sound" } });
+    expect(approvedAssetUrl("shared/audio/rain.mp3", [sound])).toBe("/assets/shared/audio/rain.mp3");
+    expect(approvedAssetUrl("shared/audio/rain.mp3", [{ ...sound, licence: "CC0" }])).toBeUndefined();
+    expect(approvedAssetUrl("shared/audio/rain.mp3", [{ ...sound, approval: { ...sound.approval!, scope: "asset" } }])).toBeUndefined();
+    expect(approvedAssetUrl("shared/audio/rain.mp3", [sound], "structure-draft")).toBeUndefined();
+  });
   it("keeps character-draft permission separate from scenery, structures and final rig art", () => {
     const source = ManifestEntry.parse({ ...approved, file: "content/assets/staging/helmet.jpg" });
     const draft = ManifestEntry.parse({ ...approved, licence: "Owner-approved provisional AI-assisted personnel",

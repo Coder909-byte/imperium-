@@ -8,8 +8,9 @@
 |---|---|
 | Story | Six beats, 427–545 characters each, with linked sources and a "Reading the scene" note on every beat. |
 | Scenery | Six different backdrops at 1600×686, marked as drafts so the "Artwork in progress" badge stays visible. |
-| Figures | A new Boudica seen from behind, after Dio 62.2. Roman and British soldiers reuse the Gallia figures. |
-| Sound | Italia's wind and the existing cloth cue, unchanged. |
+| Figures | A new Boudica seen from behind, after Dio 62.2. The Gallia infantry walks in beats two, four, five and six. The Gallic figures appear in beats one, three and five. Townspeople drawn for the project appear in beats one, four and six. |
+| Movement and things to do | 2026-12-27, not reviewed by the owner: moving pictures and figures, 12 points to look closer at, and an unscored question in beat four ([ADR 023](../adr/023-living-scenes.md)). |
+| Sound | Italia's wind and the existing cloth cue, unchanged. Calculated background loops: river, night, fire, march. |
 | Narration | Six recordings in the existing stock voice, 1,312,296 bytes. A speech recogniser heard the full text in every one. **Nobody has listened to them yet**, and names may be mispronounced. |
 | Quiz | Five questions, 90 XP. See [Aegyptus](aegyptus-status.md) for the current campaign total. |
 | Size | 0.75 MB of the 2.5 MiB limit, which leaves room for six recordings. |

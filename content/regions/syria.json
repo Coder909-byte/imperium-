@@ -23,7 +23,11 @@
       "narration_clubs_against_iron": "syria/audio/narration-clubs-against-iron.mp3",
       "narration_an_insult_from_the_wall": "syria/audio/narration-an-insult-from-the-wall.mp3",
       "narration_the_fastest_camel": "syria/audio/narration-the-fastest-camel.mp3",
-      "narration_two_endings_for_a_queen": "syria/audio/narration-two-endings-for-a-queen.mp3"
+      "narration_two_endings_for_a_queen": "syria/audio/narration-two-endings-for-a-queen.mp3",
+      "crowd": "shared/audio/crowd.mp3",
+      "march": "shared/audio/march.mp3",
+      "river": "shared/audio/river.mp3",
+      "night": "shared/audio/night.mp3"
     },
     "planes": [
       {
@@ -33,7 +37,61 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sway",
+            "x": 100,
+            "y": 330,
+            "rx": 150,
+            "ry": 90,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 1420,
+            "y": 320,
+            "rx": 260,
+            "ry": 100,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 340,
+            "y": 320,
+            "rx": 90,
+            "ry": 60,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 520,
+            "width": 800,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 900,
+            "y": 110,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "false-emperor",
@@ -42,7 +100,80 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 325,
+            "y": 390,
+            "rx": 330,
+            "ry": 130,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 1290,
+            "y": 390,
+            "rx": 330,
+            "ry": 130,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 200,
+            "rx": 900,
+            "ry": 220,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 180,
+            "y": 408,
+            "width": 14,
+            "size": 0.5
+          },
+          {
+            "kind": "fire",
+            "x": 330,
+            "y": 385,
+            "width": 14,
+            "size": 0.5
+          },
+          {
+            "kind": "fire",
+            "x": 470,
+            "y": 408,
+            "width": 14,
+            "size": 0.5
+          },
+          {
+            "kind": "fire",
+            "x": 1130,
+            "y": 408,
+            "width": 14,
+            "size": 0.5
+          },
+          {
+            "kind": "fire",
+            "x": 1280,
+            "y": 380,
+            "width": 14,
+            "size": 0.5
+          },
+          {
+            "kind": "fire",
+            "x": 1430,
+            "y": 408,
+            "width": 14,
+            "size": 0.5
+          }
+        ]
       },
       {
         "id": "clubs-at-emesa",
@@ -51,7 +182,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 200,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 900,
+            "ry": 130,
+            "strength": 0.7,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 430,
+            "rx": 900,
+            "ry": 60,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 680,
+            "y": 520,
+            "width": 220,
+            "size": 0.9
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 540,
+            "width": 700,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 1290,
+            "y": 350,
+            "width": 80,
+            "size": 1.3
+          }
+        ]
       },
       {
         "id": "insult-on-the-wall",
@@ -60,7 +243,43 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 900,
+            "ry": 130,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 560,
+            "width": 700,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 800,
+            "y": 80,
+            "width": 300,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "camel-at-the-river",
@@ -69,7 +288,61 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 800,
+            "y": 372,
+            "rx": 900,
+            "ry": 44,
+            "strength": 0.9,
+            "speed": 1
+          },
+          {
+            "kind": "sway",
+            "x": 800,
+            "y": 450,
+            "rx": 900,
+            "ry": 60,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 238,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "rock",
+            "x": 1190,
+            "y": 440,
+            "rx": 210,
+            "ry": 50,
+            "strength": 0.8,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 1000,
+            "y": 390,
+            "width": 500,
+            "size": 0.8
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 560,
+            "width": 600,
+            "size": 0.7
+          }
+        ]
       },
       {
         "id": "fallen-columns",
@@ -78,7 +351,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 212,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 480,
+            "rx": 900,
+            "ry": 200,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 490,
+            "rx": 900,
+            "ry": 60,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 450,
+            "y": 220,
+            "width": 60,
+            "size": 1.5
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 520,
+            "width": 700,
+            "size": 1
+          },
+          {
+            "kind": "leaves",
+            "x": 300,
+            "y": 400,
+            "width": 500,
+            "size": 0.6
+          }
+        ]
       }
     ]
   },
@@ -95,17 +420,69 @@
       "camera": {
         "from": {
           "x": -0.14,
-          "y": 0.04,
+          "y": -0.561,
           "scale": 1.02
         },
         "x": 0.12,
-        "y": -0.08,
-        "scale": 1.12,
+        "y": -0.681,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": -194.4,
+          "y": 320.8,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "travel": {
+            "dx": -669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 14000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": -64.8,
+          "y": 304.6,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 860,
+          "travel": {
+            "dx": -669.6,
+            "dy": 0.0,
+            "delayMs": 500,
+            "durationMs": 14600,
+            "then": "talk"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 113.4,
+          "y": 310.0,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 464.4,
+            "dy": 0.0,
+            "delayMs": 1200,
+            "durationMs": 10000,
+            "then": "talk"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -121,15 +498,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.18,
+        "bedIntensity": 0.2,
         "narration": {
           "asset": "narration_a_city_that_kept_going",
           "durationMs": 40550,
           "transcriptSha256": "5380fbac1c7b7ece0dcc4c9c6cafe3a20d8463aed3c1a5df5d94644175fe0834"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "hotspots": [
+        {
+          "id": "bales",
+          "x": 1240,
+          "y": 535,
+          "title": "What went through",
+          "text": "Silk, spices, perfume and dye all passed through Palmyra. A tax list carved in stone survives from the city, and it says what each camel load had to pay."
+        },
+        {
+          "id": "street",
+          "x": 420,
+          "y": 300,
+          "title": "A street of columns",
+          "text": "Columns still line Palmyra’s main street. Statues of rich merchants once stood on them. Some of the ruins were blown up in 2015."
+        }
+      ]
     },
     {
       "id": "the-wrong-emperor",
@@ -143,17 +537,48 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": 0.05,
-          "scale": 1.03
+          "y": -0.311,
+          "scale": 1.02
         },
         "x": -0.04,
-        "y": -0.12,
-        "scale": 1.18,
+        "y": -0.431,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "talk",
+          "x": 378.0,
+          "y": 270.0,
+          "scale": 0.534,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "talk",
+          "x": 496.8,
+          "y": 280.8,
+          "scale": 0.534,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "talk",
+          "x": -464.4,
+          "y": 275.4,
+          "scale": 0.534,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 1290
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -169,14 +594,138 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.26,
+        "bedIntensity": 0.34,
         "narration": {
           "asset": "narration_the_wrong_emperor",
           "durationMs": 44350,
           "transcriptSha256": "4698cc12416414df6ae59027e4f7fba7a63b1974eaabf54594953cdab7d47795"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "props": [
+        {
+          "id": "cart",
+          "asset": "syria/false-emperor--cart.webp",
+          "x": 800.5,
+          "y": 553.0,
+          "width": 519,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -760,
+            "durationMs": 15000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "bob",
+            "amount": 1.6,
+            "periodMs": 620,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "cloak",
+          "asset": "syria/false-emperor--cloak.webp",
+          "x": 800.5,
+          "y": 505,
+          "width": 255,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            1
+          ],
+          "enter": {
+            "dx": -760,
+            "durationMs": 15000,
+            "ease": "power1.out"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 1.6,
+            "periodMs": 1500,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "wheel",
+          "asset": "syria/false-emperor--wheel.webp",
+          "x": 650.5,
+          "y": 540.5,
+          "width": 99,
+          "depth": 0.55,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -760,
+            "durationMs": 15000,
+            "ease": "power1.out",
+            "rotation": -967
+          }
+        },
+        {
+          "id": "wheel-far",
+          "asset": "syria/false-emperor--wheel-far.webp",
+          "x": 950.5,
+          "y": 540.5,
+          "width": 99,
+          "depth": 0.55,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -760,
+            "durationMs": 15000,
+            "ease": "power1.out",
+            "rotation": -967
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "emperor",
+          "x": 800,
+          "y": 380,
+          "title": "Close enough in the dark",
+          "text": "Zosimus says Zabdas found a man going grey who looked something like the emperor. Nobody records his name, or what happened to him when the queen left town.",
+          "prop": "cloak"
+        },
+        {
+          "id": "torches",
+          "x": 1290,
+          "y": 385,
+          "title": "One evening’s head start",
+          "text": "The news of the defeat was on its way to Antioch. The parade only had to last until dark. By morning the army and the queen were on the road to Emesa."
+        }
+      ],
+      "choice": {
+        "prompt": "You have lost the battle and the city does not know yet. You are Zabdas. What do you do?",
+        "options": [
+          {
+            "label": "Tell Antioch the truth",
+            "reply": "He was afraid the people would attack his men once they heard. They had ties with both sides, and a beaten army is easy to blame.",
+            "happened": false
+          },
+          {
+            "label": "Parade a fake emperor",
+            "reply": "That is what he did, with a man who looked a little like Aurelian. It bought one night, and he used it to leave.",
+            "happened": true
+          },
+          {
+            "label": "Shut the gates and fight",
+            "reply": "His best cavalry had just been worn out and beaten. The wall would have had to hold off the army outside and the people inside.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -191,12 +740,12 @@
       "camera": {
         "from": {
           "x": -0.12,
-          "y": 0.02,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": 0.08,
-        "y": -0.12,
-        "scale": 1.15,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
@@ -219,10 +768,175 @@
               120
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": 496.8,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 9000,
+            "then": "thrust"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -540.0,
+          "y": 331.6,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 9000,
+            "then": "thrust"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -540.0,
+          "y": 331.6,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 9000,
+            "then": "thrust"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -540.0,
+          "y": 331.6,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 9000,
+            "then": "thrust"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -540.0,
+          "y": 331.6,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 9000,
+            "then": "thrust"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -540.0,
+          "y": 331.6,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 9000,
+            "then": "thrust"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -540.0,
+          "y": 331.6,
+          "scale": 0.472,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -496.8,
+            "dy": 0.0,
+            "delayMs": 400,
+            "durationMs": 9000,
+            "then": "thrust"
           }
         }
       ],
-      "fx": [],
+      "fx": [
+        "dust"
+      ],
       "sources": [
         {
           "label": "Zosimus, New History 1.53 — the battle at Emesa and the clubs of the Palestinians.",
@@ -233,15 +947,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.4,
+        "bedIntensity": 0.3,
         "narration": {
           "asset": "narration_clubs_against_iron",
           "durationMs": 40500,
           "transcriptSha256": "c51e449b58573c6f21112bba07a828074d862504afb24441de16fa82c31ed0d9"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "armour",
+          "x": 680,
+          "y": 520,
+          "title": "Too hot, too heavy",
+          "text": "Man and horse both wore iron scales. It worked very well against arrows and blades. It also had to be carried, by the horse, in Syrian heat."
+        },
+        {
+          "id": "clubs",
+          "x": 1130,
+          "y": 560,
+          "title": "Wood against iron",
+          "text": "Zosimus says the men from Palestine hit the riders with clubs and staves. A dented iron coat is still on, and the man inside it has still been hit."
+        }
+      ]
     },
     {
       "id": "an-insult-from-the-wall",
@@ -255,17 +986,90 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": -0.05,
-          "scale": 1.03
+          "y": -0.278,
+          "scale": 1.02
         },
         "x": -0.04,
-        "y": 0.06,
-        "scale": 1.18,
+        "y": -0.398,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_blue",
+          "clip": "talk",
+          "x": -205.2,
+          "y": -50.8,
+          "scale": 0.164,
+          "depth": 0.45,
+          "flip": false,
+          "phase": 430
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "talk",
+          "x": 172.8,
+          "y": -50.8,
+          "scale": 0.164,
+          "depth": 0.45,
+          "flip": true,
+          "phase": 860
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -507.6,
+          "y": 275.4,
+          "scale": 0.509,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 1290,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              230,
+              50
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 6500,
+            "then": "raise"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 572.4,
+          "y": 270.0,
+          "scale": 0.497,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1720,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              230,
+              50
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 6500,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -277,15 +1081,55 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.32,
+        "bedIntensity": 0.24,
         "narration": {
           "asset": "narration_an_insult_from_the_wall",
           "durationMs": 37100,
           "transcriptSha256": "e7ffb97848d46fd6a81b7f6990ff3d751847efd69008824e42aca509e7332f8c"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "crowd"
+      },
+      "props": [
+        {
+          "id": "arrow",
+          "asset": "syria/insult-on-the-wall--arrow.webp",
+          "x": 656.0,
+          "y": 448.0,
+          "width": 280,
+          "depth": 0.6,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -520,
+            "dy": 534,
+            "alpha": 0,
+            "delayMs": 4200,
+            "durationMs": 700,
+            "ease": "none"
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "arrow",
+          "x": 690,
+          "y": 440,
+          "title": "One shot",
+          "text": "The Persian asked permission first. Zosimus says he drew his bow behind the men covering him, waited for the joker to lean out, and hit him in front of everybody.",
+          "prop": "arrow"
+        },
+        {
+          "id": "wall",
+          "x": 1000,
+          "y": 290,
+          "title": "Rude, and wrong",
+          "text": "The defenders were confident because armies in the desert usually run out of food first. Aurelian had arranged for his to be delivered. The city had not."
+        }
+      ]
     },
     {
       "id": "the-fastest-camel",
@@ -299,17 +1143,44 @@
       "camera": {
         "from": {
           "x": -0.22,
-          "y": 0.02,
-          "scale": 1.08
+          "y": -0.345,
+          "scale": 1.12
         },
         "x": -0.02,
-        "y": -0.06,
-        "scale": 1.15,
+        "y": -0.465,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -723.6,
+          "y": 286.2,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 3,
+          "formation": {
+            "columns": 3,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 9000,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -321,15 +1192,155 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.24,
+        "bedIntensity": 0.26,
         "narration": {
           "asset": "narration_the_fastest_camel",
           "durationMs": 38000,
           "transcriptSha256": "4e617933bdc4e9dc045ea9634de5e07df120604b80558b6de84b606b175e5da4"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "river"
+      },
+      "props": [
+        {
+          "id": "camel-leg-492",
+          "asset": "syria/camel-at-the-river--camel-leg-492.webp",
+          "x": 495.5,
+          "y": 443.9,
+          "width": 37,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.04
+          ],
+          "enter": {
+            "dx": -620,
+            "durationMs": 15000,
+            "ease": "none"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 11,
+            "periodMs": 1400,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "camel-leg-676",
+          "asset": "syria/camel-at-the-river--camel-leg-676.webp",
+          "x": 679.5,
+          "y": 443.9,
+          "width": 37,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.04
+          ],
+          "enter": {
+            "dx": -620,
+            "durationMs": 15000,
+            "ease": "none"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 11,
+            "periodMs": 1400,
+            "phaseMs": 700,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "camel-leg-452",
+          "asset": "syria/camel-at-the-river--camel-leg-452.webp",
+          "x": 452.5,
+          "y": 443.9,
+          "width": 35,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.04
+          ],
+          "enter": {
+            "dx": -620,
+            "durationMs": 15000,
+            "ease": "none"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 11,
+            "periodMs": 1400,
+            "phaseMs": 700,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "camel-leg-640",
+          "asset": "syria/camel-at-the-river--camel-leg-640.webp",
+          "x": 640.0,
+          "y": 443.9,
+          "width": 36,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.04
+          ],
+          "enter": {
+            "dx": -620,
+            "durationMs": 15000,
+            "ease": "none"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 11,
+            "periodMs": 1400,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        },
+        {
+          "id": "camel",
+          "asset": "syria/camel-at-the-river--camel.webp",
+          "x": 634.5,
+          "y": 354.0,
+          "width": 467,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dx": -620,
+            "durationMs": 15000,
+            "ease": "none"
+          },
+          "idle": {
+            "kind": "rock",
+            "amount": 1.1,
+            "periodMs": 1400,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "camel",
+          "x": 560,
+          "y": 370,
+          "title": "Faster than a horse",
+          "text": "Zosimus says she rode a female camel, the fastest kind. A good camel is not quicker than a horse over a short race. Over a desert it is the horse that has to stop.",
+          "prop": "camel"
+        },
+        {
+          "id": "boat",
+          "x": 1190,
+          "y": 435,
+          "title": "One foot in the boat",
+          "text": "The Euphrates was the way to Persia, and help. Aurelian’s riders reached her as she was getting into the boat to cross."
+        }
+      ]
     },
     {
       "id": "two-endings-for-a-queen",
@@ -343,17 +1354,78 @@
       "camera": {
         "from": {
           "x": 0.12,
-          "y": 0.03,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": -0.1,
-        "y": -0.08,
-        "scale": 1.13,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 0.0,
+          "y": 337.0,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 15000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 140.4,
+          "y": 331.6,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 15000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -140.4,
+          "y": 331.6,
+          "scale": 0.459,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 15000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -384,8 +1456,25 @@
           "transcriptSha256": "e504f127d8fc5a3bb0c0c911163e3c57fb60fd788546177a045b67ffb63e7fa9"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "columns",
+          "x": 860,
+          "y": 555,
+          "title": "The advisers paid",
+          "text": "At her trial in Emesa, Zenobia said others had led her on. Longinus, a teacher of Greek literature, was one of them. He died calmly, Zosimus says, and cheered up the people around him."
+        },
+        {
+          "id": "gold",
+          "x": 420,
+          "y": 220,
+          "title": "The better story",
+          "text": "The Historia Augusta gives her gold chains so heavy that others had to hold them up, and then a villa near Tivoli. It also quotes letters that historians think it invented."
+        }
+      ]
     }
   ]
 }

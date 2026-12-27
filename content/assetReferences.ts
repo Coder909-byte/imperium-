@@ -22,6 +22,11 @@ export function approvedAssetUrl(asset: string, manifest: readonly ManifestEntry
       || ![entry.synthesis.model.licence, entry.synthesis.voice.licence].every(licence => /^(Apache-2\.0|MIT|CC0|Public domain)$/.test(licence))) return undefined;
     return `/assets/${asset}`;
   }
+  if (entry.procedural) {
+    // Project-made sound. Its licence line says so and never claims PD/CC0.
+    return usage === "asset" && entry.approval.scope === "procedural-sound" && !entry.derivation
+      && entry.licence === "Project-made procedural sound" && /\.(mp3|ogg|wav)$/.test(file) ? `/assets/${asset}` : undefined;
+  }
   if (entry.derivation) {
     const source = manifest.find((row) => row.file === entry.derivation?.sourceFile);
     // Separate source/derivative approvals prevent scenery permission
@@ -48,6 +53,7 @@ export function validateAssetReferences(region: Region, manifest: readonly Manif
     if (!plane.asset.endsWith(".webp")) issues.push(`plane "${plane.id}" requires a WebP image`);
     check(plane.asset, plane.role === "atmosphere" ? "atmosphere" : plane.draft ? "structure-draft" : "asset");
   }
+  for (const beat of region.beats) for (const prop of beat.props) check(prop.asset, "structure-draft");
   const narrations = new Set(region.beats.flatMap(beat => beat.audio.narration ? [beat.audio.narration.asset] : []));
   const narrationAssets = new Set([...narrations].map(id => region.scene.audioAssets[id]));
   for (const [id, asset] of Object.entries(region.scene.audioAssets)) {
@@ -71,6 +77,7 @@ export function measureRegionAssets(region: Region, rigs: readonly Rig[], fileSi
   const usedRigIds = new Set(region.beats.flatMap((beat) => beat.actors.map((actor) => actor.rig)));
   const refs = [
     ...region.scene.planes.filter((plane) => !plane.placeholder).map((plane) => plane.asset),
+    ...region.beats.flatMap((beat) => beat.props.map((prop) => prop.asset)),
     ...Object.values(region.scene.audioAssets),
     ...rigs.filter((rig) => usedRigIds.has(rig.id)).flatMap((rig) => rig.parts.map((part) => part.texture)),
   ];

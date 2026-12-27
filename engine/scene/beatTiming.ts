@@ -13,3 +13,9 @@ export function cameraForBeat(beat: Pick<SceneBeat, "body" | "camera" | "audio">
       : beat.camera.durationMs,
   };
 }
+
+/** Whole minutes to watch a story through, counting the voice where there is one. */
+export function storyMinutes(beats: readonly Pick<SceneBeat, "body" | "audio">[]): number {
+  const total = beats.reduce((sum, beat) => sum + (beat.audio?.narration?.durationMs ?? computeAutoplayDwellMs(beat.body)), 0);
+  return Math.max(1, Math.round(total / 60_000));
+}

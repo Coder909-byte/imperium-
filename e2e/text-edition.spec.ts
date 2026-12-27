@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 import { loadRegionContent } from "../app/scene/[regionId]/loadContent";
 
 for (const id of ["gallia", "italia", "britannia", "aegyptus", "dacia", "graecia", "hispania", "judaea", "syria", "africa_prov", "asia", "germania"]) {
@@ -14,7 +14,7 @@ for (const id of ["gallia", "italia", "britannia", "aegyptus", "dacia", "graecia
     for (const beat of region.beats) {
       const part = page.getByRole("region", { name: beat.headline, exact: true });
       await expect(part.getByText(beat.body, { exact: true })).toBeVisible();
-      await expect(part.getByRole("listitem")).toHaveText(beat.sources.map(source => source.label));
+      await expect(part.getByRole("list").last().getByRole("listitem")).toHaveText(beat.sources.map(source => source.label));
     }
     await context.close();
   });

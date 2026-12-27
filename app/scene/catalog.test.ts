@@ -11,6 +11,10 @@ import { selectPlanesForTier, selectScenePlanesForTier } from "@/engine/scene/la
 
 const RegionApproval = z.object({ beats: z.array(Beat.pick({ headline: true, body: true, sources: true })) });
 
+/** Killing is told in words on the beats that carry it. Figures there may arrive, stand or talk, never strike. */
+const onlyWalksOrStands = (beat: { actors: { clip: string }[] }) =>
+  beat.actors.every(actor => ["idle", "march", "talk"].includes(actor.clip));
+
 describe("multiple campaign integration", () => {
   it("leaves Gallia's accepted low-tier plane selection unchanged", () => {
     const gallia = loadRegionContent("gallia");
@@ -43,7 +47,7 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/britannia/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["britannia_boudica", "gaul_warrior", "gaul_warrior_blue", "roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["britannia_boudica", "gaul_warrior", "gaul_warrior_blue", "roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
     // The violence of beat two is told, so she must not be staged in it.
     expect(region.beats[1].actors.map(actor => actor.rig)).not.toContain("britannia_boudica");
@@ -55,9 +59,9 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/aegyptus/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["italia_civic", "roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["italia_civic", "roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
-    expect(region.beats[3].actors).toEqual([]);
+    expect(onlyWalksOrStands(region.beats[3])).toBe(true);
     expect(region.beats[5].actors).toEqual([]);
   });
 
@@ -67,7 +71,7 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/dacia/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
   });
 
@@ -77,9 +81,9 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/graecia/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["gaul_warrior", "gaul_warrior_blue", "roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
-    expect(region.beats[4].actors).toEqual([]);
+    expect(onlyWalksOrStands(region.beats[4])).toBe(true);
   });
 
   it("gives every Hispania beat its own approved backdrop and leaves what was done at Lutia out of the picture", () => {
@@ -88,9 +92,9 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/hispania/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["gaul_warrior", "gaul_warrior_blue", "roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
-    expect(region.beats[4].actors).toEqual([]);
+    expect(onlyWalksOrStands(region.beats[4])).toBe(true);
   });
 
   it("gives every Judaea beat its own approved backdrop and stages nobody in the night at Masada", () => {
@@ -99,10 +103,10 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/judaea/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
     expect(region.beats[4].actors).toEqual([]);
-    expect(region.beats[5].actors).toEqual([]);
+    expect(onlyWalksOrStands(region.beats[5])).toBe(true);
   });
 
   it("gives every Syria beat its own approved backdrop and says that ancient writers disagree about Zenobia's end", () => {
@@ -111,31 +115,31 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/syria/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
-    expect(region.beats[4].actors).toEqual([]);
+    expect(onlyWalksOrStands(region.beats[4])).toBe(true);
   });
 
-  it("gives every Africa beat its own approved backdrop and puts no figures in court", () => {
+  it("gives every Africa beat its own approved backdrop and lets its townspeople only walk, stand and talk", () => {
     const region = loadRegionContent("africa_prov");
     if (!region) throw new Error("Africa missing");
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/africa_prov/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual([]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
-    expect(region.beats.every(beat => beat.actors.length === 0)).toBe(true);
+    expect(region.beats.every(onlyWalksOrStands)).toBe(true);
   });
 
-  it("gives every Asia beat its own approved backdrop and paints its crowd instead of animating it", () => {
+  it("gives every Asia beat its own approved backdrop and shows no one in the crowd being harmed", () => {
     const region = loadRegionContent("asia");
     if (!region) throw new Error("Asia missing");
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/asia/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual([]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
-    expect(region.beats.every(beat => beat.actors.length === 0)).toBe(true);
+    expect(region.beats.every(onlyWalksOrStands)).toBe(true);
   });
 
   it("gives every Germania beat its own approved backdrop and draws no one being killed", () => {
@@ -144,10 +148,10 @@ describe("multiple campaign integration", () => {
     const scene = buildSceneProps(region, loadRigs(), loadManifest());
     expect(new Set(scene.beats.map(beat => beat.visibleLayers[0])).size).toBe(6);
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/germania/"))).toBe(true);
-    expect(scene.rigs.map(rig => rig.id)).toEqual(["roman_infantry"]);
+    expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["gaul_warrior", "gaul_warrior_blue", "roman_infantry", "townsman_blue", "townsman_hood", "townsman_ochre"]);
     expect(scene.audio?.narrationPending).toBe(region.beats.every(beat => !beat.audio.narration));
-    expect(region.beats[2].actors).toEqual([]);
-    expect(region.beats[3].actors).toEqual([]);
+    expect(onlyWalksOrStands(region.beats[2])).toBe(true);
+    expect(onlyWalksOrStands(region.beats[3])).toBe(true);
   });
 
   it("adapts complete Italia art/audio while preserving the approved prose and linked citations", () => {
@@ -158,7 +162,7 @@ describe("multiple campaign integration", () => {
     expect(region.scene.previewNotice).toBeUndefined();
     expect(scene.planes.every(plane => plane.assetUrl?.startsWith("/assets/italia/"))).toBe(true);
     expect(scene.rigs.map(rig => rig.id).sort()).toEqual(["italia_caesar", "italia_civic", "roman_infantry"]);
-    expect(Object.keys(scene.audio?.assets ?? {})).toHaveLength(8);
+    expect(Object.keys(scene.audio?.assets ?? {})).toHaveLength(9);
     const approved: unknown = JSON.parse(readFileSync("docs/reviews/italia-approved-prose.json", "utf8"));
     const snapshot = RegionApproval.parse(approved);
     for (const [index, beat] of region.beats.entries()) {

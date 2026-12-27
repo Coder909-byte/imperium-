@@ -2149,7 +2149,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Thomas Cole",
     "institution": "Imperium",
-    "notes": "Aegyptus only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-aegyptus-art.py from content/assets/shell/cole-consummation.webp; no image-generation model was used. Output SHA-256 53e9313c7547938c7450b23a5fb46ab23423467ff1faa32b40c1ad466c08cb92.",
+    "notes": "Aegyptus only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-aegyptus-art.py from content/assets/shell/cole-consummation.webp; no image-generation model was used. Output SHA-256 98889dd710e855bf3c06704dcdcbaf3a9b56e50404bb807bc3e438620111c1bc.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2164,13 +2164,55 @@
     }
   },
   {
+    "file": "public/assets/aegyptus/fleet--galley-pale.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Aegyptus only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-aegyptus-art.py from content/assets/shell/cole-consummation.webp; no image-generation model was used. Output SHA-256 87c0889fd1e0c991f5c9b93f3f0dedfe0478d5773000cee8e963c6d7a751659e.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The galley pale lifted off the fleet painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/aegyptus/fleet--galley-red.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Aegyptus only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-aegyptus-art.py from content/assets/shell/cole-consummation.webp; no image-generation model was used. Output SHA-256 f55f0e9793884cd2ada87856028e8cf7654f1ad7167c887c39783c8e5e431263.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The galley red lifted off the fleet painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
     "file": "public/assets/aegyptus/monument.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
     "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
     "institution": "Imperium",
-    "notes": "Aegyptus only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-aegyptus-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 97db25aee428fa9143778419d73c756445ad8dc50dcbce109ee901792dd11d1d.",
+    "notes": "Aegyptus only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-aegyptus-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 6865ab2b6fd6306c9aef76a7c5df2f8ef04ef3d3e22277980b43bb316dd68dde.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2182,6 +2224,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/shell/cole-consummation.webp",
       "modifications": "Sky from Cole and ground from Daubigny; tomb, window, ropes and litter drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/aegyptus/monument--bundle.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Aegyptus only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-aegyptus-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 35f595524a2cb814f7cbd9126e81749e7cb27151540a8e03ab409adf8b162e88.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The bundle lifted off the monument painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2233,7 +2296,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Dacia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-dacia-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 55ba685be3ba96a50097fe7c6407f124e2385ab80d724717432c1092f7015d6c.",
+    "notes": "Dacia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-dacia-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 f9011f789ba527044fd75cd1aeefb646ea3f8bf1285eec3f4cd9352e26ac8571.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2245,6 +2308,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
       "modifications": "Sky, meadow and road from Daubigny; mountains, firs and the marked mushroom drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/dacia/mountain-pass--mushroom.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Dacia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-dacia-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 42c56ca36bf7a645bc716213f3e3cfc0fc0263e13a3f3821deae92b91b8a37f1.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The mushroom lifted off the mountain-pass painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2296,7 +2380,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Dacia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-dacia-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 9dfa24d6e11e7311c2a804a7004bb0d166ee03182cf39a1faf6e683876373095.",
+    "notes": "Dacia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-dacia-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 9c5d165a825261e7c694d1af773de8ad14fd48dc6cd2d835da154854fbde3fde.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2308,6 +2392,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
       "modifications": "Night sky and floor from Daubigny; hut, table, lamp, letter and cup drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/dacia/captive-hut--goblet.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Dacia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-dacia-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 0c8256a2e1236d5b4faf6b11a253785398cbfcf6ada8bd11ec86b83f0dd7230b.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The goblet lifted off the captive-hut painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2464,7 +2569,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny and Roman artist, unknown",
     "institution": "Imperium",
-    "notes": "Graecia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-graecia-art.py from content/assets/staging/italia/met-town-source.jpg, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 5aff39fc976028d384e269f7cb6f6c96ffeed3992375a530a1ca1f3e3b121965.",
+    "notes": "Graecia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-graecia-art.py from content/assets/staging/italia/met-town-source.jpg, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 0aa8ed9d46ee60d796297c323205c6d9afb86c5c4bf2fd044e84b1de1db6bd60.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2476,6 +2581,69 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "A garden panel cut from the museum photograph, turned and laid in perspective on ground from Daubigny; frame, stones, dice and cup drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/graecia/painting-on-the-ground--die-2.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Graecia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-graecia-art.py from content/assets/staging/italia/met-town-source.jpg, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 9a3ed278f7b6eff22d94a440f63022caf875ad8273a09bb47e023ad45fd7c92b.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The die 2 lifted off the painting-on-the-ground painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/graecia/painting-on-the-ground--die-5.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Graecia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-graecia-art.py from content/assets/staging/italia/met-town-source.jpg, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 1adf6cf838ecd964b7850ef17f4eec29fc3da6853463030906c0d73b1e662103.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The die 5 lifted off the painting-on-the-ground painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/graecia/painting-on-the-ground--die-6.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Graecia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-graecia-art.py from content/assets/staging/italia/met-town-source.jpg, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 6d747a3bf819a4c456fea32d68a7f41bccd0fc0a2d26e587eb10aa964e7df456.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The die 6 lifted off the painting-on-the-ground painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2506,7 +2674,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 37a37aed711894b94ef8f84988de3be93c8fe6eabd7a549b862c58059f2f7c99.",
+    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 2dc3dc1cf4257c802dc6a0a7abede49278ba29a5e5029c19161ca539b75fc777.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2518,6 +2686,69 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
       "modifications": "Sky and ground from Daubigny; hills, tents, fire, spit, kettle and cup drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/hispania/one-cup--boar.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 d7539dc40d6976d4d960cff75d44a6d5836a60d1dcaf9ffce02617c42b92a089.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The boar lifted off the one-cup painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/hispania/one-cup--cup.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 91f699b8ba561723bbb16fb72901a3717ec3dceb137b11e7920deb7fdf954e87.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The cup lifted off the one-cup painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/hispania/one-cup--kettle.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 fa0377c5b0fa50818e4c99dcb68062eda9815b9a0b95a57499e1978287f1b94d.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The kettle lifted off the one-cup painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2548,7 +2779,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 db2a0aabc5c6ecf2036c1e2791e8ecd846a6971cd7622a8e9ff7804f6b242ff7.",
+    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 afba6190d3e5c35cc19c5ce6d91a148daa4eeca86ce415f16379e0216cd5e24e.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2560,6 +2791,48 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
       "modifications": "Sky and ground from Daubigny; hills, river, towers, ropes and bladed timbers drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/hispania/bladed-river--beams-far.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 2096a099d7266057b28f050f8b91a5672c7f6338f560c499dd39e3b5e4e6b8de.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The beams far lifted off the bladed-river painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/hispania/bladed-river--beams-near.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Hispania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-hispania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 6fbb2a269adfdd474dedad58834d12f36cda3fce47bd4b018458afb182a0c7a8.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The beams near lifted off the bladed-river painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2653,7 +2926,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 40c4c07c6725e8962927c8a294cd1d2df1713f8275dba1e75b493e60b04e59ba.",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 8ea20b69b984daabdba6695e10bd225ba5694f418e7ef8523d97eef0638808ee.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2665,6 +2938,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
       "modifications": "Sky and ground tone from Daubigny; rock, wall, ramp, tower and ram drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/judaea/siege-ramp--tower.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 d2d1d157f4a60e796a9ba454eb8d8ff1200d30a9018a8316ea6158cc938cb5d7.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The tower lifted off the siege-ramp painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2695,7 +2989,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Roman artist, unknown",
     "institution": "Imperium",
-    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 98c02c7ed23e95efbf4c93793f184e76f2ed7e0834b42c265234f3f53f6494c0.",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 98ec421fa0dcdeaa2286359b5cd2c44d8c420974bf3909fed74d523ccedc78dc.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2707,6 +3001,216 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "Floor tone from the museum photograph; paving joints, pottery and lamp drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-0.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 21a6316f072315c8a99ceb7f2e2ebbaedefc382c5ee0dad90277ff074a7241ce.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 0 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-1.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 4d04a17866bb0c9a7f2517e18f49f7656d2bda96cdd2accfc99a390c7da46234.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 1 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-2.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 261c0e7802ebcd50016ba10ae7462daeaf8879de63b456bc2e5343441c2c139b.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 2 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-3.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 3d1dfbbae5976adb9077cc92f43159d621189a1204e650bdd1457236137d1c34.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 3 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-4.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 bd18d34ee1260e208f4fc173bdca6efd132cb06e6dd658e194eadc02b7b975af.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 4 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-5.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 c519952795f7db2d61a82bec88792806183d087a7ebbc2c8379305c54cd42729.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 5 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-6.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 7236259cd25bf7c8391b41e2c672dc9827e7e89e6cf87df3e50663ef611a0d35.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 6 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-7.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 0647854ef80be824db8f13dfb675c9fa07bb5e34630d0194e8c6ddc11cd9e12f.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 7 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-8.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 548fdcd1e0c3c53112fb8f04cf52394979ea2faeac5e723681534b4b9e327f32.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 8 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/judaea/ten-lots--lot-9.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Judaea only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-judaea-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 fc6eb0f85ad5c5eecf749809207e5e0edbe60c384f140c2a8396b97d2c08a9cb.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The lot 9 lifted off the ten-lots painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2758,7 +3262,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Roman artist, unknown and Thomas Cole",
     "institution": "Imperium",
-    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 cd3b1a489ee572f4fc7e488ac1fc9f5b9a9552a510b4c5f1241c7658f1313967.",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 484e73e681723db374243a5e5a46ced46d33e3cce9e2f7a77d795ab68863c2ee.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2770,6 +3274,90 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/shell/cole-consummation.webp",
       "modifications": "Darkened city from Cole and floor from the museum photograph; cart, cloak, wreath and torches drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/syria/false-emperor--cart.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 206a9d5a6dcef0e438ada933745f9317d4cf34a77159b0f0d1fe3c203ed036a1.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The cart lifted off the false-emperor painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/syria/false-emperor--cloak.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 5f4dadd1d01e4b98324ecb086d5593fabc6da33056a1c2ce47c940c259c45ab8.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The cloak lifted off the false-emperor painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/syria/false-emperor--wheel-far.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 13a2b33a8ecb3b0efaf0cd49640d53cf55485aff582d18943feb4ddf443a0262.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The wheel far lifted off the false-emperor painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/syria/false-emperor--wheel.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 c0b51291aa44bea7124aad4537ee620289469bc588feafea047f1d95270a6261.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The wheel lifted off the false-emperor painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2800,7 +3388,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
     "institution": "Imperium",
-    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 6fbc4c38d395b2c06c6e9dc792019699779d64cb7d7d2debbf876b5a3b57168f.",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 eb3c6968fe97847a612b5434c08a710f29d3a3bff4ea481133061cf6d883d9da.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2815,13 +3403,34 @@
     }
   },
   {
+    "file": "public/assets/syria/insult-on-the-wall--arrow.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 4691f750000e0ead308b06a950fab36a00bb42d9a0af62ac8c7c55ef1900bf92.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The arrow lifted off the insult-on-the-wall painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
     "file": "public/assets/syria/camel-at-the-river.webp",
     "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
     "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 030c8c8216fc29cc8e2bc922eeb3a6cf319177720f9018c0b80cd92c9525aada.",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 992476b335e9211fc53a4dc88ccda03887a42ec0b4e4967a8a2b71ea4345d9e5.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2833,6 +3442,111 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
       "modifications": "Sky and ground tone from Daubigny; hills, river, reeds, boat and camel drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/syria/camel-at-the-river--camel-leg-452.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 91018b2da534f6202c2d699caf345de577ff4378c4bd5e84f02e61c5e83aaa79.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The camel leg 452 lifted off the camel-at-the-river painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/syria/camel-at-the-river--camel-leg-492.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 1151d0effe7211644fdab58b0710a4e94386fb439658cadb112ea1aff5bdf1ba.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The camel leg 492 lifted off the camel-at-the-river painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/syria/camel-at-the-river--camel-leg-640.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 bf1805bd8790c7383baf626cfd58febe824d592540f77aa0e39858674bbc576b.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The camel leg 640 lifted off the camel-at-the-river painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/syria/camel-at-the-river--camel-leg-676.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 8bc2c44ad29df89987e4cbec7c549aba95a94162e3d49f257d4846e046862402.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The camel leg 676 lifted off the camel-at-the-river painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/syria/camel-at-the-river--camel.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Syria only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-syria-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 1de9aa12c9cba401bc523370ce11d2e21c1b97193af28dfd0e7e4969d9a9d3bc.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The camel lifted off the camel-at-the-river painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2863,7 +3577,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
     "institution": "Imperium",
-    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 79dc18866aaa2597ab96df20daa531445ee08f0e641881bd1a7e3c9ec1b74b98.",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 0dbd40f7063dc5f5b3fc1f5f5cdebb90f407d76cef6e1f92b30271ecce167d5b.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2875,6 +3589,69 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/shell/cole-consummation.webp",
       "modifications": "Sky from Cole and ground tone from Daubigny; sea, boats, house, porch and bench drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/africa_prov/house-by-the-sea--boat-1010.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 3cf609e1bdb44ce842dc8639fbe70b8ed56c6150dcb56f62e0671acf32cbae32.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The boat 1010 lifted off the house-by-the-sea painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/africa_prov/house-by-the-sea--boat-1190.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 18c80cb2d5328e272ebd6d018cc0e17567cd41a268ebf75b42a656dfd4ca5233.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The boat 1190 lifted off the house-by-the-sea painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/africa_prov/house-by-the-sea--boat-1330.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny and Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/shell/cole-consummation.webp, content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 dbc21a4b37085eb08ce835c971a088294d918877c77628537e573d8baffe381d.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The boat 1330 lifted off the house-by-the-sea painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2905,7 +3682,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Roman artist, unknown",
     "institution": "Imperium",
-    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 795ff917022af05a6ccc22dbf0b8c827b36118a2c917813755caec5ff8ccb4b7.",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 94e9ffaa14c00c3aa3082fcbbbcd838d31dfa248861173d9c5998a73014e6243.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2917,6 +3694,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "Surface wear from the museum photograph; table, dish, fish, shells, pebbles and knife drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/africa_prov/fish-on-the-table--fish.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 365d26431e1642cd40791fe04bc0898e4f7cd64b97ba843c5247a550e8017de8.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The fish lifted off the fish-on-the-table painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -2947,7 +3745,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Roman artist, unknown",
     "institution": "Imperium",
-    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 1fd517fac06e10df2e0bfd88cbcdd85ac4331fc32f27f84bc8ef06b60dcef429.",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 fa60eaa16deeee023e0df13e651ce78195ad79c33e80079dcdd89da215f50b6f.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -2959,6 +3757,48 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "Surface wear from the museum photograph; table, letter, cloth, pen and inkwell drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/africa_prov/half-a-letter--cloth-bottom.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 55688114665cff4e95bf0077e1d4c0040a50cf95e11297cdd1d249ad25728e6d.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The cloth bottom lifted off the half-a-letter painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/africa_prov/half-a-letter--cloth-top.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Africa only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-africa_prov-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 fa5a681b0b1d0b4ee8af2425d32f82ef3216dc742b7c8b81037a3e280664279f.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The cloth top lifted off the half-a-letter painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -3010,7 +3850,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Roman artist, unknown",
     "institution": "Imperium",
-    "notes": "Asia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-asia-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 483d1b00703f27e2fc99fd23c35b98c1fdddbcb3a6b8af2f03e729c89c2efdf2.",
+    "notes": "Asia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-asia-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 0d569063e2d4984e080b5e46d323b5bc9f2d68d4a507e65832c7176a913a501f.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -3022,6 +3862,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "Surface wear from the museum photograph; wall, shelves, shrines, bench, tools and furnace drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/asia/silver-workshop--silver-shrine.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Asia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-asia-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 af56afc21aad5d2c4571392c4eed8243e37b8ea2618d799b2c062b3eab20e75a.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The silver shrine lifted off the silver-workshop painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -3073,7 +3934,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Thomas Cole",
     "institution": "Imperium",
-    "notes": "Asia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-asia-art.py from content/assets/shell/cole-consummation.webp; no image-generation model was used. Output SHA-256 508f663a0d53df993d70f26c4be507a79afb9108770f5efa20f3be38d422a1e9.",
+    "notes": "Asia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-asia-art.py from content/assets/shell/cole-consummation.webp; no image-generation model was used. Output SHA-256 3ddbc99b6c7944732980929626e1ac08ac26497203ef67ae02373211381d36e5.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -3085,6 +3946,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/shell/cole-consummation.webp",
       "modifications": "Sky from Cole; theatre, crowd, platform and clerk drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/asia/the-clerk-speaks--clerk.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Thomas Cole",
+    "institution": "Imperium",
+    "notes": "Asia only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-asia-art.py from content/assets/shell/cole-consummation.webp; no image-generation model was used. Output SHA-256 ba68284b2867d2990dd3a3861c8afb12c3fa5791eea37fcfd9ae46e707ff3ddf.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/shell/cole-consummation.webp",
+      "modifications": "The clerk lifted off the the-clerk-speaks painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -3136,7 +4018,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 ce6955c8360eeb8b80e94d60480ab466e6c1c469b61bd4b57676b67b356147f5.",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 5bc32a5403e9ea32ae47050443a10b60af1f765bfa19f71c6df3137aa57b4ebb.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -3151,13 +4033,76 @@
     }
   },
   {
+    "file": "public/assets/germania/wagons-in-the-forest--toy-horse.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 ed283cbcc4713d903dc660f98b56360f8ec52dc58ff531472e11e91a54bae09e.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The toy horse lifted off the wagons-in-the-forest painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/germania/wagons-in-the-forest--wagon-far.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 f0d3265a4aaf3773b64b217838187bf64bad1affcdd4743e3c9d0c5ee8c6df04.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The wagon far lifted off the wagons-in-the-forest painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/germania/wagons-in-the-forest--wagon.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 b808059eeefd8af86d913df62a5a73f6b1ea486a49da9a4c91f076747e8262be.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The wagon lifted off the wagons-in-the-forest painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
     "file": "public/assets/germania/storm-in-the-trees.webp",
     "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
     "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 666d9f6afcf3a60feb96aed881c9d06033d2ae841f711ec421e091767dd1f478.",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 465e3817d73ce54d80d44a6e2850c227b581883c3ccb42148399995330e4a6d5.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -3169,6 +4114,48 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
       "modifications": "Sky and meadow from Daubigny; trees, shields and rain drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/germania/storm-in-the-trees--tree-420.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 bb9551ef89ba69317b100e39dc5e4191e554b379707b5e9d3f65cdb7d73ed7df.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The tree 420 lifted off the storm-in-the-trees painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
+    "file": "public/assets/germania/storm-in-the-trees--tree-760.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 ab87ba8dc8df2442a686fe7df29386c1130caeeb15132c99d153b12c6097069b.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The tree 760 lifted off the storm-in-the-trees painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -3199,7 +4186,7 @@
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Charles-François Daubigny",
     "institution": "Imperium",
-    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 45e28b540ed2aec04966cb86a8e5929ee4dfb3e257c0612118fb2b00849a0fc2.",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 47a43c0c0d0ed8958f29915cd882016977b3ba90640d1729d5a2abf0b7a2b998.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -3214,13 +4201,34 @@
     }
   },
   {
+    "file": "public/assets/germania/fort-at-night--horn.webp",
+    "source": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Charles-François Daubigny",
+    "institution": "Imperium",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/gallia/daubigny-source.jpg; no image-generation model was used. Output SHA-256 9fbe9cd70fa26cb8425f31f629a049f94f22ad3b70b314b12af4f1ffbe98b7aa.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.nga.gov/artworks/177919-landscape-distant-village",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/gallia/daubigny-source.jpg",
+      "modifications": "The horn lifted off the fort-at-night painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
+    }
+  },
+  {
     "file": "public/assets/germania/mask-in-the-ground.webp",
     "source": "https://www.metmuseum.org/art/collection/search/247017",
     "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
     "retrieved": "2026-12-27",
     "artist": "AI-assisted composition by script after Roman artist, unknown",
     "institution": "Imperium",
-    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 5b9926685dd20f4e72140cf5bc4f022020e92b1dfebdb039ba2ffdcb4c26c389.",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 4c0aadff8e6fb0994f8612803a18269bee31e42493aed2ad98a103c2f00f9489.",
     "approval": {
       "scope": "structural-draft",
       "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
@@ -3232,6 +4240,27 @@
       "kind": "ai-assisted-structure-draft",
       "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
       "modifications": "Surface wear from the museum photograph; earth, mask and coins drawn by script."
+    }
+  },
+  {
+    "file": "public/assets/germania/mask-in-the-ground--mask.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/247017",
+    "licence": "Owner-authorized AI-assisted derivative of public domain sources; not public domain",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted composition by script after Roman artist, unknown",
+    "institution": "Imperium",
+    "notes": "Germania only. Interpreted and provisional, not a surveyed setting. Composed by scripts/prepare-germania-art.py from content/assets/staging/italia/met-town-source.jpg; no image-generation model was used. Output SHA-256 43180dcf5d06e49f3e09686348dc265bb5899798845db4ca1bd7fd4f794837ca.",
+    "approval": {
+      "scope": "structural-draft",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking). The finished picture has not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/247017",
+      "rightsStatement": "Source file rights were verified separately and are recorded in the source row. The derivative is not labelled public domain."
+    },
+    "derivation": {
+      "kind": "ai-assisted-structure-draft",
+      "sourceFile": "content/assets/staging/italia/met-town-source.jpg",
+      "modifications": "The mask lifted off the mask-in-the-ground painting with its own transparency, so the scene can move it. Same brushwork and grade as the painting."
     }
   },
   {
@@ -5693,5 +6722,278 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4428298409305822. SHA-256 f36017d16fea7057b21ffef315853d5ede571c01f59eb6281aeb21428f7be0fd. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/shared/townspeople/townsman_ochre/body.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/684492",
+    "licence": "Owner-approved provisional AI-assisted character draft",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted preparation (built-in image generator)",
+    "institution": "Imperium",
+    "notes": "Invented, representative townsperson; not a portrait and not a reconstruction of regional dress. Built by scripts/build-townspeople-rigs.py; no image-generation model was used in this step. Output SHA-256 db18002ad052eb017402314566d6edf76930bca3a50c7b0f20ab8170ed57e731.",
+    "approval": {
+      "scope": "character-draft",
+      "by": "Project owner (chat 2026-12-27: make the animation better in all regions, without asking). The finished figures have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/684492",
+      "rightsStatement": "Owner approves provisional AI-assisted infantry preparation; generated provenance is separate from source image Public Domain status. Historical review required."
+    },
+    "derivation": {
+      "kind": "ai-assisted-character-draft",
+      "sourceFile": "content/assets/staging/gallia/met-montefortino-source.jpg",
+      "modifications": "Provisional townsperson part. Head kept from the approved Gallic figure; cloak drawn by script with that figure's own cloth texture."
+    }
+  },
+  {
+    "file": "public/assets/shared/townspeople/townsman_ochre/head.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/684492",
+    "licence": "Owner-approved provisional AI-assisted character draft",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted preparation (built-in image generator)",
+    "institution": "Imperium",
+    "notes": "Invented, representative townsperson; not a portrait and not a reconstruction of regional dress. Built by scripts/build-townspeople-rigs.py; no image-generation model was used in this step. Output SHA-256 e80896cb0fd1a2d39e9d2bad7e745e538f7db9803f4d0581e21b03abfd51dbf4.",
+    "approval": {
+      "scope": "character-draft",
+      "by": "Project owner (chat 2026-12-27: make the animation better in all regions, without asking). The finished figures have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/684492",
+      "rightsStatement": "Owner approves provisional AI-assisted infantry preparation; generated provenance is separate from source image Public Domain status. Historical review required."
+    },
+    "derivation": {
+      "kind": "ai-assisted-character-draft",
+      "sourceFile": "content/assets/staging/gallia/met-montefortino-source.jpg",
+      "modifications": "Provisional townsperson part. Head kept from the approved Gallic figure; cloak drawn by script with that figure's own cloth texture."
+    }
+  },
+  {
+    "file": "public/assets/shared/townspeople/townsman_blue/body.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/684492",
+    "licence": "Owner-approved provisional AI-assisted character draft",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted preparation (built-in image generator)",
+    "institution": "Imperium",
+    "notes": "Invented, representative townsperson; not a portrait and not a reconstruction of regional dress. Built by scripts/build-townspeople-rigs.py; no image-generation model was used in this step. Output SHA-256 f583f45c082c3a07ce338e0017b741d40e5c578e9c77fcd8f917a1b3c420b30a.",
+    "approval": {
+      "scope": "character-draft",
+      "by": "Project owner (chat 2026-12-27: make the animation better in all regions, without asking). The finished figures have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/684492",
+      "rightsStatement": "Owner approves provisional AI-assisted infantry preparation; generated provenance is separate from source image Public Domain status. Historical review required."
+    },
+    "derivation": {
+      "kind": "ai-assisted-character-draft",
+      "sourceFile": "content/assets/staging/gallia/met-montefortino-source.jpg",
+      "modifications": "Provisional townsperson part. Head kept from the approved Gallic figure; cloak drawn by script with that figure's own cloth texture."
+    }
+  },
+  {
+    "file": "public/assets/shared/townspeople/townsman_blue/head.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/684492",
+    "licence": "Owner-approved provisional AI-assisted character draft",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted preparation (built-in image generator)",
+    "institution": "Imperium",
+    "notes": "Invented, representative townsperson; not a portrait and not a reconstruction of regional dress. Built by scripts/build-townspeople-rigs.py; no image-generation model was used in this step. Output SHA-256 e17070f9ee186383ecb3ab1165970c5f796d02ae1cc601932214aba93a544a78.",
+    "approval": {
+      "scope": "character-draft",
+      "by": "Project owner (chat 2026-12-27: make the animation better in all regions, without asking). The finished figures have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/684492",
+      "rightsStatement": "Owner approves provisional AI-assisted infantry preparation; generated provenance is separate from source image Public Domain status. Historical review required."
+    },
+    "derivation": {
+      "kind": "ai-assisted-character-draft",
+      "sourceFile": "content/assets/staging/gallia/met-montefortino-source.jpg",
+      "modifications": "Provisional townsperson part. Head kept from the approved Gallic figure; cloak drawn by script with that figure's own cloth texture."
+    }
+  },
+  {
+    "file": "public/assets/shared/townspeople/townsman_hood/body.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/684492",
+    "licence": "Owner-approved provisional AI-assisted character draft",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted preparation (built-in image generator)",
+    "institution": "Imperium",
+    "notes": "Invented, representative townsperson; not a portrait and not a reconstruction of regional dress. Built by scripts/build-townspeople-rigs.py; no image-generation model was used in this step. Output SHA-256 7e6ba32d074fc46a33102eb885faef2390ad9ec86d98468bc72d6134123084bb.",
+    "approval": {
+      "scope": "character-draft",
+      "by": "Project owner (chat 2026-12-27: make the animation better in all regions, without asking). The finished figures have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/684492",
+      "rightsStatement": "Owner approves provisional AI-assisted infantry preparation; generated provenance is separate from source image Public Domain status. Historical review required."
+    },
+    "derivation": {
+      "kind": "ai-assisted-character-draft",
+      "sourceFile": "content/assets/staging/gallia/met-montefortino-source.jpg",
+      "modifications": "Provisional townsperson part. Head kept from the approved Gallic figure; cloak drawn by script with that figure's own cloth texture."
+    }
+  },
+  {
+    "file": "public/assets/shared/townspeople/townsman_hood/head.webp",
+    "source": "https://www.metmuseum.org/art/collection/search/684492",
+    "licence": "Owner-approved provisional AI-assisted character draft",
+    "retrieved": "2026-12-27",
+    "artist": "AI-assisted preparation (built-in image generator)",
+    "institution": "Imperium",
+    "notes": "Invented, representative townsperson; not a portrait and not a reconstruction of regional dress. Built by scripts/build-townspeople-rigs.py; no image-generation model was used in this step. Output SHA-256 0e8c65b471e51c65b0c90896cc4f834701981986315b9f0d7049df5eb9b26f76.",
+    "approval": {
+      "scope": "character-draft",
+      "by": "Project owner (chat 2026-12-27: make the animation better in all regions, without asking). The finished figures have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://www.metmuseum.org/art/collection/search/684492",
+      "rightsStatement": "Owner approves provisional AI-assisted infantry preparation; generated provenance is separate from source image Public Domain status. Historical review required."
+    },
+    "derivation": {
+      "kind": "ai-assisted-character-draft",
+      "sourceFile": "content/assets/staging/gallia/met-montefortino-source.jpg",
+      "modifications": "Provisional townsperson part. Head kept from the approved Gallic figure; cloak drawn by script with that figure's own cloth texture."
+    }
+  },
+  {
+    "file": "public/assets/shared/audio/sea.mp3",
+    "source": "https://github.com/Coder909-byte/imperium-",
+    "licence": "Project-made procedural sound",
+    "retrieved": "2026-12-27",
+    "artist": "scripts/synthesize-ambience.py",
+    "institution": "Imperium",
+    "notes": "A background loop computed from a seed: no recording and no sound model. An impression of a place, not a reconstruction. Output SHA-256 955b6b6dc823c865a7680d205a118e60a5821317f4d29908207b8b276b6169c0.",
+    "procedural": {
+      "script": "scripts/synthesize-ambience.py",
+      "name": "sea",
+      "seed": 4100
+    },
+    "approval": {
+      "scope": "procedural-sound",
+      "at": "2026-12-27",
+      "by": "Project owner (chat 2026-12-27: make the site more interactive in all regions, without asking). Not yet reviewed by ear.",
+      "rightsUrl": "https://github.com/Coder909-byte/imperium-",
+      "rightsStatement": "Made by this project's own code; contains no third-party recording."
+    }
+  },
+  {
+    "file": "public/assets/shared/audio/river.mp3",
+    "source": "https://github.com/Coder909-byte/imperium-",
+    "licence": "Project-made procedural sound",
+    "retrieved": "2026-12-27",
+    "artist": "scripts/synthesize-ambience.py",
+    "institution": "Imperium",
+    "notes": "A background loop computed from a seed: no recording and no sound model. An impression of a place, not a reconstruction. Output SHA-256 a9cea96fd9b03d01f50728ab29fbc21747931df59c4caf0a5a1bed6df9477fe9.",
+    "procedural": {
+      "script": "scripts/synthesize-ambience.py",
+      "name": "river",
+      "seed": 4101
+    },
+    "approval": {
+      "scope": "procedural-sound",
+      "at": "2026-12-27",
+      "by": "Project owner (chat 2026-12-27: make the site more interactive in all regions, without asking). Not yet reviewed by ear.",
+      "rightsUrl": "https://github.com/Coder909-byte/imperium-",
+      "rightsStatement": "Made by this project's own code; contains no third-party recording."
+    }
+  },
+  {
+    "file": "public/assets/shared/audio/rain.mp3",
+    "source": "https://github.com/Coder909-byte/imperium-",
+    "licence": "Project-made procedural sound",
+    "retrieved": "2026-12-27",
+    "artist": "scripts/synthesize-ambience.py",
+    "institution": "Imperium",
+    "notes": "A background loop computed from a seed: no recording and no sound model. An impression of a place, not a reconstruction. Output SHA-256 9f101415e12c16bb3febf51baf0a4d3fc4511fb39ca0a9f2b3d3fd8a3b9fd3b4.",
+    "procedural": {
+      "script": "scripts/synthesize-ambience.py",
+      "name": "rain",
+      "seed": 4102
+    },
+    "approval": {
+      "scope": "procedural-sound",
+      "at": "2026-12-27",
+      "by": "Project owner (chat 2026-12-27: make the site more interactive in all regions, without asking). Not yet reviewed by ear.",
+      "rightsUrl": "https://github.com/Coder909-byte/imperium-",
+      "rightsStatement": "Made by this project's own code; contains no third-party recording."
+    }
+  },
+  {
+    "file": "public/assets/shared/audio/fire.mp3",
+    "source": "https://github.com/Coder909-byte/imperium-",
+    "licence": "Project-made procedural sound",
+    "retrieved": "2026-12-27",
+    "artist": "scripts/synthesize-ambience.py",
+    "institution": "Imperium",
+    "notes": "A background loop computed from a seed: no recording and no sound model. An impression of a place, not a reconstruction. Output SHA-256 7a694b05928be64c694500aaf9821f7a6dfc77d7fee872580291718eef3f9292.",
+    "procedural": {
+      "script": "scripts/synthesize-ambience.py",
+      "name": "fire",
+      "seed": 4103
+    },
+    "approval": {
+      "scope": "procedural-sound",
+      "at": "2026-12-27",
+      "by": "Project owner (chat 2026-12-27: make the site more interactive in all regions, without asking). Not yet reviewed by ear.",
+      "rightsUrl": "https://github.com/Coder909-byte/imperium-",
+      "rightsStatement": "Made by this project's own code; contains no third-party recording."
+    }
+  },
+  {
+    "file": "public/assets/shared/audio/crowd.mp3",
+    "source": "https://github.com/Coder909-byte/imperium-",
+    "licence": "Project-made procedural sound",
+    "retrieved": "2026-12-27",
+    "artist": "scripts/synthesize-ambience.py",
+    "institution": "Imperium",
+    "notes": "A background loop computed from a seed: no recording and no sound model. An impression of a place, not a reconstruction. Output SHA-256 803fae08238f9d186ea921c78954b0715f7218e49dcc589a767d9e1724177d68.",
+    "procedural": {
+      "script": "scripts/synthesize-ambience.py",
+      "name": "crowd",
+      "seed": 4104
+    },
+    "approval": {
+      "scope": "procedural-sound",
+      "at": "2026-12-27",
+      "by": "Project owner (chat 2026-12-27: make the site more interactive in all regions, without asking). Not yet reviewed by ear.",
+      "rightsUrl": "https://github.com/Coder909-byte/imperium-",
+      "rightsStatement": "Made by this project's own code; contains no third-party recording."
+    }
+  },
+  {
+    "file": "public/assets/shared/audio/night.mp3",
+    "source": "https://github.com/Coder909-byte/imperium-",
+    "licence": "Project-made procedural sound",
+    "retrieved": "2026-12-27",
+    "artist": "scripts/synthesize-ambience.py",
+    "institution": "Imperium",
+    "notes": "A background loop computed from a seed: no recording and no sound model. An impression of a place, not a reconstruction. Output SHA-256 88058ebd7fc33085f99bbd4b36c45a242d5f23f7c876ed5adf474bea8ecff6f7.",
+    "procedural": {
+      "script": "scripts/synthesize-ambience.py",
+      "name": "night",
+      "seed": 4105
+    },
+    "approval": {
+      "scope": "procedural-sound",
+      "at": "2026-12-27",
+      "by": "Project owner (chat 2026-12-27: make the site more interactive in all regions, without asking). Not yet reviewed by ear.",
+      "rightsUrl": "https://github.com/Coder909-byte/imperium-",
+      "rightsStatement": "Made by this project's own code; contains no third-party recording."
+    }
+  },
+  {
+    "file": "public/assets/shared/audio/march.mp3",
+    "source": "https://github.com/Coder909-byte/imperium-",
+    "licence": "Project-made procedural sound",
+    "retrieved": "2026-12-27",
+    "artist": "scripts/synthesize-ambience.py",
+    "institution": "Imperium",
+    "notes": "A background loop computed from a seed: no recording and no sound model. An impression of a place, not a reconstruction. Output SHA-256 811885ca15258cb5dccf60564946b69abd1cb8d97b899a99f4bc5208c6e91880.",
+    "procedural": {
+      "script": "scripts/synthesize-ambience.py",
+      "name": "march",
+      "seed": 4106
+    },
+    "approval": {
+      "scope": "procedural-sound",
+      "at": "2026-12-27",
+      "by": "Project owner (chat 2026-12-27: make the site more interactive in all regions, without asking). Not yet reviewed by ear.",
+      "rightsUrl": "https://github.com/Coder909-byte/imperium-",
+      "rightsStatement": "Made by this project's own code; contains no third-party recording."
+    }
   }
 ]

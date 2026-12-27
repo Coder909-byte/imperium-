@@ -13,10 +13,11 @@
   font-family: Georgia, "Times New Roman", serif;
 }
 
+.stage { position: relative; min-width: 0; min-height: 320px; overflow: hidden; }
+
 .canvasHost {
-  position: relative;
-  min-width: 0;
-  min-height: 320px;
+  position: absolute;
+  inset: 0;
   overflow: hidden;
 }
 
@@ -129,6 +130,14 @@
   font-size: 0.85rem;
 }
 
+.playButton { min-width: 6.5rem; padding: 0.55rem 1.1rem; background: #c9a876; border-color: #c9a876; color: #241708; font-weight: 600; }
+.playButton:hover { background: #e8c78b; }
+.found { color: #c9a876; font-size: 0.85rem; }
+
+.body span { transition: color 0.25s; }
+.body[data-speaking="true"] span { color: #a99f8c; }
+.body[data-speaking="true"] span[data-active="true"] { color: #fff6e4; }
+
 .pips {
   display: flex;
   gap: 0.1rem;
@@ -183,7 +192,7 @@
    cinematic aspect ratio otherwise clips both prose and navigation. */
 @media (max-width: 700px) {
   .player { min-height: 100svh; grid-template-rows: minmax(280px, 1fr) auto; }
-  .canvasHost { min-height: 280px; }
+  .stage { min-height: 280px; }
   .bottomBar { position: relative; padding: 0.8rem; }
   .controls { flex-wrap: wrap; gap: 0.5rem; }
 }

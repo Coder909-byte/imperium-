@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 import { loadRegionContent } from "../app/scene/[regionId]/loadContent";
 import { readQuestionBank } from "../lib/quiz/bank";
 

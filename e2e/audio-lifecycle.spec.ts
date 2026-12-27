@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 import { audioState, installAudioProbe } from "./audio-probe";
 import gallia from "../content/regions/gallia.json";
 import { readFileSync } from "node:fs";
@@ -21,7 +21,7 @@ test("all six beats keep one narrator and one correctly ducked wind bed", async 
     await expect(player).toHaveAttribute("data-narration-state", "playing");
     await expect.poll(async () => (await audioState(page)).active.filter(source => !source.loop && source.seconds > 1.4).length).toBe(1);
     await expect.poll(async () => (await audioState(page)).active.filter(source => source.loop).length).toBe(1);
-    await expect.poll(async () => (await audioState(page)).active.find(source => source.loop)?.gain).toBeCloseTo(gallia.beats[index].audio.bedIntensity * 0.18, 3);
+    await expect.poll(async () => (await audioState(page)).active.find(source => source.loop)?.gain).toBeCloseTo(gallia.beats[index].audio.bedIntensity * 0.4, 3);
   }
   await page.keyboard.press("Escape");
   await expect.poll(async () => (await audioState(page)).active.length).toBe(0);
@@ -68,7 +68,7 @@ test("separate settings persist, replay uses the current beat, and history navig
   await expect.poll(async () => (await audioState(page)).active.length).toBe(0);
 });
 
-test("a delayed wind download starts only one bed after rapid beat changes", async ({ page }) => {
+test("a delayed wind download leaves only one bed sounding after rapid beat changes", async ({ page }) => {
   let release = () => {};
   const delayed = new Promise<void>(resolve => { release = resolve; });
   let requested = false;
@@ -85,7 +85,8 @@ test("a delayed wind download starts only one bed after rapid beat changes", asy
   release();
   await expect.poll(async () => (await audioState(page)).active.filter(source => source.loop).length).toBe(1);
   await page.waitForTimeout(800);
-  expect((await audioState(page)).starts.filter(source => source.loop)).toHaveLength(1);
+  // Two beats march to their own bed, so several start; only the current one may still sound.
+  expect((await audioState(page)).active.filter(source => source.loop)).toHaveLength(1);
   await page.keyboard.press("Escape");
   await expect.poll(async () => (await audioState(page)).active.length).toBe(0);
 });

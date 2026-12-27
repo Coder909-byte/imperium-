@@ -29,11 +29,11 @@ for (const [id, folder] of [['roman_infantry', 'roman-infantry'], ['gaul_warrior
   }
   const common = { loop: true, midlineExemptParts: ['weapon', 'shield'] };
   const clips = [
-    { id: 'idle', durationMs: roman ? 3100 : 3470, ...common, tracks: { body: track([[0, 0], [0.5, 0.18], [1, 0]]), head: track([[0, -0.3], [0.6, 0.8], [1, -0.3]]), weapon: track([[0, -0.4], [0.45, 0.4], [1, -0.4]]) } },
+    { id: 'idle', durationMs: roman ? 3100 : 3470, ...common, tracks: { body: track([[0, -0.4], [0.5, 0.6], [1, -0.4]]), head: track([[0, -1.2], [0.6, 2.4], [1, -1.2]]), weapon: track([[0, -1], [0.45, 1.2], [1, -1]]) } },
     { id: 'brace', durationMs: roman ? 2770 : 2930, ...common, tracks: { body: track([[0, 0], [0.4, -0.25], [1, 0]]), weapon: track([[0, 0], [0.55, -2.2], [1, 0]]), shield: track([[0, 0], [0.45, 0.7], [1, 0]]), head: track([[0, 0], [0.7, 0.8], [1, 0]]) } },
-    { id: 'thrust', durationMs: roman ? 2130 : 2390, ...common, tracks: { weapon: track([[0, 0], [0.3, -7], [0.55, -1], [1, 0]]), body: track([[0, 0], [0.3, -0.45], [1, 0]]), shield: track([[0, 0], [0.4, -0.5], [1, 0]]) } },
-    { id: 'march', durationMs: roman ? 1570 : 1730, ...common, locomotion: true, symmetricPairs: [['leg_near', 'leg_far']], tracks: { leg_near: track([[0, -1.5], [0.5, 1.5], [1, -1.5]]), leg_far: track([[0, 1.5], [0.5, -1.5], [1, 1.5]]), weapon: track([[0, -0.4], [0.5, 0.8], [1, -0.4]]) } },
-    { id: 'raise', durationMs: 3300, ...common, tracks: { weapon: track([[0, 0], [0.5, -5], [1, 0]]) } },
+    { id: 'thrust', durationMs: roman ? 2130 : 2390, ...common, tracks: { weapon: track([[0, 0], [0.18, 6], [0.34, -15], [0.5, -9], [1, 0]]), body: track([[0, 0], [0.18, -1.2], [0.34, 3], [1, 0]]), shield: track([[0, 0], [0.4, -0.5], [1, 0]]) } },
+    { id: 'march', durationMs: roman ? 1120 : 1240, ...common, locomotion: true, symmetricPairs: [['leg_near', 'leg_far']], tracks: { body: [[0, 0], [0.25, -5], [0.5, 0], [0.75, -5], [1, 0]].map(([t, dy]) => ({ t, rot: 0.6, dy, ease: 'sine.inOut' })), leg_near: track([[0, -13], [0.5, 8], [1, -13]]), leg_far: track([[0, 13], [0.5, -8], [1, 13]]), weapon: track([[0, -2], [0.5, 3], [1, -2]]), shield: track([[0, 1], [0.5, -1.5], [1, 1]]), head: track([[0, -0.8], [0.5, 0.8], [1, -0.8]]) } },
+    { id: 'raise', durationMs: 3300, ...common, tracks: { weapon: track([[0, 0], [0.35, -14], [0.6, -11], [1, 0]]), body: track([[0, 0], [0.4, -1.4], [1, 0]]), head: track([[0, 0], [0.4, -3], [1, 0]]) } },
     { id: 'fall', durationMs: 1200, loop: false, midlineExemptParts: ['weapon', 'shield', 'head', 'leg_near', 'leg_far'], tracks: { body: [{ t: 0, rot: 0 }, { t: 1, rot: 82, dx: 40, dy: 170, ease: 'power2.in' }] } },
   ];
   writeFileSync(`content/rigs/${id}.json`, JSON.stringify({ id, draft: true, parts, clips }, null, 2) + '\n');

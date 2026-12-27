@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page } from "./direct-visit";
 import { Region } from "../content/schema";
 import gallia from "../content/regions/gallia.json";
 
@@ -42,7 +42,7 @@ async function fixture(page: Page, firstLoad?: () => Promise<void>, fail = false
   data.scene.ambientBed = "none";
   data.scene.audioAssets = {};
   data.scene.narrationPending = false;
-  data.beats.forEach(beat => { beat.actors = []; delete beat.audio.cue; delete beat.audio.narration; });
+  data.beats.forEach(beat => { beat.actors = []; beat.props = []; delete beat.choice; delete beat.audio.bed; delete beat.audio.cue; delete beat.audio.narration; });
   for (let i = 0; i < 3; i++) {
     const id = `voice${i}`;
     data.scene.audioAssets[id] = `audio/narration-${i}.wav`;
@@ -105,20 +105,20 @@ test("autoplay follows the current narration's real end rather than its longer r
   const player = page.getByTestId("scene-player");
   await page.getByRole("heading", { name: "The hill", exact: true }).click();
   await expect(player).toHaveAttribute("data-narration-state", "playing");
-  await page.getByRole("button", { name: "▶ Autoplay", exact: true }).click();
+  await page.getByRole("button", { name: "▶ Play", exact: true }).click();
   await expect(page.getByRole("tab", { name: /^Go to beat 1:/ })).toHaveAttribute("aria-current", "true");
   await expect(page.getByRole("tab", { name: /^Go to beat 2:/ })).toHaveAttribute("aria-current", "true", { timeout: 6500 });
   await expect(player).toHaveAttribute("data-narration-state", "playing");
-  await page.getByRole("button", { name: "⏸ Autoplay", exact: true }).click();
-  await expect(player).toHaveAttribute("data-narration-state", "ended", { timeout: 6000 });
-  await page.waitForTimeout(1200);
+  await page.getByRole("button", { name: "❚❚ Pause", exact: true }).click();
+  await expect(player).toHaveAttribute("data-narration-state", "paused");
+  await page.waitForTimeout(3000);
   await expect(page.getByRole("tab", { name: /^Go to beat 2:/ })).toHaveAttribute("aria-current", "true");
 });
 
 test("a failed recording leaves prose visible and autoplay on reading-time fallback", async ({ page }) => {
   test.setTimeout(60_000);
   await fixture(page, undefined, true);
-  await page.getByRole("button", { name: "▶ Autoplay", exact: true }).click();
+  await page.getByRole("button", { name: "▶ Play", exact: true }).click();
   await expect(page.getByTestId("scene-player")).toHaveAttribute("data-narration-state", "failed");
   await expect(page.getByText(gallia.beats[0].body, { exact: true })).toBeVisible();
   await page.waitForTimeout(1200);

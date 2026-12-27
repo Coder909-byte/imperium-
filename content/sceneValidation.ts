@@ -14,6 +14,7 @@ export function validateSceneReferences(region: Region, rigs: readonly Rig[]): s
       else if (!rig.clips.some((clip) => clip.id === actor.clip)) {
         issues.push(`${beat.id}: unknown clip "${actor.clip}" on rig "${actor.rig}"`);
       }
+      if (rig && actor.travel?.then && !rig.clips.some((clip) => clip.id === actor.travel?.then)) issues.push(`${beat.id}: unknown clip "${actor.travel.then}" on rig "${actor.rig}"`);
       // Painted crowds bake the authored loop; procedural crowds still
       // have only their explicit generic march atlas.
       const paintedLoop = rig && rig.parts.every((part) => part.texture.endsWith(".webp"))

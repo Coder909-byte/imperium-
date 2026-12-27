@@ -23,7 +23,11 @@
       "narration_building_a_road_uphill": "judaea/audio/narration-building-a-road-uphill.mp3",
       "narration_the_wind_turns": "judaea/audio/narration-the-wind-turns.mp3",
       "narration_ten_lots": "judaea/audio/narration-ten-lots.mp3",
-      "narration_two_women_and_five_children": "judaea/audio/narration-two-women-and-five-children.mp3"
+      "narration_two_women_and_five_children": "judaea/audio/narration-two-women-and-five-children.mp3",
+      "sea": "shared/audio/sea.mp3",
+      "march": "shared/audio/march.mp3",
+      "fire": "shared/audio/fire.mp3",
+      "night": "shared/audio/night.mp3"
     },
     "planes": [
       {
@@ -33,7 +37,75 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "water",
+            "x": 160,
+            "y": 412,
+            "rx": 190,
+            "ry": 24,
+            "strength": 1.2,
+            "speed": 1
+          },
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "water",
+            "x": 1450,
+            "y": 412,
+            "rx": 190,
+            "ry": 24,
+            "strength": 1.1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 760,
+            "y": 380,
+            "rx": 560,
+            "ry": 200,
+            "strength": 0.6,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "glint",
+            "x": 150,
+            "y": 412,
+            "width": 140,
+            "size": 0.7
+          },
+          {
+            "kind": "glint",
+            "x": 1400,
+            "y": 412,
+            "width": 150,
+            "size": 0.7
+          },
+          {
+            "kind": "birds",
+            "x": 700,
+            "y": 110,
+            "width": 300,
+            "size": 1
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 600,
+            "width": 600,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "desert-camp",
@@ -42,7 +114,52 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 560,
+            "rx": 900,
+            "ry": 130,
+            "strength": 0.6,
+            "speed": 1
+          },
+          {
+            "kind": "cloth",
+            "x": 150,
+            "y": 520,
+            "rx": 120,
+            "ry": 60,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 540,
+            "width": 800,
+            "size": 1
+          },
+          {
+            "kind": "birds",
+            "x": 900,
+            "y": 90,
+            "width": 200,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "siege-ramp",
@@ -51,7 +168,52 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 212,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 500,
+            "y": 480,
+            "rx": 560,
+            "ry": 160,
+            "strength": 0.7,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 250,
+            "y": 370,
+            "rx": 300,
+            "ry": 60,
+            "strength": 0.7,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "motes",
+            "x": 500,
+            "y": 420,
+            "width": 500,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 900,
+            "y": 170,
+            "width": 40,
+            "size": 1
+          }
+        ]
       },
       {
         "id": "burning-wall",
@@ -60,7 +222,100 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "fire",
+            "x": 810,
+            "y": 400,
+            "rx": 100,
+            "ry": 120,
+            "strength": 1.5,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 960,
+            "y": 310,
+            "rx": 90,
+            "ry": 110,
+            "strength": 1.5,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 660,
+            "y": 310,
+            "rx": 80,
+            "ry": 100,
+            "strength": 1.5,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 530,
+            "y": 400,
+            "rx": 70,
+            "ry": 90,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1120,
+            "y": 390,
+            "rx": 70,
+            "ry": 80,
+            "strength": 1.4,
+            "speed": 1
+          },
+          {
+            "kind": "glow",
+            "x": 800,
+            "y": 400,
+            "rx": 520,
+            "ry": 260,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 815,
+            "y": 440,
+            "width": 90,
+            "size": 1.2
+          },
+          {
+            "kind": "fire",
+            "x": 960,
+            "y": 330,
+            "width": 70,
+            "size": 1
+          },
+          {
+            "kind": "fire",
+            "x": 660,
+            "y": 340,
+            "width": 70,
+            "size": 1
+          },
+          {
+            "kind": "embers",
+            "x": 800,
+            "y": 350,
+            "width": 600,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 800,
+            "y": 190,
+            "width": 500,
+            "size": 2
+          }
+        ]
       },
       {
         "id": "ten-lots",
@@ -69,7 +324,59 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "glow",
+            "x": 1250,
+            "y": 350,
+            "rx": 330,
+            "ry": 250,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "fire",
+            "x": 1250,
+            "y": 320,
+            "rx": 26,
+            "ry": 40,
+            "strength": 1.3,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 700,
+            "y": 343,
+            "rx": 800,
+            "ry": 340,
+            "strength": 0.3,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "fire",
+            "x": 1250,
+            "y": 338,
+            "width": 8,
+            "size": 0.3
+          },
+          {
+            "kind": "motes",
+            "x": 1050,
+            "y": 300,
+            "width": 400,
+            "size": 1
+          },
+          {
+            "kind": "smoke",
+            "x": 1250,
+            "y": 300,
+            "width": 8,
+            "size": 0.5
+          }
+        ]
       },
       {
         "id": "silent-court",
@@ -78,7 +385,66 @@
         "depth": 0.14,
         "tint": "#ffffff",
         "role": "structure",
-        "draft": true
+        "draft": true,
+        "motions": [
+          {
+            "kind": "sky",
+            "x": 800,
+            "y": 0,
+            "rx": 1100,
+            "ry": 175,
+            "strength": 1,
+            "speed": 1
+          },
+          {
+            "kind": "shade",
+            "x": 800,
+            "y": 420,
+            "rx": 900,
+            "ry": 260,
+            "strength": 0.8,
+            "speed": 1
+          },
+          {
+            "kind": "mist",
+            "x": 800,
+            "y": 630,
+            "rx": 900,
+            "ry": 60,
+            "strength": 0.5,
+            "speed": 1
+          }
+        ],
+        "emitters": [
+          {
+            "kind": "smoke",
+            "x": 1240,
+            "y": 210,
+            "width": 60,
+            "size": 1.7
+          },
+          {
+            "kind": "smoke",
+            "x": 1440,
+            "y": 205,
+            "width": 60,
+            "size": 1.5
+          },
+          {
+            "kind": "embers",
+            "x": 1300,
+            "y": 210,
+            "width": 150,
+            "size": 0.7
+          },
+          {
+            "kind": "motes",
+            "x": 800,
+            "y": 540,
+            "width": 500,
+            "size": 1
+          }
+        ]
       }
     ]
   },
@@ -95,17 +461,68 @@
       "camera": {
         "from": {
           "x": -0.14,
-          "y": 0.04,
+          "y": -0.008,
           "scale": 1.02
         },
         "x": 0.06,
-        "y": -0.06,
-        "scale": 1.12,
+        "y": -0.128,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 529.2,
+          "y": 212.8,
+          "scale": 0.211,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 356.4,
+            "dy": 43.2,
+            "delayMs": 0,
+            "durationMs": 14000
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 588.6,
+          "y": 221.4,
+          "scale": 0.218,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 356.4,
+            "dy": 43.2,
+            "delayMs": 400,
+            "durationMs": 14500,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 648.0,
+          "y": 232.2,
+          "scale": 0.218,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 356.4,
+            "dy": 43.2,
+            "delayMs": 900,
+            "durationMs": 15000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -121,15 +538,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.2,
+        "bedIntensity": 0.12,
         "narration": {
           "asset": "narration_a_palace_for_a_frightened_king",
           "durationMs": 37625,
           "transcriptSha256": "29dc93a79da40b32ed246e1d6627b564c60413df90f3c5cf423b20f063586923"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "sea"
+      },
+      "hotspots": [
+        {
+          "id": "palace",
+          "x": 400,
+          "y": 330,
+          "title": "Three terraces over a cliff",
+          "text": "Herod’s northern palace steps down the end of the rock. Archaeologists have found painted walls, a bath house and storerooms there, much as Josephus describes."
+        },
+        {
+          "id": "path",
+          "x": 1080,
+          "y": 350,
+          "title": "The snake path",
+          "text": "Josephus describes a path on the east side called the Snake, narrow and winding, with a drop on both sides. He says you had to plant each foot firmly. We have drawn it wider than that."
+        }
+      ]
     },
     {
       "id": "carrying-water-to-an-army",
@@ -143,12 +577,12 @@
       "camera": {
         "from": {
           "x": 0.12,
-          "y": 0.05,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": -0.08,
-        "y": -0.16,
-        "scale": 1.14,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
@@ -156,7 +590,7 @@
       "actors": [
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": -330,
           "y": 196,
           "scale": 0.18,
@@ -171,11 +605,18 @@
               100
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 9000,
+            "then": "idle"
           }
         },
         {
           "rig": "roman_infantry",
-          "clip": "idle",
+          "clip": "march",
           "x": 330,
           "y": 196,
           "scale": 0.18,
@@ -190,6 +631,319 @@
               100
             ],
             "jitter": 0.12
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 700,
+            "durationMs": 9000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 226.8,
+          "y": 331.6,
+          "scale": 0.367,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 12400,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 345.6,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 12800,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 226.8,
+          "y": 331.6,
+          "scale": 0.367,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 12400,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 345.6,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 12800,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 226.8,
+          "y": 331.6,
+          "scale": 0.367,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 12400,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 345.6,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 12800,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 226.8,
+          "y": 331.6,
+          "scale": 0.367,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 12400,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 345.6,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 12800,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 226.8,
+          "y": 331.6,
+          "scale": 0.367,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 12400,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 345.6,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 12800,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_ochre",
+          "clip": "march",
+          "x": 108.0,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 430,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 12000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_hood",
+          "clip": "march",
+          "x": 226.8,
+          "y": 331.6,
+          "scale": 0.367,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 300,
+            "durationMs": 12400,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "townsman_blue",
+          "clip": "march",
+          "x": 345.6,
+          "y": 337.0,
+          "scale": 0.372,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 1290,
+          "travel": {
+            "dx": 669.6,
+            "dy": 0.0,
+            "delayMs": 600,
+            "durationMs": 12800,
+            "then": "idle"
           }
         }
       ],
@@ -208,15 +962,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.26,
+        "bedIntensity": 0.18,
         "narration": {
           "asset": "narration_carrying_water_to_an_army",
           "durationMs": 34375,
           "transcriptSha256": "782541233a74a697fa2fc5caf239c4564db0aeffb6b947394f2f960353b8147e"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "hotspots": [
+        {
+          "id": "jars",
+          "x": 700,
+          "y": 540,
+          "title": "The nearest spring",
+          "text": "Josephus says food and drinking water had to be brought from a distance, and that Jews were made to carry it. He gives that work half a sentence."
+        },
+        {
+          "id": "wall-2",
+          "x": 1000,
+          "y": 470,
+          "title": "Still there",
+          "text": "The Roman wall and the outlines of eight camps can still be seen on the ground around Masada. They are among the best preserved Roman siege works anywhere."
+        }
+      ]
     },
     {
       "id": "building-a-road-uphill",
@@ -240,7 +1011,76 @@
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -594.0,
+          "y": 143.6,
+          "scale": 0.209,
+          "depth": 0.55,
+          "flip": false,
+          "phase": 0,
+          "travel": {
+            "dx": -324.0,
+            "dy": 139.3,
+            "delayMs": 0,
+            "durationMs": 16000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -507.6,
+          "y": 106.9,
+          "scale": 0.209,
+          "depth": 0.55,
+          "flip": false,
+          "phase": 370,
+          "travel": {
+            "dx": -324.0,
+            "dy": 139.3,
+            "delayMs": 200,
+            "durationMs": 16000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -421.2,
+          "y": 70.2,
+          "scale": 0.209,
+          "depth": 0.55,
+          "flip": false,
+          "phase": 740,
+          "travel": {
+            "dx": -324.0,
+            "dy": 139.3,
+            "delayMs": 400,
+            "durationMs": 16000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -334.8,
+          "y": 32.4,
+          "scale": 0.209,
+          "depth": 0.55,
+          "flip": false,
+          "phase": 1110,
+          "travel": {
+            "dx": -324.0,
+            "dy": 139.3,
+            "delayMs": 600,
+            "durationMs": 16000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -256,15 +1096,60 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.34,
+        "bedIntensity": 0.24,
         "narration": {
           "asset": "narration_building_a_road_uphill",
           "durationMs": 35425,
           "transcriptSha256": "a5b3000de092c024c09cb14ecf9f4dafb282fb628bf77e4d71a5be324f92f6ab"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "march"
+      },
+      "props": [
+        {
+          "id": "tower",
+          "asset": "judaea/siege-ramp--tower.webp",
+          "x": 833.8,
+          "y": 224.2,
+          "width": 313,
+          "depth": 0.6,
+          "pivot": [
+            0.75,
+            0.72
+          ],
+          "enter": {
+            "dx": -430,
+            "dy": 186,
+            "durationMs": 17000,
+            "ease": "none"
+          },
+          "idle": {
+            "kind": "sway",
+            "amount": 0.7,
+            "periodMs": 900,
+            "phaseMs": 0,
+            "whileMoving": true
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "tower",
+          "x": 800,
+          "y": 110,
+          "title": "Sixty cubits of iron plate",
+          "text": "That would be about 27 metres. The iron was there to stop fire. From the top, Josephus says, the Romans cleared the wall with bolts and stones.",
+          "prop": "tower"
+        },
+        {
+          "id": "ramp",
+          "x": 420,
+          "y": 470,
+          "title": "Built on a gift",
+          "text": "Part of the ramp was already there. Much of it is a natural spur of rock, and the Romans built up from that. It still leans against the west side of Masada."
+        }
+      ]
     },
     {
       "id": "the-wind-turns",
@@ -278,17 +1163,70 @@
       "camera": {
         "from": {
           "x": 0.1,
-          "y": 0.08,
-          "scale": 1.03
+          "y": -0.601,
+          "scale": 1.02
         },
         "x": -0.06,
-        "y": -0.08,
-        "scale": 1.16,
+        "y": -0.721,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -507.6,
+          "y": 315.4,
+          "scale": 0.422,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 4,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              90
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -453.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 6500,
+            "then": "raise"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 507.6,
+          "y": 320.8,
+          "scale": 0.422,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "count": 4,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              260,
+              90
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 453.6,
+            "dy": 0.0,
+            "delayMs": 500,
+            "durationMs": 6500,
+            "then": "raise"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -304,14 +1242,51 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.42,
+        "bedIntensity": 0.5,
         "narration": {
           "asset": "narration_the_wind_turns",
           "durationMs": 40950,
           "transcriptSha256": "f44820217808ac1ec98898bd385c698ad2b1db969ebf02142ffc0e7ea70b3dbb"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
+        "cueVolume": 0.2,
+        "bed": "fire"
+      },
+      "hotspots": [
+        {
+          "id": "wall",
+          "x": 800,
+          "y": 500,
+          "title": "A wall that got stronger",
+          "text": "Two rows of beams with earth packed between them. The ram only pressed the earth tighter. So the Romans stopped hitting it and set fire to it."
+        },
+        {
+          "id": "wind",
+          "x": 1130,
+          "y": 230,
+          "title": "North, then south",
+          "text": "For a while the fire blew into Roman faces and towards their machines. Then the wind turned round. Josephus writes that it was as if God had sent it."
+        }
+      ],
+      "choice": {
+        "prompt": "Every blow of the ram packs the timber wall tighter. You are Silva. What do you order?",
+        "options": [
+          {
+            "label": "Keep hitting it",
+            "reply": "The ram had broken the stone wall quickly. Against packed earth, more effort only made a better wall.",
+            "happened": false
+          },
+          {
+            "label": "Throw torches at the wood",
+            "reply": "That is what he ordered. The wind blew the fire at his own side first, and then turned.",
+            "happened": true
+          },
+          {
+            "label": "Wait for their food to run out",
+            "reply": "Josephus says the stores on the rock were enormous, and the tanks were full. It was the Romans whose water had to be carried in.",
+            "happened": false
+          }
+        ]
       }
     },
     {
@@ -352,15 +1327,245 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.12,
+        "bedIntensity": 0.16,
         "narration": {
           "asset": "narration_ten_lots",
           "durationMs": 39025,
           "transcriptSha256": "0d396d3d58783c45fd6a5dca86c31eaf2a1e0d7441d8688ee280d0d6c7098ed5"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "props": [
+        {
+          "id": "lot-0",
+          "asset": "judaea/ten-lots--lot-0.webp",
+          "x": 567.5,
+          "y": 286.0,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": 24,
+            "delayMs": 1500,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-1",
+          "asset": "judaea/ten-lots--lot-1.webp",
+          "x": 697.5,
+          "y": 242.5,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": -24,
+            "delayMs": 3200,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-2",
+          "asset": "judaea/ten-lots--lot-2.webp",
+          "x": 833.5,
+          "y": 277.0,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": 24,
+            "delayMs": 4900,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-3",
+          "asset": "judaea/ten-lots--lot-3.webp",
+          "x": 969.5,
+          "y": 240.0,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": -24,
+            "delayMs": 6600,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-4",
+          "asset": "judaea/ten-lots--lot-4.webp",
+          "x": 1087.5,
+          "y": 300.5,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": 24,
+            "delayMs": 8300,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-5",
+          "asset": "judaea/ten-lots--lot-5.webp",
+          "x": 527.5,
+          "y": 406.5,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": -24,
+            "delayMs": 10000,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-6",
+          "asset": "judaea/ten-lots--lot-6.webp",
+          "x": 663.5,
+          "y": 372.0,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": 24,
+            "delayMs": 11700,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-7",
+          "asset": "judaea/ten-lots--lot-7.webp",
+          "x": 807.5,
+          "y": 416.5,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": -24,
+            "delayMs": 13400,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-8",
+          "asset": "judaea/ten-lots--lot-8.webp",
+          "x": 943.5,
+          "y": 372.5,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": 24,
+            "delayMs": 15100,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        },
+        {
+          "id": "lot-9",
+          "asset": "judaea/ten-lots--lot-9.webp",
+          "x": 1067.5,
+          "y": 424.5,
+          "width": 151,
+          "depth": 0.5,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "enter": {
+            "dy": -60,
+            "scale": 1.5,
+            "alpha": 0,
+            "rotation": -24,
+            "delayMs": 16800,
+            "durationMs": 520,
+            "ease": "power2.in"
+          }
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "lot",
+          "x": 820,
+          "y": 260,
+          "title": "Names on broken pots",
+          "text": "Excavators at Masada found small pieces of pottery with one name on each. One reads “ben Ya’ir”, which was Eleazar’s family name. They may be the lots. They may be ration tickets.",
+          "prop": "lot-2"
+        },
+        {
+          "id": "lamp",
+          "x": 1290,
+          "y": 355,
+          "title": "A speech with no witness",
+          "text": "Josephus writes two long speeches for Eleazar. The women who survived could have told the Romans something of that night. They did not have a copy of the speech."
+        }
+      ]
     },
     {
       "id": "two-women-and-five-children",
@@ -374,17 +1579,70 @@
       "camera": {
         "from": {
           "x": 0.12,
-          "y": 0.04,
-          "scale": 1.03
+          "y": -0.561,
+          "scale": 1.02
         },
         "x": -0.04,
-        "y": -0.16,
-        "scale": 1.14,
+        "y": -0.681,
+        "scale": 1.07,
         "durationMode": "dwell",
         "durationMs": 24000,
         "ease": "none"
       },
-      "actors": [],
+      "actors": [
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": -507.6,
+          "y": 320.8,
+          "scale": 0.41,
+          "depth": 0.7,
+          "flip": false,
+          "phase": 430,
+          "count": 4,
+          "formation": {
+            "columns": 4,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": -561.6,
+            "dy": 0.0,
+            "delayMs": 0,
+            "durationMs": 11000,
+            "then": "idle"
+          }
+        },
+        {
+          "rig": "roman_infantry",
+          "clip": "march",
+          "x": 464.4,
+          "y": 315.4,
+          "scale": 0.397,
+          "depth": 0.7,
+          "flip": true,
+          "phase": 860,
+          "count": 2,
+          "formation": {
+            "columns": 2,
+            "spacing": [
+              230,
+              60
+            ],
+            "jitter": 0.15
+          },
+          "travel": {
+            "dx": 518.4,
+            "dy": 0.0,
+            "delayMs": 1500,
+            "durationMs": 11000,
+            "then": "idle"
+          }
+        }
+      ],
       "fx": [],
       "sources": [
         {
@@ -400,15 +1658,32 @@
         }
       ],
       "audio": {
-        "bedIntensity": 0.16,
+        "bedIntensity": 0.1,
         "narration": {
           "asset": "narration_two_women_and_five_children",
           "durationMs": 39625,
           "transcriptSha256": "f68e78e8b4f26e383f9564a30da4e6c1dd18c9874e95caca18f9a3eff35832b9"
         },
         "cue": "cloth_movement",
-        "cueVolume": 0.2
-      }
+        "cueVolume": 0.2,
+        "bed": "night"
+      },
+      "hotspots": [
+        {
+          "id": "cistern",
+          "x": 800,
+          "y": 535,
+          "title": "Out of the water channel",
+          "text": "Josephus says one of the women was old, and the other was a relative of Eleazar, cleverer than most. He does not name either one. We have not drawn them, because nobody described them."
+        },
+        {
+          "id": "doors",
+          "x": 250,
+          "y": 420,
+          "title": "What the bones say",
+          "text": "Human remains of about 28 people were reported from the rock in the 1960s. Who they were is still argued over. That is a long way from 960."
+        }
+      ]
     }
   ]
 }

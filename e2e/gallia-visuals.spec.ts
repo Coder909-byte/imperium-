@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./direct-visit";
 
 declare global { interface Window { __artLabels: string[]; __groundBakes: number } }
 

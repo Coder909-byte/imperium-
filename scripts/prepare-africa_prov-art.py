@@ -8,7 +8,7 @@ the sources. The house, court, fish, statuette and letters are drawn here.
 """
 import cv2
 import numpy as np
-from scene_paint import CART, H, W, bgr, brush, crop, fill_strokes, flames, grade, load, masonry, remove, render, shadow
+from scene_paint import CART, H, W, bgr, brush, crop, drop, fill_strokes, flames, grade, lift, load, masonry, remove, render, shadow, relight
 
 LIME = [bgr("#efe2c6"), bgr("#d3bd94"), bgr("#a58a62")]
 WOOD = [bgr("#94683f"), bgr("#6b4727"), bgr("#3f2916")]
@@ -66,9 +66,11 @@ def house_by_the_sea(rng):
     tone = ground.mean(axis=2, keepdims=True)
     image[424:] = np.clip(0.8 + 0.9 * (tone - tone.mean()), 0, 1.3) * bgr("#dcbd8c")
     for x in (1010, 1190, 1330):
+        lift(image, f"boat-{x}")
         fill_strokes(image, rng, [(x - 34, 350), (x - 22, 364), (x + 22, 364), (x + 38, 346)], WOOD, (1, 0), 4, 26, 7)
         brush(image, rng, (x, 354), (x, 288), WOOD[2], 4, 1)
         fill_strokes(image, rng, [(x + 3, 292), (x + 34, 336), (x + 3, 342)], [bgr("#efe0bd"), bgr("#cdb588")], (0.3, 1), 4, 24, 7)
+        drop(image)
     # The house: a porch open to the sea, with a tiled roof.
     masonry(image, rng, [(250, 540), (250, 240), (560, 240), (560, 540)], LIME, 34, 84, "#b39c74")
     fill_strokes(image, rng, [(226, 246), (262, 178), (548, 178), (584, 246)], TILE, (0.05, 1), 8, 40, 8)
@@ -124,6 +126,7 @@ def fish_on_the_table(rng):
     fill_strokes(image, rng, oval(780, 306, 330, 146), [bgr("#d9c7a4"), bgr("#c2ab82")], lambda p: (-(p[1] - 306), p[0] - 780), 8, 60, 8)
     fill_strokes(image, rng, oval(780, 306, 286, 116), [bgr("#eadcbd"), bgr("#d3bf97")], lambda p: (-(p[1] - 306), p[0] - 780), 8, 60, 8)
     body = [(560, 300), (610, 256), (700, 232), (800, 238), (890, 270), (944, 298), (1006, 252), (996, 306), (1012, 358), (944, 316), (880, 344), (790, 366), (690, 366), (610, 344)]
+    lift(image, "fish")
     shadow(image, 780, 330, 220, 62, 0.45)
     fill_strokes(image, rng, body, [bgr("#93a7ac"), bgr("#b9c6c4"), bgr("#7f949b")], (1, 0.05), 6, 46, 9)
     for row in range(5):
@@ -137,6 +140,7 @@ def fish_on_the_table(rng):
     cv2.circle(image, (606, 292), 11, bgr("#efe6cb").tolist(), -1, cv2.LINE_AA)
     cv2.circle(image, (606, 292), 6, INK.tolist(), -1, cv2.LINE_AA)
     brush(image, rng, (654, 262), (644, 338), bgr("#5b7079"), 5, 0.8)
+    drop(image)
     for x, y, size, turn in ((420, 180, 34, 0.4), (360, 300, 28, -0.3), (430, 430, 32, 0.9), (1180, 190, 34, 2.5), (1240, 330, 30, 3.4), (1170, 446, 32, 3.9)):
         shadow(image, x + 4, y + size * 0.6, size * 1.1, size * 0.5, 0.55)
         fan = [(x, y)] + oval(x, y, size, size, turn, 14, -0.95, 0.95)
@@ -150,7 +154,7 @@ def fish_on_the_table(rng):
     a, b = np.array([1050., 420.]), np.array([930., 520.])
     fill_strokes(image, rng, [a + (0, -9), b + (20, -14), b + (-26, 18), a + (10, 6)], [bgr("#d6dcdc"), bgr("#8b9698")], b - a, 4, 40, 9)
     brush(image, rng, a, a + (70, -58), WOOD[1], 18, 1)
-    image *= light
+    image = relight(image, lambda paint: paint * light)
     return grade(image, rng, "#fff0d6", 0.8, 0.95)
 
 
@@ -208,17 +212,19 @@ def half_a_letter(rng):
     # Dark cloth hides all but one line, as the accuser's reading did.
     for top, bottom in ((60, 236), (330, 566)):
         shape = [(430, top), (800, top - 8), (1170, top + 4), (1184, (top + bottom) / 2), (1166, bottom), (800, bottom + 7), (438, bottom - 4)]
+        lift(image, "cloth-top" if top == 60 else "cloth-bottom")
         shadow(image, 806, (top + bottom) / 2 + 12, 380, (bottom - top) * 0.56, 0.6)
         fill_strokes(image, rng, shape, [bgr("#46506b"), bgr("#2f3850"), bgr("#454f69")], (1, 0.06), 9, 90, 9)
         for x in (560, 730, 950, 1080):
             brush(image, rng, (x, top + 12), (x + 18, bottom - 10), bgr("#1d2336"), 7, 0.4)
+        drop(image)
     writing(image, rng, 552, 290, 490, 1, 24)
     for a, b in (((1246, 210), (1330, 430)),):
         brush(image, rng, a, b, bgr("#b08a4a"), 9, 1)
         brush(image, rng, a, np.array(a) - (9, 24), INK, 5, 1)
     fill_strokes(image, rng, oval(346, 300, 46, 40), [bgr("#5c4632"), bgr("#2b1d12")], (1, 0.2), 6, 30, 9)
     cv2.ellipse(image, (346, 296), (27, 21), 0, 0, 360, INK.tolist(), -1, cv2.LINE_AA)
-    image *= light
+    image = relight(image, lambda paint: paint * light)
     return grade(image, rng, "#fff0d8", 0.78, 0.95)
 
 
@@ -237,7 +243,7 @@ def the_sealed_will(rng):
         cv2.ellipse(image, (800, y), (13, 10), 0, 0, 360, bgr("#5d1711").tolist(), 2, cv2.LINE_AA)
         writing(image, rng, 860, y + 4, 200, 1)
         writing(image, rng, 540, y + 4, 200, 1)
-    image *= light
+    image = relight(image, lambda paint: paint * light)
     fill_strokes(image, rng, [(1204, 372), (1222, 340), (1300, 332), (1352, 350), (1332, 390), (1244, 398)], [bgr("#c0784a"), bgr("#6b3a22")], (1, 0.1), 5, 30, 8)
     flames(image, rng, 1212, 356, 18, 56, 18)
     return grade(image, rng, "#fff0d8", 0.78, 0.95)

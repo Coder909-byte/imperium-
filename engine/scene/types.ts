@@ -22,6 +22,52 @@ export type { RigDef } from "./puppet/types";
 // split SceneCamera already uses against Beat.camera.
 export type FxKind = "dust" | "smoke" | "embers" | "rain" | "arrow_volley" | "fire" | "shake" | "flash";
 
+/** Areas of a painting that move in place. See living/livingShader.ts. */
+export type PlaneMotionKind = "water" | "fire" | "sway" | "sky" | "crowd" | "glow" | "cloth" | "mist" | "shade" | "rock";
+export interface PlaneMotion {
+  kind: PlaneMotionKind;
+  /** Centre and half-size in the painting's own 1600x686 pixels. */
+  x: number;
+  y: number;
+  rx: number;
+  ry: number;
+  strength: number;
+  speed: number;
+}
+
+export type PlaneEmitterKind = "fire" | "embers" | "smoke" | "steam" | "glint" | "motes" | "leaves" | "birds" | "splash";
+export interface PlaneEmitter { kind: PlaneEmitterKind; x: number; y: number; width: number; size: number }
+
+/** A cut-out object laid over the painting, able to arrive, idle and react. */
+export interface SceneProp {
+  id: string;
+  assetUrl: string;
+  /** Where the pivot rests, in painting pixels. */
+  x: number;
+  y: number;
+  width: number;
+  depth: number;
+  pivot: [number, number];
+  flip: boolean;
+  enter?: { dx: number; dy: number; rotation: number; scale: number; alpha: number; delayMs: number; durationMs: number; ease: string };
+  idle?: { kind: "rock" | "bob" | "sway" | "spin" | "pulse"; amount: number; periodMs: number; phaseMs: number; whileMoving: boolean };
+}
+
+export interface SceneHotspot {
+  id: string;
+  x: number;
+  y: number;
+  title: string;
+  text: string;
+  /** Prop that moves when the reader touches this point. */
+  prop?: string;
+}
+
+export interface SceneChoice {
+  prompt: string;
+  options: { label: string; reply: string; happened: boolean }[];
+}
+
 export interface SceneCamera {
   from?: { x: number; y: number; scale: number };
   /** Pan target, as a fraction of the current stage size — e.g. 0.3 pans
@@ -54,6 +100,9 @@ export interface SceneBeat {
   /** Gates the post chain's Godray filter (PRD §4). */
   lightSource: boolean;
   actors: SceneActor[];
+  props?: SceneProp[];
+  hotspots?: SceneHotspot[];
+  choice?: SceneChoice;
   sources?: { label: string; url?: string }[];
   audio?: BeatAudio;
 }
@@ -78,10 +127,14 @@ export interface SceneActor {
    *  "character stage" slot) — same 0..1 range as ScenePlane.depth,
    *  compared against it directly for draw order (Container.zIndex). */
   depth: number;
+  /** Starts this far from its place and walks in, then plays `then`. */
+  travel?: { dx: number; dy: number; delayMs: number; durationMs: number; then?: string };
 }
 
 export interface ScenePlane {
   id: string;
+  motions?: PlaneMotion[];
+  emitters?: PlaneEmitter[];
   draft?: boolean;
   offsetY?: number;
   offsetX?: number;

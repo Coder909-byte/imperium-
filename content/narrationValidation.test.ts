@@ -11,7 +11,7 @@ const hash = (text: string) => createHash("sha256").update(text).digest("hex");
 function fixture() {
   const region = Region.parse(gallia);
   region.scene.planes.forEach(plane => { plane.placeholder = true; });
-  region.beats.forEach(beat => { beat.actors = []; delete beat.audio.cue; delete beat.audio.narration; });
+  region.beats.forEach(beat => { beat.actors = []; delete beat.audio.cue; delete beat.audio.bed; delete beat.audio.narration; });
   region.scene.ambientBed = "none";
   region.scene.audioAssets = { narrator: "audio/narrator.wav" };
   const body = region.beats[0].body;

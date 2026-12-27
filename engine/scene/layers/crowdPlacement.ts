@@ -10,6 +10,7 @@ export function batchAdjacentActors(actors: readonly SceneActor[]): SceneActor[]
     const previous = batch?.[0];
     if (batch && previous && actor.count > 1 && previous.count > 1
       && actor.rig === previous.rig && actor.clip === previous.clip
+      && JSON.stringify(actor.travel) === JSON.stringify(previous.travel)
       && actor.flip === previous.flip && actor.depth === previous.depth) batch.push(actor);
     else batches.push([actor]);
   }

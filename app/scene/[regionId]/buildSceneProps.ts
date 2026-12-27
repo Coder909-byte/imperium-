@@ -69,6 +69,8 @@ export function buildSceneProps(region: Region, rigs: Rig[] = [], manifest: Mani
         depth: plane.depth,
         tint: plane.tint,
         blur: plane.blur,
+        motions: plane.motions,
+        emitters: plane.emitters,
       };
     }),
     beats: region.beats.map((beat) => ({
@@ -101,7 +103,15 @@ export function buildSceneProps(region: Region, rigs: Rig[] = [], manifest: Mani
         phase: actor.phase,
         formation: actor.formation,
         depth: actor.depth,
+        travel: actor.travel,
       })),
+      props: beat.props.map(({ asset, ...prop }) => {
+        const assetUrl = approvedAssetUrl(asset, manifest, "structure-draft");
+        if (!assetUrl) throw new Error(`Unapproved scene prop: ${asset}`);
+        return { ...prop, assetUrl };
+      }),
+      hotspots: beat.hotspots,
+      choice: beat.choice,
     })),
     rigs: rigs.filter((rig) => usedRigIds.has(rig.id)).map((rig) => adaptRig(rig, manifest)),
     audio: {
