@@ -5447,5 +5447,251 @@
       "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
     },
     "notes": "Asia only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4517747923473656. SHA-256 dc381f5272d9682349b1a57afe2653bc886be319dfd92e6d757f5107d1038184. Sentence/token and output provenance: docs/reviews/asia-narration-generation.json and asia-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-friends-at-dinner.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Varus governs the land beyond the Rhine for the emperor Augustus. He thinks the hard part is over. When German villages ask for soldiers to guard a road or catch robbers, he sends some, until his army is spread thinly all over the place. Two German nobles, Arminius and Segimer, often eat at his table. They are planning to destroy him. Some people tell Varus so. He tells them off for being nervous and for saying bad things about his friends. Then news comes of a revolt a long way off.",
+      "transcriptSha256": "6a6bc3fd56b05b55ec8d70c083711060a49144dfe336eb3ff1140b775b8acba2",
+      "durationMs": 41400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4573470395709769. SHA-256 a3f91dfa19ade3df44ae30934283a0b55d06d9a2db543fc3638917f9c0e5ef86. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-bring-the-family.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Varus sets out to deal with it, and marches as if it were peacetime. There are wagons and pack animals, and a great many women, children and servants. His German friends see him off, then ask to be excused. They will collect some troops, they say, and catch him up. The road goes in among steep hills and very tall trees. The soldiers have to cut a way through and bridge the gaps. The column stretches out. All over the country, the villages are killing the soldiers they had asked for.",
+      "transcriptSha256": "68fab6a991f7ff299caa7b3470473e224dc73052019aacd2d48ba3ed86b24fd6",
+      "durationMs": 39400
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4356018224131464. SHA-256 3b60e7a324126b0ecf5b2c6f8f406dbfee336aa7f63049674bc5ed5147dedbdb. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-rain.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "A violent storm comes down on them. The ground turns slippery round the roots and logs. Treetops snap off and fall. The column is in pieces, with soldiers mixed up among wagons and children, and that is when the Germans attack. They know the paths and come out of the thickest part of the wood on every side. At first they throw spears from a distance. Hardly anyone fights back, so they come closer. The Romans cannot even form a line. They were never marching in one.",
+      "transcriptSha256": "8c909de17302558a7c76ad9ba0cbee2759407838151b200bceda3b1a0db99cf9",
+      "durationMs": 40775
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.448745113564265. SHA-256 84a27e7fef2b931a6e613b22f864ec5ccce24f0fb7a5cc90001201b1fc06cb03. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-the-fourth-day.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "They manage to make a camp. They burn most of the wagons and leave behind anything they do not need. For the next two days they keep moving, in better order, in and out of the trees. It costs them more men each time. On the fourth day the storm comes back. Dio says that the wet made their bows, spears and shields almost useless, while the Germans had less to carry. More of them were arriving too, now that it looked safe. Varus was already wounded. He and his senior officers killed themselves. After that the army stopped fighting.",
+      "transcriptSha256": "82e6183cd40dca4bae68c58583c8e32b072db43d105d82c1e17f23ca67e0c6be",
+      "durationMs": 45700
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4521402670482069. SHA-256 c06a3046d6444e60d05463f461cc44e3493e47c3b3c2bbc62f0d59068940e26f. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-the-trumpet-trick.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "One Roman fort holds out. It has plenty of archers, and the Germans do not know how to besiege it. They wait for the food to run out instead. When it does, the people inside pick a stormy night and creep out, a few soldiers and many who are not. They pass the first guards, and the second. At the third they are seen. The children are cold and call out in the dark. Then the trumpeters play the signal for a fast march. The Germans think a relief army has come, and stop chasing them.",
+      "transcriptSha256": "1c2277c918dab5e04c501dd2338eef73b5ccb1f61c37b3b10679065f5e6430fa",
+      "durationMs": 41125
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4445208044159974. SHA-256 8d6f14b16f6ad771eae607844817eebe269ab5cd97e8e0d0fee1f62446d8715d. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
+  },
+  {
+    "file": "public/assets/germania/audio/narration-what-stayed-in-the-ground.mp3",
+    "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+    "licence": "Generated stock-voice narration",
+    "retrieved": "2026-12-27",
+    "artist": "Stock synthetic voice bm_george; local Kokoro inference",
+    "institution": "Imperium project",
+    "synthesis": {
+      "kind": "stock-voice-tts",
+      "tool": {
+        "name": "kokoro-js",
+        "version": "1.2.1",
+        "url": "https://registry.npmjs.org/kokoro-js/-/kokoro-js-1.2.1.tgz",
+        "licence": "Apache-2.0"
+      },
+      "model": {
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX (q8)",
+        "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+        "licence": "Apache-2.0"
+      },
+      "voice": {
+        "id": "bm_george",
+        "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bm_george.bin",
+        "licence": "Apache-2.0",
+        "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+      },
+      "speed": 0.92,
+      "transcript": "Three legions were gone. Suetonius says Augustus let his beard grow for months and hit his head against a door, shouting, “Quintilius Varus, give me back my legions!” Six years later a Roman army found the place, with the bones still lying where the men had fallen, and buried them. At Kalkriese in northern Germany, archaeologists have found a turf wall, pits of cut bones, a cavalryman's face mask, and coins stamped VAR. Most scholars read that as Varus. Rome kept its border on the Rhine.",
+      "transcriptSha256": "06383b810bda9e54dcdcc8611c0cb55f1402acd76714ecfab4426361e65d5b1c",
+      "durationMs": 39675
+    },
+    "approval": {
+      "scope": "generated-narration",
+      "by": "Project owner (chat 2026-12-27: keep moving forward without asking; then allowed the voice model download). The prose and this recording have not been reviewed yet.",
+      "at": "2026-12-27",
+      "rightsUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "rightsStatement": "Verified Apache-2.0 tool/model/stock-voice grants and pinned George binary. Generated audio is not PD/CC0; prose and listening acceptance are still open."
+    },
+    "notes": "Germania only. Complete transcript; no cloning/paid API. 24kHz mono MP3 VBR .5; gain 1.4428298409305822. SHA-256 f36017d16fea7057b21ffef315853d5ede571c01f59eb6281aeb21428f7be0fd. Sentence/token and output provenance: docs/reviews/germania-narration-generation.json and germania-narration-encoding.json. Nobody has listened to it yet."
   }
 ]

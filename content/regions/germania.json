@@ -14,10 +14,16 @@
     "lut": "cold_overcast",
     "ambientBed": "wind_plains",
     "audioPlaceholder": false,
-    "narrationPending": true,
+    "narrationPending": false,
     "audioAssets": {
       "wind_plains": "italia/audio/wind-plains.mp3",
-      "cloth_movement": "gallia/audio/kenney-cloth1.ogg"
+      "cloth_movement": "gallia/audio/kenney-cloth1.ogg",
+      "narration_friends_at_dinner": "germania/audio/narration-friends-at-dinner.mp3",
+      "narration_bring_the_family": "germania/audio/narration-bring-the-family.mp3",
+      "narration_rain": "germania/audio/narration-rain.mp3",
+      "narration_the_fourth_day": "germania/audio/narration-the-fourth-day.mp3",
+      "narration_the_trumpet_trick": "germania/audio/narration-the-trumpet-trick.mp3",
+      "narration_what_stayed_in_the_ground": "germania/audio/narration-what-stayed-in-the-ground.mp3"
     },
     "planes": [
       {
@@ -112,6 +118,11 @@
       ],
       "audio": {
         "bedIntensity": 0.18,
+        "narration": {
+          "asset": "narration_friends_at_dinner",
+          "durationMs": 41400,
+          "transcriptSha256": "6a6bc3fd56b05b55ec8d70c083711060a49144dfe336eb3ff1140b775b8acba2"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -175,6 +186,11 @@
       ],
       "audio": {
         "bedIntensity": 0.26,
+        "narration": {
+          "asset": "narration_bring_the_family",
+          "durationMs": 39400,
+          "transcriptSha256": "68fab6a991f7ff299caa7b3470473e224dc73052019aacd2d48ba3ed86b24fd6"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -214,6 +230,11 @@
       ],
       "audio": {
         "bedIntensity": 0.5,
+        "narration": {
+          "asset": "narration_rain",
+          "durationMs": 40775,
+          "transcriptSha256": "8c909de17302558a7c76ad9ba0cbee2759407838151b200bceda3b1a0db99cf9"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -257,6 +278,11 @@
       ],
       "audio": {
         "bedIntensity": 0.34,
+        "narration": {
+          "asset": "narration_the_fourth_day",
+          "durationMs": 45700,
+          "transcriptSha256": "82e6183cd40dca4bae68c58583c8e32b072db43d105d82c1e17f23ca67e0c6be"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -296,6 +322,11 @@
       ],
       "audio": {
         "bedIntensity": 0.36,
+        "narration": {
+          "asset": "narration_the_trumpet_trick",
+          "durationMs": 41125,
+          "transcriptSha256": "1c2277c918dab5e04c501dd2338eef73b5ccb1f61c37b3b10679065f5e6430fa"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
@@ -343,6 +374,11 @@
       ],
       "audio": {
         "bedIntensity": 0.14,
+        "narration": {
+          "asset": "narration_what_stayed_in_the_ground",
+          "durationMs": 39675,
+          "transcriptSha256": "06383b810bda9e54dcdcc8611c0cb55f1402acd76714ecfab4426361e65d5b1c"
+        },
         "cue": "cloth_movement",
         "cueVolume": 0.2
       }
